@@ -131,7 +131,7 @@ const STATS26 = {
   "ska": 1.4,
   "third": 33.1,
   "rz": 65.6,
-  "expl": 2.6,
+  "expl": 2.5,
   "g": 11
  },
  "DET": {

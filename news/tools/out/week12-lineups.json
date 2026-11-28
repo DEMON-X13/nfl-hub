@@ -1451,7 +1451,7 @@
   },
   "NYG": {
    "kick": "2026-11-29T18:00Z",
-   "built_at": "2026-11-28T03:15:40.592Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -1520,8 +1520,7 @@
      {
       "id": "00-0040677",
       "n": "Abdul Carter",
-      "pos": "OLB",
-      "q": "not practising: calf"
+      "pos": "OLB"
      },
      {
       "id": "00-0041509",
@@ -1658,7 +1657,7 @@
   },
   "TEN": {
    "kick": "2026-11-29T18:00Z",
-   "built_at": "2026-11-27T20:20:17.948Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -1671,7 +1670,8 @@
      {
       "id": "00-0036869",
       "n": "Dan Moore Jr.",
-      "pos": "T"
+      "pos": "T",
+      "q": "questionable: knee"
      },
      {
       "id": "00-0038536",
@@ -1761,7 +1761,7 @@
   },
   "JAX": {
    "kick": "2026-11-29T18:00Z",
-   "built_at": "2026-11-28T03:15:40.592Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -1802,8 +1802,7 @@
      {
       "id": "00-0038611",
       "n": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "q": "not practising: hand"
+      "pos": "RB"
      },
      {
       "id": "00-0040238",
@@ -2279,7 +2278,7 @@
   },
   "NE": {
    "kick": "2026-11-29T21:05Z",
-   "built_at": "2026-11-28T03:15:40.592Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -2307,7 +2306,7 @@
      {
       "id": "00-0034417",
       "n": "Matt Pryor",
-      "pos": "T"
+      "pos": "G"
      },
      {
       "id": "00-0031330",
@@ -2382,7 +2381,7 @@
   },
   "LAC": {
    "kick": "2026-11-29T21:05Z",
-   "built_at": "2026-11-28T03:15:40.592Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -2449,12 +2448,6 @@
     ],
     "front": [
      {
-      "id": "00-0039111",
-      "n": "Tuli Tuipulotu",
-      "pos": "OLB",
-      "q": "questionable: ankle, not practising"
-     },
-     {
       "id": "00-0031040",
       "n": "Khalil Mack",
       "pos": "OLB"
@@ -2463,6 +2456,11 @@
       "id": "00-0036181",
       "n": "Teair Tart",
       "pos": "DT"
+     },
+     {
+      "id": "00-0036338",
+      "n": "Troy Dye",
+      "pos": "ILB"
      }
     ],
     "db": [
@@ -2795,14 +2793,13 @@
   },
   "SF": {
    "kick": "2026-11-29T21:25Z",
-   "built_at": "2026-11-28T03:15:40.592Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
       "id": "00-0036972",
       "n": "Mac Jones",
-      "pos": "QB",
-      "q": "not practising"
+      "pos": "QB"
      }
     ],
     "ol": [
@@ -3107,7 +3104,7 @@
   },
   "CAR": {
    "kick": "2026-12-01T01:15Z",
-   "built_at": "2026-11-27T16:53:31.667Z",
+   "built_at": "2026-11-28T22:07:55.395Z",
    "units": {
     "qb": [
      {
@@ -3159,8 +3156,7 @@
      {
       "id": "00-0040124",
       "n": "Tetairoa McMillan",
-      "pos": "WR",
-      "q": "questionable: foot, not practising"
+      "pos": "WR"
      },
      {
       "id": "00-0039491",
@@ -3170,16 +3166,14 @@
      {
       "id": "00-0037005",
       "n": "Tommy Tremble",
-      "pos": "TE",
-      "q": "questionable: knee"
+      "pos": "TE"
      }
     ],
     "front": [
      {
       "id": "00-0036934",
       "n": "Jaelan Phillips",
-      "pos": "OLB",
-      "q": "questionable: ankle"
+      "pos": "OLB"
      },
      {
       "id": "00-0037244",
@@ -3187,10 +3181,9 @@
       "pos": "ILB"
      },
      {
-      "id": "00-0037007",
-      "n": "Patrick Jones II",
-      "pos": "OLB",
-      "q": "questionable: ankle, not practising"
+      "id": "00-0036220",
+      "n": "Derrick Brown",
+      "pos": "DT"
      }
     ],
     "db": [
