@@ -849,11 +849,11 @@ const LINES = {
  "wk12:NYG-IND": "NYG -5.5, O/U 41.5",
  "wk12:TEN-JAX": "JAX -14, O/U 48.5",
  "wk12:NYJ-MIA": "NYJ -5.5, O/U 39.5",
- "wk12:ATL-MIN": "MIN -7, O/U 41.5",
+ "wk12:ATL-MIN": "MIN -6.5, O/U 41.5",
  "wk12:NE-LAC": "NE -3, O/U 35.5",
  "wk12:WAS-ARI": "WAS -6.5, O/U 41.5",
  "wk12:SEA-SF": "SEA -1.5, O/U 41.5",
- "wk12:LV-CLE": "CLE -4.5, O/U 38.5",
+ "wk12:LV-CLE": "CLE -6, O/U 38.5",
  "wk12:CAR-TB": "TB -3, O/U 43.5",
  "wk13:KC-LAR": "LAR -1.5, O/U 44.5",
  "wk13:DET-ATL": "DET -3.5, O/U 49.5",
@@ -863,8 +863,10 @@ const LINES = {
  "wk13:LAC-TB": "TB -5.5, O/U 40.5",
  "wk13:WAS-TEN": "WAS -4.5, O/U 47.5",
  "wk13:PHI-ARI": "PHI -3, O/U 37.5",
+ "wk13:MIA-DEN": "DEN -14.5, O/U 38.5",
  "wk13:CAR-MIN": "MIN -5.5, O/U 43.5",
  "wk13:BUF-NE": "BUF -12.5, O/U 44.5",
+ "wk13:HOU-PIT": "HOU -3.5, O/U 42.5",
  "wk13:DAL-SEA": "SEA -6, O/U 51.5"
 };
-const LINES_ASOF = "2026-11-28";
+const LINES_ASOF = "2026-11-29";
