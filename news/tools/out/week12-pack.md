@@ -15,6 +15,7 @@ Searches to run:
 - "NFL week 12 picks GB LAR"
 
 Green Bay Packers, injuries:
+- Christian Watson (WR) Questionable, Concussion: Ian Rapoport of NFL Network reported Sunday that "there's some hope" that Watson (concussion) plays next Sunday at New Orleans.
 - Trey Smack (PK) Active: Smack made both of his field-goal tries and his lone extra-point attempt Wednesday in a loss to the Rams.
 - Skyy Moore (WR) Active: Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.
 - Bo Melton (WR) Active: Melton finished Wednesday's Thanksgiving Eve loss to the Rams with one rush for three yards and two catches (on three targets) for 20 yards. He also returned two kickoffs for 31 yards.
@@ -26,7 +27,6 @@ Green Bay Packers, injuries:
 - Matthew Golden (WR) Active: Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.
 - Tucker Kraft (TE) Active: Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night. He also lost a fumble.
 - Barryn Sorrell (DE) Questionable, Thumb: Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.
-- Christian Watson (WR) Questionable, Concussion: Watson (concussion) has been ruled out for the rest of Wednesday's game against the Rams.
 - Kevin Zeitler (G) Active: Zeitler (triceps/ankle) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.
 - Travis Glover (OT) Active: Glover (shoulder) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.
 - Sean Rhyan (G) Active: Rhyan (ankle) is active for Wednesday's game against the Rams, Mike Spofford of the Packers' official site reports.
@@ -294,6 +294,7 @@ Kansas City Chiefs, injuries:
 - George Karlaftis (DE) Active: Karlaftis recorded four total tackles (three solo), including 2.5 sacks, and a forced fumble during Sunday's 34-7 win over the Cardinals.
 
 Kansas City Chiefs, ESPN headlines:
+- 2026-11-29 NFL expected to review catch rules again after recent controversial calls <https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays>
 - 2026-11-27 Rashee Rice, Chiefs believe he caught pivotal 3rd-down pass late vs. Bills <https://www.espn.com/nfl/story/_/id/50609968/rashee-rice-chiefs-believe-caught-pivotal-3rd-pass>
 - 2026-11-27 Tyler Bass hits 57-yard field goal as time expires to lift Bills past Chiefs, 13-10 <http://www.espn.com/nfl/recap?gameId=401873082>
 - 2026-11-27 Bills edge Chiefs with last-second FG in low-scoring battle <https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving>
@@ -301,7 +302,6 @@ Kansas City Chiefs, ESPN headlines:
 - 2026-11-25 Allen and Mahomes renew their thrilling rivalry as the Bills host the Chiefs on Thanksgiving night <http://www.espn.com/nfl/preview?gameId=401873082>
 - 2026-11-25 Chiefs rule RB Kenneth Walker III (groin) out for showdown vs. Bills <https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills>
 - 2026-11-22 Mahomes throws 3 TD passes, Kelce catches 2 of them, as KC routs Cardinals 34-7 for 3rd straight win <http://www.espn.com/nfl/recap?gameId=401873067>
-- 2026-11-22 Kansas City Chiefs tight end Travis Kelce's top moments at Arrowhead Stadium <https://www.espn.com/nfl/story/_/id/50513358/chiefs-travis-kelce-100-games-arrowhead-taylor-swift>
 
 Buffalo Bills, injuries:
 - Keleki Latu (TE) Active: Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas City.
@@ -415,6 +415,7 @@ Pittsburgh Steelers, injuries:
 - Ben Skowronek (WR) Injured Reserve, Calf: The Steelers placed Skowronek (calf) on injured reserve Thursday, Teresa Varley of the team's official site reports.
 
 Pittsburgh Steelers, ESPN headlines:
+- 2026-11-29 Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers <https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split>
 - 2026-11-28 Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos <https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos>
 - 2026-11-27 Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos <http://www.espn.com/nfl/recap?gameId=401873083>
 - 2026-11-27 Steelers rally after tumultuous week to grab key Black Friday win over Broncos <https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns>
@@ -422,10 +423,9 @@ Pittsburgh Steelers, ESPN headlines:
 - 2026-11-27 The Aaron Rodgers-Steelers marriage was always bound to end this way <https://www.espn.com/nfl/story/_/id/50607587/aaron-rodgers-steelers-mike-mccarthy-release-wetzel>
 - 2026-11-26 Aaron Rodgers officially a free agent after clearing waivers <https://www.espn.com/nfl/story/_/id/50606625/aaron-rodgers-officially-free-agent-clearing-waivers>
 - 2026-11-26 Steelers activate Michael Pittman Jr. off IR, sign Max Hurleman to active roster <https://www.espn.com/nfl/story/_/id/50606063/steelers-activate-michael-pittman-jr-ir-sign-max-hurleman-active-roster-practice-squad>
-- 2026-11-26 Betting Broncos-Steelers: How will Pittsburgh respond to stunning events? <https://www.espn.com/espn/betting/story/_/id/50453064/nfl-week-12-odds-broncos-steelers-betting-preview-props>
 
 ### New Orleans Saints at Cincinnati Bengals
-Sun, Nov 29, 1:00 PM ET, CBS, Paycor Stadium, Cincinnati. Line: CIN -9.5, O/U 47.5
+Sun, Nov 29, 1:00 PM ET, CBS, Paycor Stadium, Cincinnati. Line: CIN -9.5, O/U 48.5
 
 Searches to run:
 - "New Orleans Saints Cincinnati Bengals preview week 12"
@@ -519,6 +519,7 @@ Searches to run:
 - "NFL week 12 picks NYG IND"
 
 New York Giants, injuries:
+- Thomas Fidone II (TE) Active: Fidone is expected to be active for Sunday's game against the Colts and is likely to be prioritized ahead of Theo Johnson at tight end, Jordan Raanan of ESPN.com reports.
 - Elijah Campbell (S) Out, Hamstring: Campbell (hamstring) has been ruled out for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.
 - Dru Phillips (CB) Questionable, Neck: Phillips (neck) has been downgraded to questionable for Sunday's matchup against Indianapolis, Dan Salomone of the Giants' official site reports.
 - Shelby Harris (DT) Out, Illness: Harris (illness) has been ruled out for Sunday's game against the Colts.
@@ -535,7 +536,6 @@ New York Giants, injuries:
 - Theo Johnson (TE) Active: Johnson caught his only target for 15 yards during Sunday's 23-18 win versus the Jaguars.
 - Malachi Fields (WR) Active: Fields caught two of his five targets for 25 yards in the Giants' 23-15 win over the Jaguars on Sunday.
 - J.C. Davis (OT) Active
-- Thomas Fidone II (TE) Active
 - Jason Pinnock (S) Active
 - Greg Desrosiers Jr. (RB) Active
 - Darius Alexander (DT) Active
@@ -593,7 +593,7 @@ Indianapolis Colts, ESPN headlines:
 - 2026-11-20 C.J. Stroud, defense star as Texans get critical win over Colts on TNF <https://www.espn.com/nfl/story/_/id/50536733/texans-colts-thursday-night-football-cj-stroud-defense>
 
 ### New York Jets at Miami Dolphins
-Sun, Nov 29, 1:00 PM ET, CBS, Hard Rock Stadium, Miami Gardens. Line: NYJ -6, O/U 40.5
+Sun, Nov 29, 1:00 PM ET, CBS, Hard Rock Stadium, Miami Gardens. Line: NYJ -6, O/U 39.5
 
 Searches to run:
 - "New York Jets Miami Dolphins preview week 12"
@@ -761,7 +761,7 @@ Minnesota Vikings, ESPN headlines:
 - 2026-11-22 Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games <https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history>
 
 ### Tennessee Titans at Jacksonville Jaguars
-Sun, Nov 29, 1:00 PM ET, Fox, EverBank Stadium, Jacksonville. Line: JAX -13.5, O/U 48.5
+Sun, Nov 29, 1:00 PM ET, Fox, EverBank Stadium, Jacksonville. Line: JAX -13.5, O/U 47.5
 
 Searches to run:
 - "Tennessee Titans Jacksonville Jaguars preview week 12"
@@ -808,6 +808,7 @@ Tennessee Titans, ESPN headlines:
 - 2026-11-19 Cowboys face last-place Titans with new play-caller on defense and fading playoff hopes <http://www.espn.com/nfl/preview?gameId=401873073>
 
 Jacksonville Jaguars, injuries:
+- Cam Little (PK) Active: Little is dealing with an illness, but the third-year kicker is still expected to be active for Sunday's game against the Titans.
 - Austin Trammell (WR) Active: The Jaguars elevated Trammell from the practice squad Saturday.
 - Walker Little (OT) Active: Little (knee) does not have an injury designation for Sunday's game against the Titans.
 - Robert Hainsey (C) Questionable, Knee: Hainsey (knee) is questionable for Sunday's game against the Titans.
@@ -832,9 +833,9 @@ Jacksonville Jaguars, injuries:
 - Tanner Koziol (TE) Active: Koziol went without a target while playing four of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.
 - Nate Boerkircher (TE) Active: Boerkircher didn't draw a target while playing 22 of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.
 - CJ Williams (WR) Active
-- Jalen Huskey (S) Active
 
 Jacksonville Jaguars, ESPN headlines:
+- 2026-11-29 NFL expected to review catch rules again after recent controversial calls <https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays>
 - 2026-11-27 Jaguars' Parker Washington, Bhayshul Tuten both out Sunday <https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week>
 - 2026-11-26 Jaguars are simplifying the operation in hopes of bouncing back against the woeful Titans <http://www.espn.com/nfl/preview?gameId=401873090>
 - 2026-11-24 NFL's international plan: More games, new TV deal incoming <https://www.espn.com/nfl/story/_/id/50573226/nfl-international-expansion-turf-players>
@@ -842,7 +843,6 @@ Jacksonville Jaguars, ESPN headlines:
 - 2026-11-23 Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense <https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker>
 - 2026-11-23 NFL says no-TD call for WR Parker Washington in Jaguars' loss was correct <https://www.espn.com/nfl/story/_/id/50569248/nfl-no-td-call-jaguars-parker-washington-was-correct>
 - 2026-11-23 Making sense of the Jaguars going for two, then kicking a field goal down eight <https://www.espn.com/nfl/story/_/id/50567915/week-11-jaguars-analytics-decisions-two-point-field-goal>
-- 2026-11-23 Giants intercept Trevor Lawrence twice and hold on to beat the Jaguars 23-18 <http://www.espn.com/nfl/recap?gameId=401873069>
 
 ### Baltimore Ravens at Houston Texans
 Sun, Nov 29, 1:00 PM ET, CBS, Reliant Stadium, Houston. Line: HOU -6.5, O/U 47.5
@@ -929,7 +929,7 @@ Houston Texans, ESPN headlines:
 - 2026-11-19 Colts-Texans odds, best bets: Is Houston laying too many points? <https://www.espn.com/espn/betting/story/_/id/50436635/nfl-week-11-odds-colts-texans-betting-preview-props>
 
 ### New England Patriots at Los Angeles Chargers
-Sun, Nov 29, 4:05 PM ET, CBS, SoFi Stadium, Inglewood. Line: NE -3, O/U 35.5
+Sun, Nov 29, 4:05 PM ET, CBS, SoFi Stadium, Inglewood. Line: NE -3, O/U 36.5
 
 Searches to run:
 - "New England Patriots Los Angeles Chargers preview week 12"
@@ -967,7 +967,7 @@ New England Patriots, injuries:
 
 New England Patriots, ESPN headlines:
 - 2026-11-29 Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now? <https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers>
-- 2026-11-28 Patriots star WR A.J. Brown placed on IR in latest setback <https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback>
+- 2026-11-29 Patriots star WR A.J. Brown placed on IR in latest setback <https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback>
 - 2026-11-28 DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol <https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol>
 - 2026-11-26 Patriots-Chargers will be battle of backup QBs for 2 of AFC's biggest disappointments <http://www.espn.com/nfl/preview?gameId=401873093>
 - 2026-11-23 Vrabel: Patriots sticking with DeVito as QB1, not looking for outside help <https://www.espn.com/nfl/story/_/id/50575341/mike-vrabel-patriots-sticking-tommy-devito-qb1>
@@ -1050,6 +1050,7 @@ Washington Commanders, injuries:
 - Nick Cross (S) Active: Cross finished Thursday's 24-21 win over the Giants with six tackles (one solo).
 
 Washington Commanders, ESPN headlines:
+- 2026-11-29 Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut <https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut>
 - 2026-11-26 Commanders try to continue momentum while Cardinals work to end 11-game home losing streak <http://www.espn.com/nfl/preview?gameId=401873092>
 - 2026-11-25 Commanders and WR Brandon Aiyuk: What to expect, his fit and fantasy impact <https://www.espn.com/nfl/story/_/id/50587341/brandon-aiyuk-commanders-questions>
 - 2026-11-26 Brandon Aiyuk joining Commanders, reunites with college QB Jayden Daniels <https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders>
@@ -1057,7 +1058,6 @@ Washington Commanders, ESPN headlines:
 - 2026-11-25 Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant <https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant>
 - 2026-11-24 Drew Stevens goes viral with hilarious postgame presser after winning kick <https://www.espn.com/nfl/story/_/id/50583595/drew-stevens-washington-commanders-kicker>
 - 2026-11-24 Jayden Daniels again delivers in 'high-pressure' situation for Commanders <https://www.espn.com/nfl/story/_/id/50580514/jayden-daniels-delivers-another-late-game-drive-commanders-win-vs-bengals-mnf>
-- 2026-11-24 Jayden Daniels rallies Commanders in final seconds to set up winning kick in 22-20 win over Bengals <http://www.espn.com/nfl/recap?gameId=401873078>
 
 Arizona Cardinals, injuries:
 - Zay Jones (WR) Active: Jones was elevated from the practice squad by the Cardinals on Saturday.
@@ -1107,6 +1107,7 @@ Searches to run:
 - "NFL week 12 picks SEA SF"
 
 Seattle Seahawks, injuries:
+- Sam Darnold (QB) Active: The Seahawks have no intention to replace Darnold (quadriceps) with Drew Lock, despite how well Lock played during Darnold's two-game absence,  Adam Schefter of ESPN reports.
 - Velus Jones Jr. (RB) Active: The Seahawks elevated Jones from the practice squad Saturday.
 - Anthony Bradford (G) Active: Bradford (knee) does not carry an official injury designation ahead of Sunday's game at San Francisco.
 - Jarran Reed (DT) Out, Toe: Reed (toe) has been ruled out for Sunday's game against the 49ers.
@@ -1117,7 +1118,6 @@ Seattle Seahawks, injuries:
 - Uchenna Nwosu (LB) Active
 - Jalen Milroe (QB) Active
 - DeMarcus Lawrence (LB) Active
-- Sam Darnold (QB) Active: Darnold (quadriceps) doesn't have a designation for Sunday's game at San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.
 - Jaxon Smith-Njigba (WR) Active: Smith-Njigba (ankle) doesn't have a designation for Sunday's contest in San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.
 - Charles Cross (OT) Active: Cross (ankle) was listed as a full participant in Seattle's practice estimate Thursday, Bob Condotta of The Seattle Times reports.
 - Nick Kallerup (TE) Active
@@ -1144,14 +1144,14 @@ Seattle Seahawks, ESPN headlines:
 - 2026-11-16 Jaxon Smith-Njigba's 144-yard quarter sparks Seahawks in win over Raiders <https://www.espn.com/nfl/story/_/id/50498326/jaxon-smith-njigba-144-yard-third-quarter-sparks-seahawks-offense-win-raiders>
 
 San Francisco 49ers, injuries:
+- Brock Purdy (QB) Out, Ankle: Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) "is not guaranteed to make it back" for a Week 13 road matchup with the Giants on Sunday, Dec. 6.
+- Mike Evans (WR) Questionable, Achilles: Evans (Achilles) is expected to play Sunday against the Seahawks, Adam Schefter of ESPN reports.
 - Austen Pleasants (OT) Active: The 49ers activated Pleasants (knee) from injured reserve Saturday.
 - Dre Greenlaw (LB) Questionable, Neck: Greenlaw (neck) is officially listed as questionable for Sunday's game versus the Seahawks.
 - Jordan Watkins (WR) Out, Groin: Watkins (groin) has been ruled out for Sunday's game against the Seahawks.
 - Deommodore Lenoir (CB) Active
 - Carver Willis (OT) Active
 - Mac Jones (QB) Active: Head coach Kyle Shanahan announced that Jones will start in place of Brock Purdy (ankle) on Sunday against the Seahawks.
-- Mike Evans (WR) Questionable, Achilles: Evans (Achilles) is listed as questionable for Sunday's contest against the Seahawks, Matt Maiocco of NBC Sports Bay Area reports.
-- Brock Purdy (QB) Out, Ankle: Head coach Kyle Shanahan said Friday that Purdy (ankle) has been ruled out for Sunday's game versus the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.
 - Colton McKivitz (OT) Injured Reserve, Ankle: McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday.
 - Upton Stout (CB) Questionable, Shoulder: questionable
 - Siran Neal (S) Questionable, Knee: questionable
@@ -1181,7 +1181,7 @@ San Francisco 49ers, ESPN headlines:
 - 2026-11-24 49ers release WR Brandon Aiyuk with roster exemption ending <https://www.espn.com/nfl/story/_/id/50575346/sources-49ers-releasing-wr-brandon-aiyuk>
 
 ### Las Vegas Raiders at Cleveland Browns
-Sun, Nov 29, 8:20 PM ET, NBC, Huntington Bank Field, Cleveland. Line: CLE -6, O/U 38.5
+Sun, Nov 29, 8:20 PM ET, NBC, Huntington Bank Field, Cleveland. Line: CLE -6, O/U 37.5
 
 Searches to run:
 - "Las Vegas Raiders Cleveland Browns preview week 12"
@@ -1228,6 +1228,7 @@ Las Vegas Raiders, ESPN headlines:
 - 2026-11-21 Why is the Raiders' defense struggling, and how can it improve? <https://www.espn.com/nfl/story/_/id/50533134/las-vegas-raiders-defense-rob-leonard-struggles>
 
 Cleveland Browns, injuries:
+- Denzel Boston (WR) Questionable, Quadriceps: Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a "long shot" to play, barring a surprise, Jeremy Fowler of ESPN.com reports.
 - Carsen Ryan (TE) Active: The Browns elevated Ryan from the practice squad Saturday.
 - Zaire Mitchell-Paden (TE) Active: The Browns elevated Mitchell-Paden from the practice squad Saturday.
 - Raheim Sanders (RB) Active: The Browns activated Sanders (hip) from injured reserve Saturday, and he does not carry an injury designation into Sunday's game against the Raiders.
@@ -1237,7 +1238,6 @@ Cleveland Browns, injuries:
 - Ronnie Hickman (S) Active: Hickman (concussion) does not carry an injury designation ahead of Sunday's game versus the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.
 - Quincy Williams (LB) Active: Williams (knee) doesn't have an injury designation for Sunday night's game against the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.
 - Elgton Jenkins (C) Active
-- Denzel Boston (WR) Questionable, Quadriceps: Boston (quadriceps) wasn't present for Friday's practice, Mary Kay Cabot of the Cleveland Plain Dealerreports.
 - Blake Whiteheart (TE) Active: Whiteheart was listed as full participant in Cleveland's practice estimate Thursday, Sam Warren of The Athletic reports.
 - Harold Fannin Jr. (TE) Active: Fannin (groin) was listed as a full practice participant on Thursday's injury report, Sam Warren of The Athletic reports.
 - Tyson Campbell (CB) Active: Campbell logged five tackles (one solo) and three passes defensed, including one interception, in the Browns' 27-24 win over the Texans on Sunday.
