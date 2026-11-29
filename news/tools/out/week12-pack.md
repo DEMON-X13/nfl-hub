@@ -351,6 +351,8 @@ Searches to run:
 - "NFL week 12 picks DEN PIT"
 
 Denver Broncos, injuries:
+- Talanoa Hufanga (S) Active: Hufanga logged eight tackles (one solo) Friday in a loss to the Steelers.
+- Alex Singleton (LB) Active: Singleton tallied 13 tackles (three solo) Friday in a loss to the Steelers.
 - Adam Trautman (TE) Active: Trautman caught both of his targets for 17 yards Friday in a loss to Pittsburgh.
 - Nate Adkins (TE) Active: Adkins caught one pass for six yards on two targets in Friday's loss to the Steelers.
 - Marvin Mims Jr. (WR) Active: Mims wasn't targeted in Friday's loss to the Steelers. He rushed one time for minus-2 yards.
@@ -374,8 +376,6 @@ Denver Broncos, injuries:
 - Caleb Lohner (TE) Injured Reserve, Foot: Lohner (foot) has been ruled out for Friday's game against the Steelers.
 - Brandon Jones (S) Active: Jones (hamstring) was listed as a full participant at the Broncos' walkthrough practice Tuesday, Aric DiLalla of the team's official practice reports.
 - Jonah Elliss (LB) Injured Reserve, Ankle: Elliss (ankle) did not participate in Tuesday's practice and is unlikely to be designated to return from injured reserve ahead of Friday's game against the Steelers, Zac Stevens of TheDNVR.com reports.
-- Alex Singleton (LB) Active: Singleton recorded 11 total tackles (three solo), including 1.0 sacks, while also adding a pass defensed during Sunday's 38-24 win over the Raiders.
-- Ja'Quan McMillian (CB) Active: McMillian recorded eight total tackles (four solo), a forced fumble and a pick-six during Sunday's 38-24 win over the Raiders.
 
 Denver Broncos, ESPN headlines:
 - 2026-11-28 Bo Nix, after one of his worst games for Broncos, says 'I let the team down' <https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers>
@@ -425,7 +425,7 @@ Pittsburgh Steelers, ESPN headlines:
 - 2026-11-26 Betting Broncos-Steelers: How will Pittsburgh respond to stunning events? <https://www.espn.com/espn/betting/story/_/id/50453064/nfl-week-12-odds-broncos-steelers-betting-preview-props>
 
 ### New Orleans Saints at Cincinnati Bengals
-Sun, Nov 29, 1:00 PM ET, CBS, Paycor Stadium, Cincinnati. Line: CIN -9.5, O/U 48.5
+Sun, Nov 29, 1:00 PM ET, CBS, Paycor Stadium, Cincinnati. Line: CIN -9.5, O/U 47.5
 
 Searches to run:
 - "New Orleans Saints Cincinnati Bengals preview week 12"
@@ -509,7 +509,7 @@ Cincinnati Bengals, ESPN headlines:
 - 2026-11-23 Bengals-Commanders odds, best bets: Tips, analysis and top plays <https://www.espn.com/espn/betting/story/_/id/50570381/nfl-week-11-odds-bengals-commanders-betting-preview-props>
 
 ### New York Giants at Indianapolis Colts
-Sun, Nov 29, 1:00 PM ET, Fox, Lucas Oil Stadium, Indianapolis. Line: NYG -5.5, O/U 41.5
+Sun, Nov 29, 1:00 PM ET, Fox, Lucas Oil Stadium, Indianapolis. Line: NYG -4.5, O/U 41.5
 
 Searches to run:
 - "New York Giants Indianapolis Colts preview week 12"
@@ -593,7 +593,7 @@ Indianapolis Colts, ESPN headlines:
 - 2026-11-20 C.J. Stroud, defense star as Texans get critical win over Colts on TNF <https://www.espn.com/nfl/story/_/id/50536733/texans-colts-thursday-night-football-cj-stroud-defense>
 
 ### New York Jets at Miami Dolphins
-Sun, Nov 29, 1:00 PM ET, CBS, Hard Rock Stadium, Miami Gardens. Line: NYJ -5.5, O/U 39.5
+Sun, Nov 29, 1:00 PM ET, CBS, Hard Rock Stadium, Miami Gardens. Line: NYJ -6, O/U 40.5
 
 Searches to run:
 - "New York Jets Miami Dolphins preview week 12"
@@ -630,6 +630,7 @@ New York Jets, injuries:
 - Geno Smith (QB) Active: Smith completed 17 of 21 passes for 176 yards and three touchdowns in Sunday's 27-24 win over the Chargers. He also rushed once for four yards.
 
 New York Jets, ESPN headlines:
+- 2026-11-29 David Bailey on cusp on breaking Hugh Douglas' Jets rookie sack record <https://www.espn.com/nfl/story/_/id/50613461/jets-hugh-douglas-record-rookie-david-bailey>
 - 2026-11-27 The Aaron Rodgers-Steelers marriage was always bound to end this way <https://www.espn.com/nfl/story/_/id/50607587/aaron-rodgers-steelers-mike-mccarthy-release-wetzel>
 - 2026-11-25 Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall <http://www.espn.com/nfl/preview?gameId=401873089>
 - 2026-11-23 Another year of Geno Smith? Jets pleased with the QB's play <https://www.espn.com/nfl/story/_/id/50573133/jets-geno-smith-return-2027>
@@ -637,7 +638,6 @@ New York Jets, ESPN headlines:
 - 2026-11-22 Why the Jets' next two games have major implications on the 2027 draft <https://www.espn.com/nfl/story/_/id/50543176/jets-face-chargers-dolphins-impact-2027-draft>
 - 2026-11-20 Jets QB Geno Smith (ankle) cleared to start vs. Chargers <https://www.espn.com/nfl/story/_/id/50543665/jets-qb-geno-smith-ankle-cleared-start-vs-chargers>
 - 2026-11-19 Reeling Jets head to LA to face Chargers, who are coming off their first win of the season <http://www.espn.com/nfl/preview?gameId=401873074>
-- 2026-11-18 Jets QB Geno Smith (ankle) intends to play vs. Chargers: 'That's the plan' <https://www.espn.com/mlb/story/_/id/50523800/jets-qb-geno-smith-ankle-intends-play-vs-chargers>
 
 Miami Dolphins, injuries:
 - Ronnie Harrison Jr. (LB) Questionable, Hamstring: The Dolphins activated Harrison (hamstring) from injured reserve Saturday.
@@ -761,7 +761,7 @@ Minnesota Vikings, ESPN headlines:
 - 2026-11-22 Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games <https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history>
 
 ### Tennessee Titans at Jacksonville Jaguars
-Sun, Nov 29, 1:00 PM ET, Fox, EverBank Stadium, Jacksonville. Line: JAX -14, O/U 48.5
+Sun, Nov 29, 1:00 PM ET, Fox, EverBank Stadium, Jacksonville. Line: JAX -13.5, O/U 48.5
 
 Searches to run:
 - "Tennessee Titans Jacksonville Jaguars preview week 12"
@@ -966,6 +966,7 @@ New England Patriots, injuries:
 - Hunter Henry (TE) Active: Henry caught two of three passes for 22 yards during the Patriots' 35-10 loss to the Lions on Sunday in Munich.
 
 New England Patriots, ESPN headlines:
+- 2026-11-29 Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now? <https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers>
 - 2026-11-28 Patriots star WR A.J. Brown placed on IR in latest setback <https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback>
 - 2026-11-28 DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol <https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol>
 - 2026-11-26 Patriots-Chargers will be battle of backup QBs for 2 of AFC's biggest disappointments <http://www.espn.com/nfl/preview?gameId=401873093>
@@ -973,7 +974,6 @@ New England Patriots, ESPN headlines:
 - 2026-11-22 How Patriots' top 10 earners have fared: A.J. Brown, Christian Gonzalez, more <https://www.espn.com/nfl/story/_/id/50544188/new-england-patriots-highest-paid-players-2026>
 - 2026-11-20 Drake Maye ankle injury: Is the Patriots' season over? Can Tommy DeVito step up? <https://www.espn.com/nfl/story/_/id/50503981/drake-maye-ankle-injury-patriots-tommy-devito-stats>
 - 2026-11-20 Patriots QB Drake Maye has fractured fibula, sources say <https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say>
-- 2026-11-19 Bill Belichick, Robert Kraft named Hall of Fame finalists for 2nd straight year <https://www.espn.com/nfl/story/_/id/50532254/belichick-kraft-finalists-again-pro-football-hall-fame>
 
 Los Angeles Chargers, injuries:
 - Kendall Williamson (S) Questionable, Calf: Williamson (calf) is questionable for Sunday's game against the Patriots.
@@ -1218,6 +1218,7 @@ Las Vegas Raiders, injuries:
 - Ashton Jeanty (RB) Active: Jeanty tallied 11 carries for 79 yards and gathered in five of eight targets for 90 yards and one touchdown during Sunday's 38-24 loss at Denver.
 
 Las Vegas Raiders, ESPN headlines:
+- 2026-11-29 Betting Raiders-Browns: Tips, analysis and top prop plays <https://www.espn.com/espn/betting/story/_/id/50453172/nfl-week-12-odds-raiders-browns-betting-preview-props>
 - 2026-11-28 How has Fernando Mendoza played in his first two starts? <https://www.espn.com/nfl/story/_/id/50596874/las-vegas-raiders-quarterback-fernando-mendoza-first-two-starts>
 - 2026-11-27 Raiders TE Brock Bowers (ankle) doesn't practice Friday, questionable vs. Browns <https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury>
 - 2026-11-25 Deshaun Watson and No. 1 pick Fernando Mendoza face primetime pressure in Browns' matchup vs Raiders <http://www.espn.com/nfl/preview?gameId=401873086>
@@ -1225,7 +1226,6 @@ Las Vegas Raiders, ESPN headlines:
 - 2026-11-23 Jonah Coleman powers Broncos past Raiders 38-24 as Denver honors the late Tom Jackson <http://www.espn.com/nfl/recap?gameId=401873075>
 - 2026-11-21 Raiders' Mark Davis unhappy with 'unfair' image of his father in 'Madden' movie <https://www.espn.com/nfl/story/_/id/50549761/mark-davis-upset-father-portrayal-movie-madden>
 - 2026-11-21 Why is the Raiders' defense struggling, and how can it improve? <https://www.espn.com/nfl/story/_/id/50533134/las-vegas-raiders-defense-rob-leonard-struggles>
-- 2026-11-21 Raiders TE Brock Bowers (ankle, quad) listed as questionable <https://www.espn.com/nfl/story/_/id/50543720/raiders-te-brock-bowers-ankle-quad-listed-questionable>
 
 Cleveland Browns, injuries:
 - Carsen Ryan (TE) Active: The Browns elevated Ryan from the practice squad Saturday.
@@ -1255,6 +1255,7 @@ Cleveland Browns, injuries:
 - KC Concepcion (WR) Active: Concepcion caught three of eight targets for 21 yards in Sunday's 27-24 win over Houston. He also gained six yards on one carry.
 
 Cleveland Browns, ESPN headlines:
+- 2026-11-29 Betting Raiders-Browns: Tips, analysis and top prop plays <https://www.espn.com/espn/betting/story/_/id/50453172/nfl-week-12-odds-raiders-browns-betting-preview-props>
 - 2026-11-28 A must-listen: KC Concepcion's powerful message on stuttering <https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering>
 - 2026-11-25 Deshaun Watson and No. 1 pick Fernando Mendoza face primetime pressure in Browns' matchup vs Raiders <http://www.espn.com/nfl/preview?gameId=401873086>
 - 2026-11-24 What Todd Monken's six keys reveal about the Browns' offense <https://www.espn.com/nfl/story/_/id/50576490/cleveland-browns-todd-monken-six-keys-reveal-offense>
@@ -1262,7 +1263,6 @@ Cleveland Browns, ESPN headlines:
 - 2026-11-16 Browns' Deshaun Watson relishes 'special' win vs. Texans after engineering rally <https://www.espn.com/nfl/story/_/id/50495783/browns-deshaun-watson-savors-special-win-vs-texans>
 - 2026-11-15 Deshaun Watson throws for 312 yards against his old team as the Browns rally past the Texans 27-24 <http://www.espn.com/nfl/recap?gameId=401873056>
 - 2026-11-12 Deshaun Watson downplays facing Texans as Browns try to stay unbeaten at home, in playoff picture <http://www.espn.com/nfl/preview?gameId=401873056>
-- 2026-11-12 Browns' Jared Verse says he met with team psychiatrist to try to snap sack slump <https://www.espn.com/nfl/story/_/id/50463010/browns-jared-verse-met-psychiatrist-end-sack-slump>
 
 ### Carolina Panthers at Tampa Bay Buccaneers
 Mon, Nov 30, 8:15 PM ET, ESPN, Raymond James Stadium, Tampa. Line: TB -3, O/U 43.5
@@ -1276,7 +1276,7 @@ Searches to run:
 
 Carolina Panthers, injuries:
 - Patrick Jones II (LB) Out, Ankle: Jones (ankle) has been ruled out for Monday night's game against the Bucs.
-- Feleipe Franks (TE) Questionable, Wrist: Franks (wrist) is questionable for Monday night's game against the Bucs.
+- Feleipe Franks (TE) Questionable, Wrist: Franks (wrist) is questionable for Monday night's game against Tampa Bay.
 - Bobby Okereke (LB) Out, Foot: Okereke (foot) has been ruled out for Monday night's game against the Bucs.
 - Mitchell Evans (TE) Active: Evans (Achilles) does not carry an injury designation ahead of Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.
 - Tommy Tremble (TE) Active: Tremble (knee) does not have an injury designation ahead of Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.
