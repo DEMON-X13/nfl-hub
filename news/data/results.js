@@ -863,7 +863,6 @@ const LINES = {
  "wk13:LAC-TB": "TB -5.5, O/U 40.5",
  "wk13:WAS-TEN": "WAS -4.5, O/U 47.5",
  "wk13:PHI-ARI": "PHI -3, O/U 37.5",
- "wk13:MIA-DEN": "DEN -14.5, O/U 38.5",
  "wk13:CAR-MIN": "MIN -5.5, O/U 43.5",
  "wk13:BUF-NE": "BUF -12.5, O/U 44.5",
  "wk13:HOU-PIT": "HOU -3.5, O/U 42.5",
