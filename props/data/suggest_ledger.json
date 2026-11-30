@@ -1,7 +1,7 @@
 {
  "how": "The suggestions record, written by props/build/suggest_ledger.js in the props job. prime (since 16 October 2026): each Thursday, Sunday and Monday night game's four parlays on the Suggested Parlays tab (Safe, Medium, Aggressive, Extreme, every leg from that game), taken from the published page on the payload just baked, keyed season|week|kickoff|game, rewritten while the set's lock (2 hours before kickoff) is to come and locked from it, so each entry is the set as the job last published it before the lock; from the lock to kickoff a level holding a player ruled out since is built again, that level alone, and recorded in updates. From app v118 to app v141 each entry held the unit's Elo picks too (elo: elo-safe to elo-xtrm, each leg with its Elo chance pe); since app v142 none is taken (an entry not yet locked is rewritten without them), and an entry locked with them keeps them as they locked, graded as before and never built again. Since app v145 (8 November 2026) every level with legs taken is the likeliest parlay of 2 to 12 legs, of any size, paying its own least price (minDec: Safe 2.1, +110; Medium 4, +300; Aggressive 8, +700; Extreme 16, +1500; pick: likeliest-any, the rule it was chosen by), and a Sunday slot's legs may be of any of its games (one set searched across them); a level taken under app v144 (7 to 8 November 2026) is the likeliest parlay of its fixed size (2, 3, 4 and 5 legs) paying the same prices, a slot level one game's, and carries pick: likeliest; a level taken under app v143 (7 November 2026, until app v144 the same day) pays +100 or more and carries minDec: 2 and no pick (Safe the likeliest pair paying +100; Medium, Aggressive and Extreme the least costly landing 25%, 12% or 5% among those, else the likeliest of their size among those); a level taken before, and an empty level, carries no minDec (an empty level taken since app v145 carries its pick). slot holds each week's Sunday slot (every Sunday game before 7 pm Eastern, one set across them), keyed season|week|first kickoff|<season>_<WW>_SUN with its games, locked 2 hours before its first kickoff by the same rules. entries (12 to 16 October 2026): the Parlay Builder's retired all-games panel under its default choices, keyed season|week|kickoff wave and frozen at that kickoff; no new one is taken. A frozen entry of either kind is graded by the app's settleLeg once every leg has settled (a push or void leg drops out as a book drops it; every leg a push or void is a push; a player with no stat line who took a snap, by nflverse's snap counts, is graded on zero, one who did not is void), the payout on a $1 stake. prime_summary, slot_summary (each with its elo, the Elo picks' history) and summary: per level, parlays graded won or lost (prime: each game's level once; entries: each parlay once however many waves showed it), won, the wins expected by the fair chance and by the model's, and units on $1. Never edited by hand: the script refuses a ledger whose frozen or locked entries moved.",
  "since": "2026-10-12",
- "updated": "2026-11-29T20:22:45Z",
+ "updated": "2026-11-30T04:11:31Z",
  "summary": {
   "tiers": {
    "safe": {"label":"Safe","graded":2,"won":1,"lost":1,"push":0,"exp_fair":0.4531,"fair_n":2,"exp_model":0.6879,"units":2.199},
@@ -206,7 +206,7 @@
    "aggr": {"label":"Aggressive","graded":18,"won":3,"lost":15,"push":0,"exp_fair":1.6543,"fair_n":18,"exp_model":2.7617,"units":4.44},
    "xtrm": {"label":"Extreme","graded":18,"won":1,"lost":17,"push":0,"exp_fair":0.8002,"fair_n":18,"exp_model":1.7242,"units":-2}
   },
-  "pending": 0,
+  "pending": 4,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":8,"won":3,"lost":5,"push":0,"exp_fair":2.2281,"fair_n":8,"exp_model":2.8343,"units":0.544},
@@ -218,7 +218,7 @@
   },
   "games": 20,
   "entries": 20,
-  "graded_entries": 18,
+  "graded_entries": 19,
   "updates": 0
  },
  "prime": {
@@ -2777,7 +2777,13 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-11-29T20:22:45Z"
+   "taken_at": "2026-11-29T20:22:45Z",
+   "grade": {
+    "safe": {"result":"pending","legs":[null,null]},
+    "med": {"result":"pending","legs":[null,null,null]},
+    "aggr": {"result":"pending","legs":[null,null,null,null]},
+    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+   }
   },
   "2026|12|2026-12-01T01:15:00Z|2026_12_CAR_TB": {
    "season": 2026,
@@ -2787,7 +2793,7 @@
    "home": "TB",
    "kickoff": "2026-12-01T01:15:00Z",
    "lock": "2026-11-30T23:15:00Z",
-   "baked_at": "2026-11-29T20:16+00:00",
+   "baked_at": "2026-11-30T04:07+00:00",
    "pool": {"pref":0,"thin":39,"mkt":1,"far":0},
    "tiers": [
     {
@@ -2796,13 +2802,13 @@
      "n": 2,
      "floor": 0,
      "legs": [
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":233.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 233.5 passing yards","p":0.6362,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037614","team":"CAR","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-235,"src":"dkline","name":"John Metchie III","label":"Under 1.5 receptions","p":0.499,"fair":0.6622,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"team:TB","team":"TB","grp":"TEAM","stat":"ml","k":0,"side":"over","main":false,"price":-174,"src":"real","name":"Buccaneers","label":"To win","p":0.5941,"fair":0.6107,"fair_est":false,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0040237","team":"TB","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-188,"src":"dkline","name":"Tez Johnson","label":"Under 1.5 receptions","p":0.5615,"fair":0.6164,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.3605,
-     "fair": 0.3712,
+     "p": 0.3336,
+     "fair": 0.3764,
      "fair_est": true,
-     "dec": 2.192,
+     "dec": 2.161,
      "likeliest": false,
      "thin": 2,
      "mkt": 0,
@@ -2816,12 +2822,12 @@
      "n": 3,
      "floor": 0,
      "legs": [
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":233.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 233.5 passing yards","p":0.6362,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037614","team":"CAR","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-235,"src":"dkline","name":"John Metchie III","label":"Under 1.5 receptions","p":0.499,"fair":0.6622,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0041048","team":"TB","grp":"WR","stat":"receiving_yards","k":24.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Ted Hurst III","label":"Under 24.5 receiving yards","p":0.6159,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":232.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 232.5 passing yards","p":0.6395,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037614","team":"CAR","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-235,"src":"dkline","name":"John Metchie III","label":"Under 1.5 receptions","p":0.4977,"fair":0.6618,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0041048","team":"TB","grp":"WR","stat":"receiving_yards","k":24.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Ted Hurst III","label":"Under 24.5 receiving yards","p":0.6158,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.2255,
-     "fair": 0.1935,
+     "p": 0.2257,
+     "fair": 0.1934,
      "fair_est": true,
      "dec": 4.067,
      "likeliest": false,
@@ -2837,15 +2843,15 @@
      "n": 4,
      "floor": 0,
      "legs": [
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":233.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 233.5 passing yards","p":0.6362,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039491","team":"CAR","grp":"WR","stat":"receiving_yards","k":44.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jalen Coker","label":"Under 44.5 receiving yards","p":0.6959,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0041048","team":"TB","grp":"WR","stat":"receiving_yards","k":24.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Ted Hurst III","label":"Under 24.5 receiving yards","p":0.6159,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0040124","team":"CAR","grp":"WR","stat":"receiving_yards","k":56.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Tetairoa McMillan","label":"Under 56.5 receiving yards","p":0.5573,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":232.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 232.5 passing yards","p":0.6395,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0036555","team":"CAR","grp":"RB","stat":"receiving_yards","k":18.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Chuba Hubbard","label":"Under 18.5 receiving yards","p":0.6066,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039491","team":"CAR","grp":"WR","stat":"receiving_yards","k":44.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jalen Coker","label":"Under 44.5 receiving yards","p":0.6976,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037005","team":"CAR","grp":"TE","stat":"receptions","k":2.5,"side":"under","main":true,"price":-122,"src":"dkline","name":"Tommy Tremble","label":"Under 2.5 receptions","p":0.6408,"fair":0.5179,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.1932,
-     "fair": 0.0959,
+     "p": 0.2143,
+     "fair": 0.096,
      "fair_est": true,
-     "dec": 8.142,
+     "dec": 8.072,
      "likeliest": false,
      "thin": 4,
      "mkt": 0,
@@ -2859,16 +2865,16 @@
      "n": 5,
      "floor": 0,
      "legs": [
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":233.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 233.5 passing yards","p":0.6362,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039361","team":"TB","grp":"RB","stat":"receiving_yards","k":17.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bucky Irving","label":"Under 17.5 receiving yards","p":0.6104,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039491","team":"CAR","grp":"WR","stat":"receiving_yards","k":44.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jalen Coker","label":"Under 44.5 receiving yards","p":0.6959,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0041048","team":"TB","grp":"WR","stat":"receiving_yards","k":24.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Ted Hurst III","label":"Under 24.5 receiving yards","p":0.6159,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037005","team":"CAR","grp":"TE","stat":"receptions","k":2.5,"side":"under","main":true,"price":-116,"src":"dkline","name":"Tommy Tremble","label":"Under 2.5 receptions","p":0.6405,"fair":0.5072,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039150","team":"CAR","grp":"QB","stat":"passing_yards","k":232.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bryce Young","label":"Under 232.5 passing yards","p":0.6395,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039361","team":"TB","grp":"RB","stat":"receiving_yards","k":17.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Bucky Irving","label":"Under 17.5 receiving yards","p":0.6091,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0039491","team":"CAR","grp":"WR","stat":"receiving_yards","k":44.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jalen Coker","label":"Under 44.5 receiving yards","p":0.6976,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0041048","team":"TB","grp":"WR","stat":"receiving_yards","k":24.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Ted Hurst III","label":"Under 24.5 receiving yards","p":0.6158,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_12_CAR_TB","week":12,"pid":"00-0037005","team":"CAR","grp":"TE","stat":"receiving_yards","k":21.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Tommy Tremble","label":"Under 21.5 receiving yards","p":0.6385,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.1279,
-     "fair": 0.0458,
+     "p": 0.1291,
+     "fair": 0.0457,
      "fair_est": true,
-     "dec": 16.144,
+     "dec": 16.232,
      "likeliest": false,
      "thin": 5,
      "mkt": 0,
@@ -2877,18 +2883,18 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-11-29T20:22:45Z"
+   "taken_at": "2026-11-30T04:11:31Z"
   }
  },
  "slot_since": "2026-10-19",
  "slot_summary": {
   "tiers": {
-   "safe": {"label":"Safe","graded":5,"won":3,"lost":2,"push":0,"exp_fair":2.081,"fair_n":5,"exp_model":2.0004,"units":0.708},
-   "med": {"label":"Medium","graded":5,"won":1,"lost":4,"push":0,"exp_fair":1.0701,"fair_n":5,"exp_model":1.1624,"units":-2.036},
-   "aggr": {"label":"Aggressive","graded":5,"won":3,"lost":2,"push":0,"exp_fair":0.4916,"fair_n":5,"exp_model":0.5899,"units":17.191},
-   "xtrm": {"label":"Extreme","graded":5,"won":2,"lost":3,"push":0,"exp_fair":0.2413,"fair_n":5,"exp_model":0.311,"units":38.83}
+   "safe": {"label":"Safe","graded":6,"won":4,"lost":2,"push":0,"exp_fair":2.5153,"fair_n":6,"exp_model":2.3365,"units":1.832},
+   "med": {"label":"Medium","graded":6,"won":2,"lost":4,"push":0,"exp_fair":1.2906,"fair_n":6,"exp_model":1.3325,"units":0.967},
+   "aggr": {"label":"Aggressive","graded":6,"won":3,"lost":3,"push":0,"exp_fair":0.5968,"fair_n":6,"exp_model":0.6736,"units":16.191},
+   "xtrm": {"label":"Extreme","graded":6,"won":2,"lost":4,"push":0,"exp_fair":0.2919,"fair_n":6,"exp_model":0.3455,"units":37.83}
   },
-  "pending": 4,
+  "pending": 0,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":2,"won":0,"lost":2,"push":0,"exp_fair":0.4592,"fair_n":2,"exp_model":0.7326,"units":-2},
@@ -3674,10 +3680,10 @@
    ],
    "taken_at": "2026-11-29T13:54:04Z",
    "grade": {
-    "safe": {"result":"pending","legs":[null,null]},
-    "med": {"result":"pending","legs":[null,null,null]},
-    "aggr": {"result":"pending","legs":[null,null,null,null]},
-    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+    "safe": {"result":"won","legs":["win","win"],"payout":2.124},
+    "med": {"result":"won","legs":["win","win","win"],"payout":4.003},
+    "aggr": {"result":"lost","legs":["win","win","loss","win"],"payout":0},
+    "xtrm": {"result":"lost","legs":["win","win","loss","loss","win"],"payout":0}
    }
   }
  }
