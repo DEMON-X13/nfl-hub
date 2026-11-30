@@ -654,6 +654,26 @@ const RESULTS = {
   20,
   22
  ],
+ "wk12:GB-LAR": [
+  13,
+  26
+ ],
+ "wk12:CHI-DET": [
+  39,
+  35
+ ],
+ "wk12:PHI-DAL": [
+  39,
+  38
+ ],
+ "wk12:KC-BUF": [
+  10,
+  13
+ ],
+ "wk12:DEN-PIT": [
+  5,
+  27
+ ],
  "wk12:NO-CIN": [
   9,
   19
@@ -690,25 +710,9 @@ const RESULTS = {
   17,
   20
  ],
- "wk12:GB-LAR": [
-  13,
-  26
- ],
- "wk12:CHI-DET": [
-  39,
-  35
- ],
- "wk12:PHI-DAL": [
-  39,
-  38
- ],
- "wk12:KC-BUF": [
-  10,
+ "wk12:LV-CLE": [
+  16,
   13
- ],
- "wk12:DEN-PIT": [
-  5,
-  27
  ]
 };
 const LINES = {
@@ -894,14 +898,15 @@ const LINES = {
  "wk13:KC-LAR": "KC -1.5, O/U 43.5",
  "wk13:DET-ATL": "DET -4.5, O/U 51.5",
  "wk13:JAX-CHI": "CHI -3.5, O/U 49.5",
+ "wk13:CIN-CLE": "CIN -8.5, O/U 42.5",
  "wk13:GB-NO": "GB -6.5, O/U 45.5",
- "wk13:SF-NYG": "SF -6, O/U 45.5",
+ "wk13:SF-NYG": "SF -5.5, O/U 45.5",
  "wk13:LAC-TB": "TB -6.5, O/U 40.5",
  "wk13:WAS-TEN": "WAS -5.5, O/U 48.5",
  "wk13:PHI-ARI": "PHI -3.5, O/U 38.5",
- "wk13:MIA-DEN": "DEN -14.5, O/U 37.5",
- "wk13:CAR-MIN": "MIN -5.5, O/U 43.5",
- "wk13:BUF-NE": "BUF -10.5, O/U 44.5",
+ "wk13:MIA-DEN": "DEN -15.5, O/U 36.5",
+ "wk13:CAR-MIN": "MIN -5.5, O/U 42.5",
+ "wk13:BUF-NE": "BUF -10.5, O/U 43.5",
  "wk13:HOU-PIT": "HOU -3, O/U 41.5",
  "wk13:DAL-SEA": "SEA -6.5, O/U 51.5"
 };

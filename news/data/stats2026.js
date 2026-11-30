@@ -92,21 +92,21 @@ const STATS26 = {
   "ska": 1.9,
   "third": 50,
   "rz": 69.8,
-  "expl": 3.5,
+  "expl": 3.4,
   "g": 11
  },
  "CLE": {
-  "ppg": 18.8,
-  "pa": 22,
+  "ppg": 18.3,
+  "pa": 21.5,
   "ypp": 5.1,
-  "yppa": 5.2,
-  "to": 0.1,
-  "sk": 2.7,
-  "ska": 4.2,
-  "third": 35.6,
-  "rz": 42.9,
+  "yppa": 5.1,
+  "to": 0,
+  "sk": 3,
+  "ska": 4.1,
+  "third": 35.1,
+  "rz": 43.3,
   "expl": 3.7,
-  "g": 10
+  "g": 11
  },
  "DAL": {
   "ppg": 31.3,
@@ -170,7 +170,7 @@ const STATS26 = {
   "ska": 2.4,
   "third": 40.8,
   "rz": 62.2,
-  "expl": 3.9,
+  "expl": 4,
   "g": 11
  },
  "IND": {
@@ -183,7 +183,7 @@ const STATS26 = {
   "ska": 2.3,
   "third": 33.8,
   "rz": 58.6,
-  "expl": 2.8,
+  "expl": 3.1,
   "g": 12
  },
  "JAX": {
@@ -196,7 +196,7 @@ const STATS26 = {
   "ska": 1.6,
   "third": 43.7,
   "rz": 57.5,
-  "expl": 4.3,
+  "expl": 4.4,
   "g": 11
  },
  "KC": {
@@ -213,17 +213,17 @@ const STATS26 = {
   "g": 11
  },
  "LV": {
-  "ppg": 25,
-  "pa": 29.7,
+  "ppg": 24.3,
+  "pa": 28.3,
   "ypp": 5.1,
   "yppa": 6,
   "to": 0.3,
-  "sk": 2.1,
-  "ska": 2,
-  "third": 43.5,
+  "sk": 2.2,
+  "ska": 2.3,
+  "third": 42.2,
   "rz": 52.5,
-  "expl": 3.5,
-  "g": 11
+  "expl": 3.6,
+  "g": 12
  },
  "LAC": {
   "ppg": 16.2,
@@ -235,7 +235,7 @@ const STATS26 = {
   "ska": 3.7,
   "third": 34.2,
   "rz": 50,
-  "expl": 2.8,
+  "expl": 2.9,
   "g": 11
  },
  "LAR": {
@@ -261,7 +261,7 @@ const STATS26 = {
   "ska": 3.1,
   "third": 34.5,
   "rz": 46.2,
-  "expl": 2.9,
+  "expl": 2.8,
   "g": 11
  },
  "MIN": {
@@ -274,7 +274,7 @@ const STATS26 = {
   "ska": 2.5,
   "third": 36.1,
   "rz": 50,
-  "expl": 3,
+  "expl": 2.8,
   "g": 11
  },
  "NE": {
@@ -287,7 +287,7 @@ const STATS26 = {
   "ska": 2.5,
   "third": 39.4,
   "rz": 64.5,
-  "expl": 4.3,
+  "expl": 4.2,
   "g": 11
  },
  "NO": {
@@ -300,7 +300,7 @@ const STATS26 = {
   "ska": 2.8,
   "third": 42.8,
   "rz": 65.7,
-  "expl": 2.8,
+  "expl": 2.9,
   "g": 11
  },
  "NYG": {
@@ -313,7 +313,7 @@ const STATS26 = {
   "ska": 3,
   "third": 36.7,
   "rz": 62.5,
-  "expl": 3.7,
+  "expl": 4,
   "g": 11
  },
  "NYJ": {
@@ -326,7 +326,7 @@ const STATS26 = {
   "ska": 2.9,
   "third": 36.4,
   "rz": 41.7,
-  "expl": 3.2,
+  "expl": 3.3,
   "g": 12
  },
  "PHI": {
@@ -378,7 +378,7 @@ const STATS26 = {
   "ska": 2.8,
   "third": 39.7,
   "rz": 50,
-  "expl": 3.3,
+  "expl": 3.4,
   "g": 11
  },
  "TB": {
@@ -417,7 +417,7 @@ const STATS26 = {
   "ska": 2.3,
   "third": 33.6,
   "rz": 50,
-  "expl": 4.2,
+  "expl": 3.8,
   "g": 11
  }
 };
