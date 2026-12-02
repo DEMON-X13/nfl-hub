@@ -173,7 +173,7 @@ Atlanta Falcons, ESPN headlines:
 - 2026-11-21 Falcons insist winning still the goal despite trading Jessie Bates III <https://www.espn.com/nfl/story/_/id/50473666/atlanta-falcons-trade-deadline-jessie-bates-morale>
 
 ### Jacksonville Jaguars at Chicago Bears
-Sun, Dec 6, 1:00 PM ET, Fox, Soldier Field, Chicago. Line: CHI -3.5, O/U 46.5
+Sun, Dec 6, 1:00 PM ET, Fox, Soldier Field, Chicago. Line: CHI -3.5, O/U 45.5
 
 Searches to run:
 - "Jacksonville Jaguars Chicago Bears preview week 13"
@@ -378,6 +378,7 @@ Washington Commanders, injuries:
 - Quan Martin (S) Active: Martin (shoulder) does not carry an injury designation into Monday's game against the Bengals.
 
 Washington Commanders, ESPN headlines:
+- 2026-12-02 Improved defense lies at heart of Commanders' surge <https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels>
 - 2026-11-30 Commanders rookie WR Antonio Williams to have surgery on meniscus <https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus>
 - 2026-11-30 Commanders' Antonio Williams set for MRI on right knee <https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee>
 - 2026-11-30 Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals <http://www.espn.com/nfl/recap?gameId=401873092>
@@ -385,7 +386,6 @@ Washington Commanders, ESPN headlines:
 - 2026-11-26 Commanders try to continue momentum while Cardinals work to end 11-game home losing streak <http://www.espn.com/nfl/preview?gameId=401873092>
 - 2026-11-25 Commanders and WR Brandon Aiyuk: What to expect, his fit and fantasy impact <https://www.espn.com/nfl/story/_/id/50587341/brandon-aiyuk-commanders-questions>
 - 2026-11-26 Brandon Aiyuk joining Commanders, reunites with college QB Jayden Daniels <https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders>
-- 2026-11-25 Brandon Aiyuk scheduled for visit Wednesday with Commanders, agent says <https://www.espn.com/nfl/story/_/id/50586505/brandon-aiyuk-scheduled-visit-wednesday-commanders>
 
 Tennessee Titans, injuries:
 - Jacob Martin (DE) Active: Martin's lone tackle during Sunday's 37-20 loss to the Jaguars was a six-yard sack on Trevor Lawrence in the third quarter.
@@ -462,7 +462,7 @@ Green Bay Packers, injuries:
 - Brandon Cisse (CB) Active: Cisse (ribs) practiced fully Monday.
 
 Green Bay Packers, ESPN headlines:
-- 2026-12-01 What's missing from Packers' formula for sustained winning? <https://www.espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense>
+- 2026-12-02 What's missing from Packers' formula for sustained winning? <https://www.espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense>
 - 2026-11-27 The Aaron Rodgers-Steelers marriage was always bound to end this way <https://www.espn.com/nfl/story/_/id/50607587/aaron-rodgers-steelers-mike-mccarthy-release-wetzel>
 - 2026-11-26 Packers' Micah Parsons calls for accountability after Rams run wild <https://www.espn.com/nfl/story/_/id/50602564/packers-micah-parsons-accountability-rams-return>
 - 2026-11-26 Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers <http://www.espn.com/nfl/recap?gameId=401873079>
@@ -751,6 +751,7 @@ Denver Broncos, injuries:
 - Brandon Jones (S) Active: Jones (hamstring) was listed as a full participant at the Broncos' walkthrough practice Tuesday, Aric DiLalla of the team's official practice reports.
 
 Denver Broncos, ESPN headlines:
+- 2026-12-02 Broncos defense looks to tighten on third down, allow fewer big plays to RBs, TEs <https://www.espn.com/nfl/story/_/id/50656755/broncos-defense-big-plays-third-running-back-tight-end>
 - 2026-11-30 Broncos defensive line coach Jamar Cain dies at 46 <https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46>
 - 2026-11-28 Bo Nix, after one of his worst games for Broncos, says 'I let the team down' <https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers>
 - 2026-11-27 Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos <http://www.espn.com/nfl/recap?gameId=401873083>
@@ -758,7 +759,6 @@ Denver Broncos, ESPN headlines:
 - 2026-11-27 Best friends Pat Surtain II, Jaylen Waddle ecstatic about reuniting on Broncos <https://www.espn.com/nfl/story/_/id/50595313/pat-surtain-ii-jaylen-waddle-broncos-alabama-best-friends>
 - 2026-11-26 Betting Broncos-Steelers: How will Pittsburgh respond to stunning events? <https://www.espn.com/espn/betting/story/_/id/50453064/nfl-week-12-odds-broncos-steelers-betting-preview-props>
 - 2026-11-26 The Steelers are turning to Mason Rudolph to salvage their season. It's not the first time <http://www.espn.com/nfl/preview?gameId=401873083>
-- 2026-11-25 Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct <https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game>
 
 ### Philadelphia Eagles at Arizona Cardinals
 Sun, Dec 6, 4:05 PM ET, Fox, State Farm Stadium, Glendale. Line: PHI -4.5, O/U 38.5
@@ -926,7 +926,7 @@ Minnesota Vikings, ESPN headlines:
 - 2026-11-29 Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team <http://www.espn.com/nfl/recap?gameId=401873084>
 - 2026-11-26 Kirk Cousins makes his home debut in his second act with the Vikings, fittingly against the Falcons <http://www.espn.com/nfl/preview?gameId=401873084>
 - 2026-11-25 Vikings' Cousins says fiery demeanor part of leadership <https://www.espn.com/nfl/story/_/id/50596866/vikings-cousins-says-fiery-demeanor-part-leadership>
-- 2026-11-25 Can Vikings' offense win when the defense doesn't dominate? <https://www.espn.com/nfl/story/_/id/50584512/minnesota-vikings-kirk-cousins-flores-defense>
+- 2026-12-02 Can Vikings' offense win when the defense doesn't dominate? <https://www.espn.com/nfl/story/_/id/50584512/minnesota-vikings-kirk-cousins-flores-defense>
 
 ### Buffalo Bills at New England Patriots
 Sun, Dec 6, 4:25 PM ET, CBS, Gillette Stadium, Foxborough. Line: BUF -9.5, O/U 42.5
@@ -1087,6 +1087,7 @@ Pittsburgh Steelers, injuries:
 - Brandin Echols (CB) Questionable, Quadriceps: Echols (quadriceps) has been ruled out for the rest of Friday's game against the Broncos, Alan Saunders of SteelersNow.com reports.
 
 Pittsburgh Steelers, ESPN headlines:
+- 2026-12-02 'Back to a dark place': How the Aaron Rodgers-Mike McCarthy reunion imploded again <https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers>
 - 2026-12-01 Week-by-week tracker of Aaron Rodgers' final season before it took a turn <https://www.espn.com/nfl/story/_/id/49907062/aaron-rodgers-2026-nfl-season-steelers-packers-jets-tracking-records-milestones>
 - 2026-12-01 Steelers DT Derrick Harmon headed back to IR with nagging foot injury <https://www.espn.com/nfl/story/_/id/50654889/steelers-dt-derrick-harmon-headed-back-ir>
 - 2026-12-01 Mike McCarthy says he's not worried about losing Steelers' locker room <https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room>
@@ -1094,7 +1095,6 @@ Pittsburgh Steelers, ESPN headlines:
 - 2026-11-29 Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers <https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split>
 - 2026-11-28 Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos <https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos>
 - 2026-11-27 Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos <http://www.espn.com/nfl/recap?gameId=401873083>
-- 2026-11-27 Steelers rally after tumultuous week to grab key Black Friday win over Broncos <https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns>
 
 ### Dallas Cowboys at Seattle Seahawks
 Mon, Dec 7, 8:15 PM ET, ESPN / ABC, Lumen Field, Seattle. Line: SEA -6.5, O/U 51.5
