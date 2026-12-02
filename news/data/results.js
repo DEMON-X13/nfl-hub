@@ -713,6 +713,10 @@ const RESULTS = {
  "wk12:LV-CLE": [
   16,
   13
+ ],
+ "wk12:CAR-TB": [
+  38,
+  20
  ]
 };
 const LINES = {
@@ -895,19 +899,34 @@ const LINES = {
  "wk12:SEA-SF": "SEA -1.5, O/U 40.5",
  "wk12:LV-CLE": "CLE -6.5, O/U 37.5",
  "wk12:CAR-TB": "TB -3.5, O/U 43.5",
- "wk13:KC-LAR": "KC -2.5, O/U 43.5",
- "wk13:DET-ATL": "DET -5.5, O/U 52.5",
- "wk13:JAX-CHI": "CHI -3.5, O/U 47.5",
- "wk13:CIN-CLE": "CIN -7, O/U 42.5",
- "wk13:GB-NO": "GB -7, O/U 44.5",
- "wk13:SF-NYG": "SF -6, O/U 45.5",
- "wk13:LAC-TB": "TB -6.5, O/U 40.5",
- "wk13:WAS-TEN": "WAS -5.5, O/U 48.5",
- "wk13:PHI-ARI": "PHI -4.5, O/U 37.5",
- "wk13:MIA-DEN": "DEN -14.5, O/U 35.5",
- "wk13:CAR-MIN": "MIN -6.5, O/U 42.5",
+ "wk13:KC-LAR": "KC -2.5, O/U 42.5",
+ "wk13:DET-ATL": "DET -5.5, O/U 54.5",
+ "wk13:JAX-CHI": "CHI -3.5, O/U 46.5",
+ "wk13:CIN-CLE": "CIN -6.5, O/U 43.5",
+ "wk13:GB-NO": "GB -6.5, O/U 43.5",
+ "wk13:SF-NYG": "SF -6.5, O/U 45.5",
+ "wk13:LAC-TB": "TB -7, O/U 40.5",
+ "wk13:WAS-TEN": "WAS -4.5, O/U 45.5",
+ "wk13:PHI-ARI": "PHI -4.5, O/U 38.5",
+ "wk13:MIA-DEN": "DEN -16.5, O/U 36.5",
+ "wk13:CAR-MIN": "MIN -6.5, O/U 43.5",
  "wk13:BUF-NE": "BUF -9.5, O/U 42.5",
- "wk13:HOU-PIT": "HOU -3, O/U 40.5",
- "wk13:DAL-SEA": "SEA -6.5, O/U 51.5"
+ "wk13:HOU-PIT": "HOU -2.5, O/U 39.5",
+ "wk13:DAL-SEA": "SEA -6.5, O/U 51.5",
+ "wk14:MIN-NE": "MIN -6, O/U 39.5",
+ "wk14:TB-BAL": "BAL -1.5, O/U 43.5",
+ "wk14:NO-CAR": "CAR -6.5, O/U 44.5",
+ "wk14:KC-CIN": "CIN -1.5, O/U 49.5",
+ "wk14:ATL-CLE": "CLE -1.5, O/U 40.5",
+ "wk14:TEN-DET": "DET -12.5, O/U 54.5",
+ "wk14:CHI-MIA": "CHI -15.5, O/U 44.5",
+ "wk14:DEN-NYJ": "DEN -3.5, O/U 42.5",
+ "wk14:IND-PHI": "PHI -3.5, O/U 42.5",
+ "wk14:HOU-WAS": "HOU -2.5, O/U 46.5",
+ "wk14:LAC-LV": "LV -3, O/U 42.5",
+ "wk14:NYG-SEA": "SEA -7, O/U 41.5",
+ "wk14:LAR-SF": "SF -3.5, O/U 46.5",
+ "wk14:BUF-GB": "BUF -3, O/U 46.5",
+ "wk14:PIT-JAX": "JAX -7, O/U 42.5"
 };
-const LINES_ASOF = "2026-12-01";
+const LINES_ASOF = "2026-12-02";
