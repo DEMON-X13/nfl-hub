@@ -992,6 +992,12 @@ def dk_read_times(data):
 # since a player missing from its list would otherwise be voided.
 SNAP_WAIT=72   # hours after kickoff before a finished game's missing snap counts turn the run red
 
+def _gid_of(r,games,w):
+    """the game of a row of zeros: its club's game of that week"""
+    for g in games.values():
+        if str(int(g['w']))==w and r['team'] in (g['h'],g['a']): return g['id']
+    return None
+
 def who_played(snap_rows,srows,rrows,stats,sched,pool,shown):
     """(snaps, zero, unplaced) from the snap counts.
 
@@ -1021,6 +1027,17 @@ def who_played(snap_rows,srows,rrows,stats,sched,pool,shown):
     def num(v):
         try: return float(v)
         except (TypeError,ValueError): return 0.0
+    # a PFR id the roster does not carry is learned from the weeks a name placed its rows (the player's club that week
+    # read from his stat line), then read in the weeks the name cannot be (a week with no stat line falls back to his
+    # club now, so a player since traded or released is placed nowhere: Cody White, LV's in weeks 8 and 9 of 2026 and
+    # MIN's by December); a PFR id names one player, and one the names gave two players is learned for neither
+    learned={}
+    for r in snap_rows:
+        p=(r.get('pfr_player_id') or '').strip(); gid=(r.get('game_id') or '').strip(); g=games.get(gid); team=(r.get('team') or '').strip()
+        if not p or p in pfr or not g or (r.get('position') or '').strip().upper() not in SKILL: continue
+        w=int(g['w']); m,_how=pool.match(r.get('player') or '',w,gid)
+        if m and pool.played.get((w,m))==team: learned.setdefault(p,set()).add(m)
+    learned={p:next(iter(ms)) for p,ms in learned.items() if len(ms)==1}
     clubs={}; unplaced={}; zero={}; zeroed=set()
     for r in snap_rows:
         gid=(r.get('game_id') or '').strip(); g=games.get(gid); team=(r.get('team') or '').strip()
@@ -1031,7 +1048,7 @@ def who_played(snap_rows,srows,rrows,stats,sched,pool,shown):
         off,de,st=num(r.get('offense_snaps')),num(r.get('defense_snaps')),num(r.get('st_snaps'))
         if off+de+st<=0: continue
         ppos=(r.get('position') or '').strip().upper()
-        pid=pfr.get((r.get('pfr_player_id') or '').strip())
+        pid=pfr.get((r.get('pfr_player_id') or '').strip()) or learned.get((r.get('pfr_player_id') or '').strip())
         if not pid and ppos in SKILL:
             m,_how=pool.match(r.get('player') or '',int(w),gid)
             if m and pool.team_in(int(w),m)==team: pid=m
@@ -1051,6 +1068,13 @@ def who_played(snap_rows,srows,rrows,stats,sched,pool,shown):
     for (w,gid,team),ids in sorted(clubs.items()):
         if (w,gid,team) in unplaced: continue
         snaps.setdefault(w,{}).setdefault(gid,{})[team]=sorted(ids)
+    # a club-game left out of the snaps for a row no player takes gets no rows of zeros either: the page reads
+    # a row of zeros and the club's snaps as one record of who played (the audit's V15), and a club left out
+    # waits on its snap counts, so its players with no stat line wait too (December 2026: nflverse's LV rows of
+    # weeks 8 and 9 gained Cody White, whom the roster could not place, and their zeros stood alone)
+    for w in list(zero):
+        zero[w]=[r for r in zero[w] if (w,_gid_of(r,games,w),r['team']) not in unplaced]
+        if not zero[w]: del zero[w]
     return snaps,zero,sorted(f"{n} ({gid} {team})" for (w,gid,team),ns in unplaced.items() for n in ns)
 
 def carry_snaps(prev,stats,srows,sched):

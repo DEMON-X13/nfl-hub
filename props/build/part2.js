@@ -13,7 +13,7 @@ let DATA_BUILD='baseline';   /* set by boot() once the payload is in; see loadPa
    only when rosters or depth charts do; this is the moment the payload was baked, so it
    moves on every run of the job and a published change always reaches every device. */
 let DATA_STAMP='baseline';
-const APP_BUILD='app v150 \u00b7 2026-11-24';
+const APP_BUILD='app v151 \u00b7 2026-12-03';
 const GAMES_URL='https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv';
 
 /* market catalogue */
@@ -74,8 +74,16 @@ let RSTAT={}, INJ={};
    writes the published ones in their place, so nothing a press read is ever saved with S. (app v108) The
    read is kept under its own key (espnKeepWrite); where S cannot be saved for room, that key is emptied
    and S saved again, so a kept read never costs the visitor their own state */
+/* (app v151) what a visitor made, alone: where the whole state does not fit in the browser's storage (5,086,506
+   characters by week 13 of 2026, the season's projections and actuals most of it), this is saved in its place, with no
+   data stamp, so the next load replays the season from the payload as after every publish and keeps these */
+const SLIM_KEEP=['parlay','saved','odds','stake','bookPrice','margin','gamesFetched','lastBackup'];
+function slimSave(v){ const o={build:v.build,dataBuild:v.dataBuild,slim:1,ui:{pb:v.ui&&v.ui.pb}};
+  for(const k of SLIM_KEEP) if(v[k]!=null) o[k]=v[k];
+  return o; }
 function save(){ clearTimeout(saveTimer); saveTimer=setTimeout(async()=>{ const v=typeof espnSavable==='function'?espnSavable(S):S; let r=await store.set(v);
-  if(r!=='saved'&&typeof espnKeepDrop==='function'&&espnKeepDrop()) r=await store.set(v);
+  if(r!=='saved'){ const sl=slimSave(v); r=await store.set(sl);
+    if(r!=='saved'&&typeof espnKeepDrop==='function'&&espnKeepDrop()) r=await store.set(sl); }
   $('saveState').textContent = r==='saved'?'Autosaved':'Not saved: export a backup'; },300); }
 
 /* ---------- ewma accumulator (matches pandas adjust=True) ----------
