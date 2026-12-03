@@ -1,6 +1,6 @@
 {
  "how": "X's placed parlays: what X Parlays shows, read only, on the site owner's devices (admin only: the admin link, #owner=<his Odds API key>, makes a browser his; no one else's page has the tab or reads this file, which stays public all the same). Claude keeps this file from the slips the owner sends in chat, through liveparlays/tools/add.py (a slip as a few short lines, each player placed on the week's schedule and rosters, refused where it cannot be); the page only reads it, on every load of the owner's browser, so a change here is what his devices see on their next load. A parlay is id (any name not used before), week, stake, price (the American odds it was placed at), payout (what it pays, stake included), note (optional) and legs. A leg needs: game (an index into games below), player (spelled as ESPN spells him), team, stat, line, side (over or under), and main (true for a book main line like 43.5, false for a 'N+' threshold). Stats: passing_yards, passing_tds, passing_interceptions, attempts, completions, carries, rushing_yards, receptions, receiving_yards, targets, scrim_yards, any_td, fg_made, fg_att, kick_pts, and ml or ats for a whole-game bet, total for the game's points. A whole-game bet takes line 0 (the spread for ats), team set to the side you are on, and player set to whatever you want it called; a total takes the line and side over or under. A line the book moved before X placed the bet is written as the line X took. A parlay X has cleared (settled, and no longer wanted on the page) stays here as history with \"cleared\": true and is not drawn. A finished one clears itself: the betting job marks it cleared (cleared_by auto, cleared_on the date) two Eastern days after its last game, once every game has a final in games.csv (liveparlays/tools/autoclear.py), so it shows in full on its game day and the next day. updated is when this file last changed what X Parlays shows.",
- "updated": "2026-12-02T08:17:47Z",
+ "updated": "2026-12-03T23:36:13Z",
  "games": [
   "2026_02_NO_BAL",
   "2026_02_PHI_TEN",
@@ -82,7 +82,8 @@
   "2026_12_BAL_HOU",
   "2026_12_ATL_MIN",
   "2026_12_LV_CLE",
-  "2026_12_CAR_TB"
+  "2026_12_CAR_TB",
+  "2026_13_KC_LA"
  ],
  "parlays": [
   {
@@ -3564,6 +3565,117 @@
    "cleared": true,
    "cleared_on": "2026-12-02",
    "cleared_by": "auto"
+  },
+  {
+   "id": "w13-dk-kcla-2",
+   "week": 13,
+   "stake": 1,
+   "price": 240,
+   "payout": 3.4,
+   "note": "same game",
+   "legs": [
+    {
+     "game": 81,
+     "player": "Chiefs",
+     "team": "KC",
+     "stat": "ml",
+     "line": 0,
+     "side": "over",
+     "main": false
+    },
+    {
+     "game": 81,
+     "player": "Chiefs at Rams",
+     "team": "LA",
+     "stat": "total",
+     "line": 43.5,
+     "side": "over",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "w13-dk-kcla-4",
+   "week": 13,
+   "stake": 1,
+   "price": 960,
+   "payout": 10.6,
+   "note": "same game · +20% boost",
+   "legs": [
+    {
+     "game": 81,
+     "player": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "passing_yards",
+     "line": 244.5,
+     "side": "under",
+     "main": true
+    },
+    {
+     "game": 81,
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "rushing_yards",
+     "line": 61.5,
+     "side": "over",
+     "main": true
+    },
+    {
+     "game": 81,
+     "player": "Blake Corum",
+     "team": "LA",
+     "stat": "any_td",
+     "line": 1,
+     "side": "over",
+     "main": false
+    },
+    {
+     "game": 81,
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "any_td",
+     "line": 1,
+     "side": "over",
+     "main": false
+    }
+   ]
+  },
+  {
+   "id": "w13-dk-kcla-3",
+   "week": 13,
+   "stake": 1,
+   "price": 214,
+   "payout": 3.14,
+   "note": "same game",
+   "legs": [
+    {
+     "game": 81,
+     "player": "Cyrus Allen",
+     "team": "KC",
+     "stat": "receptions",
+     "line": 1.5,
+     "side": "under",
+     "main": true
+    },
+    {
+     "game": 81,
+     "player": "Xavier Smith",
+     "team": "LA",
+     "stat": "receptions",
+     "line": 1.5,
+     "side": "under",
+     "main": true
+    },
+    {
+     "game": 81,
+     "player": "Travis Kelce",
+     "team": "KC",
+     "stat": "receptions",
+     "line": 3.5,
+     "side": "over",
+     "main": true
+    }
+   ]
   }
  ]
 }
