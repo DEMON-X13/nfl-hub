@@ -6778,22 +6778,40 @@ setTimeout(async()=>{
                   `${lab}: a reload put it back (ESPN_OUT ${JSON.stringify(r.ESPN_OUT[g0.id]||null)}), or set its player half aside as given way to a publish, or ${alone?'kept the game':'not its game lines'}: ${why(r)}`);
                 W.wording(h<SH?/ · no player lines yet\b/.test(r.st0||''):!/no player lines yet|newer prices published since/.test(r.st0||''),`${lab}: its status line reads "${r.st0}"`); }
             });
-            /* 5. no room to save the visitor's state beside a kept read (the storage stub refusing S's first save,
-               the browser's own store too): save() empties the key and saves S on its second try, and the read
-               is not written again on this load (ESPN_KEEP_OFF); with no kept read, a refused save is tried once */
+            /* 5. no room to save the visitor's state beside a kept read (the storage stub refusing S's saves, the browser's own
+               store too). (app v151) save() tries the whole state, then the visitor's own state alone (slimSave: the builds, slim,
+               the Parlay Builder's choices and what a load keeps across a bake, never the season, which the reload replays) beside
+               the kept read; only where that is refused too does it empty the key and try the slim state again, the read then not
+               written again on this load (ESPN_KEEP_OFF). Until app v151 the key was emptied first, and lost for nothing whenever the
+               season alone would not fit (5,086,506 characters by week 13 of 2026) */
             await kcase(`no room to save the visitor's state`,async()=>{
             { const KS=F('KEY'), set0=w.storage.set, si0=w.Storage.prototype.setItem; let refuse=0, tries=0;
-              try{ LS.setItem(KK,kept1||JSON.stringify({v:1,season:SEASON,saved:0,games:{}}));
+              const SK=['parlay','saved','odds','stake','bookPrice','margin','gamesFetched','lastBackup'];
+              const slimOk=sl=>{ const SV0=F('S'); return !!sl&&sl.slim===1&&sl.build===SV0.build&&sl.dataBuild===SV0.dataBuild&&!('dataStamp' in sl)
+                &&!('sched' in sl)&&!('projections' in sl)&&!('actuals' in sl)&&JSON.stringify(sl.ui&&sl.ui.pb)===JSON.stringify(SV0.ui&&SV0.ui.pb)
+                &&SK.every(k=>SV0[k]==null?!(k in sl):JSON.stringify(sl[k])===JSON.stringify(SV0[k]))
+                &&Object.keys(sl).every(k=>['build','dataBuild','slim','ui',...SK].includes(k)); };
+              try{ const keptBody=kept1||JSON.stringify({v:1,season:SEASON,saved:0,games:{}}); LS.setItem(KK,keptBody);
                 w.storage.set=async(k,v)=>{ tries++; if(refuse>0) throw new Error('QuotaExceededError (made up by the audit)'); mem=v; return true; };
                 w.Storage.prototype.setItem=function(k,v){ if(k===KS&&refuse>0){ refuse--; throw new w.DOMException('made up by the audit','QuotaExceededError'); } return si0.call(this,k,v); };
+                /* the whole state refused: the slim state saved beside the kept read, which stays */
                 refuse=1; tries=0; mem=null; F('save')(); await sleep(500);
-                const off=F('ESPN_KEEP_OFF'), left=lsGet(), sv=parse(mem), said=txt(d.getElementById('saveState'));
-                chk(tries===2&&left===null&&off===true&&!!sv&&Array.isArray(sv.sched),`with no room to save the visitor's state beside a kept read, save() did not empty ${KK} and save on a second try: ${tries} tries, the key ${left===null?'emptied':'kept'}, ESPN_KEEP_OFF ${off}, S ${sv?'saved':'not saved'}`);
-                W.wording(said==='Autosaved',`after the kept read gave way to the visitor's state, the save line reads "${said}"`);
-                const wr=F('espnKeepWrite')();
-                chk(wr===false&&lsGet()===null,`after the kept read gave way to the visitor's state, it was written again on the same load`);
-                setVar('ESPN_KEEP_OFF',false); LS.removeItem(KK); refuse=1; tries=0; F('save')(); await sleep(500);
-                chk(tries===1&&F('ESPN_KEEP_OFF')===false,`with no kept read, a save with no room was tried ${tries} times, or turned the keeping off`);
+                { const sl=parse(mem), said=txt(d.getElementById('saveState'));
+                  chk(tries===2&&lsGet()!==null&&F('ESPN_KEEP_OFF')===false&&slimOk(sl),`with no room for the whole state, save() did not save the visitor's own state alone (slimSave) beside the kept read on its second try: ${tries} tries, the key ${lsGet()===null?'emptied':'kept'}, ESPN_KEEP_OFF ${F('ESPN_KEEP_OFF')}, saved ${sl?Object.keys(sl).join(','):'nothing'}`);
+                  W.wording(said==='Autosaved',`after the slim state was saved, the save line reads "${said}"`); }
+                /* the slim state refused too: the kept read gives way, the slim state saved on the third try */
+                refuse=2; tries=0; mem=null; F('save')(); await sleep(500);
+                { const sl=parse(mem), said=txt(d.getElementById('saveState'));
+                  chk(tries===3&&lsGet()===null&&F('ESPN_KEEP_OFF')===true&&slimOk(sl),`with no room for the slim state beside a kept read, save() did not empty ${KK} and save it on a third try: ${tries} tries, the key ${lsGet()===null?'emptied':'kept'}, ESPN_KEEP_OFF ${F('ESPN_KEEP_OFF')}, saved ${sl?Object.keys(sl).join(','):'nothing'}`);
+                  W.wording(said==='Autosaved',`after the kept read gave way to the visitor's state, the save line reads "${said}"`);
+                  const wr=F('espnKeepWrite')();
+                  chk(wr===false&&lsGet()===null,`after the kept read gave way to the visitor's state, it was written again on the same load`); }
+                /* no kept read: the whole state refused, the slim state saved on the second try, the keeping left on */
+                setVar('ESPN_KEEP_OFF',false); LS.removeItem(KK); refuse=1; tries=0; mem=null; F('save')(); await sleep(500);
+                chk(tries===2&&F('ESPN_KEEP_OFF')===false&&slimOk(parse(mem)),`with no kept read, a save with no room was not tried again with the visitor's own state alone, or turned the keeping off: ${tries} tries`);
+                /* room for the whole state: saved whole, as before */
+                refuse=0; tries=0; mem=null; F('save')(); await sleep(500);
+                { const sv=parse(mem); chk(tries===1&&!!sv&&Array.isArray(sv.sched)&&!sv.slim,`with room, save() did not save the whole state on its first try: ${tries} tries`); }
               } finally{ w.storage.set=set0; w.Storage.prototype.setItem=si0; setVar('ESPN_KEEP_OFF',post.ESPN_KEEP_OFF); try{ if(kept1==null) LS.removeItem(KK); else LS.setItem(KK,kept1); }catch(e){}
                 F('save')(); await sleep(400); } }
             });

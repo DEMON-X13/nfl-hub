@@ -143,7 +143,35 @@ def d():
     roster = [dict(r, team='DAL', pfr_id='ElseGu00') if r['gsis_id'] == '00-T-ELSE' else r for r in ROSTER]
     snaps2, zero2, unplaced2 = run(fixed, roster=roster)
     chk((snaps2.get('5') or {}).get(G2) == {'DAL': ['00-T-ELSE']} and not unplaced2, f'D: a club whose rows are all placed is in: {(snaps2.get("5") or {}).get(G2)}')
+    # (December 2026) a club left out for a row no player takes gets no row of zeros either, though one of its own
+    # took a snap in his role with no stat line: the zeros and the snaps are one record (the audit's V15); placed,
+    # the club is in, and he is listed and zeroed
+    te = ros('00-T-DALTE', 'DAL', 'TE', 'Dal Te', 'DalTe000'); tes = snap(G2, 'Dal Te', 'DalTe000', 'TE', 'DAL', 'TB', 20)
+    snaps3, zero3, unplaced3 = run(SNAPS + [tes], roster=ROSTER + [te])
+    chk(unplaced3 and G2 not in (snaps3.get('5') or {}) and not [r for r in zero3.get('5', []) if r['team'] == 'DAL'],
+        f'D: a club left out of the snaps has no row of zeros: {[r["player_id"] for r in zero3.get("5", []) if r["team"] == "DAL"]}')
+    snaps4, zero4, unplaced4 = run(fixed + [tes], roster=roster + [te])
+    chk(not unplaced4 and '00-T-DALTE' in ((snaps4.get('5') or {}).get(G2) or {}).get('DAL', []) and [r for r in zero4.get('5', []) if r['player_id'] == '00-T-DALTE'],
+        'D: with every row placed, the tight end is listed in the snaps and has his row of zeros')
 case('D', d)
+
+def d2():
+    # (December 2026) a player the roster lists with no PFR id, at another club now, placed in a week with no stat line by
+    # the PFR id his named rows of other weeks gave: Cody White, LV's in weeks 1 to 10 of 2026, a Viking by December, whose
+    # snaps of weeks 8 and 9 (no stat line) were placed nowhere, so LV's two games had no snaps
+    G0 = f'{S}_04_SF_ARI'
+    sched = SCHED + [{'id': G0, 'w': 4, 'd': f'{S}-10-04', 't': '16:25', 'a': 'SF', 'h': 'ARI', 'hs': 10, 'as': 13}]
+    roster = ROSTER + [ros('00-T-GONE', 'MIN', 'WR', 'Gone Man')]
+    w4 = dict(stat('00-T-GONE', 'SF', 'ARI', G0, 'WR', 'Gone Man', receptions=2, targets=3, receiving_yards=18), week='4')
+    srows = SROWS + [w4]
+    rows = SNAPS + [dict(snap(G0, 'Gone Man', 'GoneMa00', 'WR', 'SF', 'ARI', 30), week='4'), snap(G1, 'Gone Man', 'GoneMa00', 'WR', 'SF', 'SEA', 25)]
+    pool = names.Pool(roster, srows, sched)
+    shown = {r['player_id'] for r in srows if r['position'] in weekly.SKILL}
+    snaps, zero, unplaced = weekly.who_played(rows, srows, roster, stats_of(srows), sched, pool, shown)
+    chk('00-T-GONE' in ((snaps.get('5') or {}).get(G1) or {}).get('SF', []) and not [u for u in unplaced if 'Gone Man' in u],
+        f'D2: a player traded since, with no PFR id on the roster, placed in his week with no stat line by his PFR id: {unplaced}')
+    chk([r for r in zero.get('5', []) if r['player_id'] == '00-T-GONE' and r['team'] == 'SF'], 'D2: and given his row of zeros there, at the club he played for')
+case('D2', d2)
 
 def e():
     snaps, zero, _ = run()

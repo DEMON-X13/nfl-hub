@@ -1372,6 +1372,18 @@ test_who_played.py` holds the bake to its cases (PFR id, name, special teams onl
 traded since, a name no player takes, the carry and the overdue rule, `weekly.bake` end to end). Never
 tune the model on the 2026 results these rows add.
 
+**A club-game's rows of zeros follow its snaps, and a PFR id is learned across weeks** (3 December 2026, after the props
+job was refused from 2 December 10:33 UTC: the audit's V15 found rows of zeros for four Raiders in 2026_08_LV_NYJ and
+2026_09_LV_SF with no snaps entry behind them). nflverse's LV snap rows of those weeks named Cody White (a receiver of LV's
+in weeks 1 to 10 and a Viking by December) with no stat line, and the roster carries no PFR id for him, so his rows were
+placed by name, which reads his club in a week with no stat line as his club now: unplaced, the two club-games were left
+out of `snaps` (as they must be: a player with no stat line there might be him under another name) while their other
+players' rows of zeros were written all the same. Two changes in `who_played`: a club-game left out of the snaps gets no
+row of zeros either (its players with no stat line wait, as the snaps' rule has it), and a PFR id the roster lacks is learned
+from the weeks a name placed its rows by the player's stat line that week (a PFR id names one player; one the names gave
+two players is learned for neither) and read in the weeks the name cannot be, so Cody White is placed at LV in weeks 8 and
+9. `test_who_played.py`'s D and D2 hold both, each failing without its change.
+
 **Who starts** (app v104, `patch_who_starts.py`, after the job failures of 13 October 2026). The payload
 carries every player the depth chart lists at a position the page projects who is on a roster (ACT,
 DEV or INA), not only those with a row last season (`payload.py`): a backup who has not played since
@@ -2915,6 +2927,17 @@ parlay leaves the page on every device only by the file (`"cleared": true`, by h
 `autoclear.py`). With some cleared a quiet line at the foot says how many, with Show it (them) again;
 with every one cleared that line is the card ("You cleared 2 parlays on this device"), and Show them
 again empties the list with no window. `smoke_live.js` section O holds all of it, on the admin's browser.
+
+**The visitor's own state when the season will not fit** (app v151, `patch_slim_save.py`, 3 December 2026). The Elo
+job's page smoke failed from 2 December 00:14 UTC with "the prop model did not save its state under its own key": S as
+`save()` writes it had grown to 5,086,506 characters by week 13 (the frozen projections 2.59 million, the actuals 1.67
+million), past the 5,000,000 a browser's local storage gives an origin (shared on `demon-x13.github.io` by every hub), so
+every visitor's builder, stake, typed price and Parlay Builder choices were saved nowhere and lost on reload (and every
+kept Refresh odds read with them: `save()` emptied `props_press_v1` before trying again, for nothing). Where the whole state
+does not fit, `save()` writes `slimSave(S)` beside the kept read, and empties the read only where that is refused too: the
+model's and the data's builds, `slim:1`, `ui.pb` and what a load keeps across a bake (`SLIM_KEEP`: parlay, saved, odds,
+stake, bookPrice, margin, gamesFetched, lastBackup), with no data stamp, so the next load replays the season from the payload
+silently as after every publish. A state that fits is saved whole.
 
 **The admin link** (`nflbets/build/admin.js`, the owner's calls of 20 October 2026: "okay maybe we can do that and move X
 Parlays and X Bet Log in there for my eyes only", and then "Hide only, build it": the tabs hidden, the files left

@@ -5481,16 +5481,25 @@ function run(state, url = SITE, espn = null, noState = false, { seed = null, fil
           'the suggestions\' signature (the levels\', the Top 50 lines\' or a set\'s) still carries the Elo state: ' + w.eval('getPbTiers().sig')); } }
     /* the Props game view: the same shield on a ranked player's row */
     { [...d.querySelectorAll('#tabs button')].find(x => x.dataset.tab === 'slate').click(); await wait(60);
-      const S = w.eval('S'); const top = eloP.groups.QB.top[0];
-      const g = S.sched.find(x => (x.h === top.team || x.a === top.team) && !w.eval('gameStarted')(x)) || S.sched.find(x => x.h === top.team || x.a === top.team);
-      S.ui.game = g.id; w.eval('renderGame()'); await wait(120);
-      const row = d.querySelector(`button.plrbtn[data-open="${top.id}"]`);
-      chk(!!row && !!row.querySelector('.who .pe-badge svg.tierbadge') && new RegExp('#' + top.rank + '\\b').test(txt(row.querySelector('.pe-badge'))), 'the top quarterback\'s row in the Props game view has no shield: ' + (row ? txt(row).slice(0, 80) : 'no row for ' + top.name + ' in ' + g.id));
+      /* (3 December 2026) the highest-ranked quarterback whose club's game draws his row: the top one on the week's
+         data may have no game to come and none drawn (Brock Purdy, out for SF's week-13 game, with SF's next week
+         not the page's), which is the week's, never the page's fault; a game to come first, then any of his club's */
+      const S = w.eval('S'), started = w.eval('gameStarted'); let top = null, g = null, row = null;
+      for (const pass of [false, true]) { for (const q of eloP.groups.QB.top) {
+          const gg = S.sched.find(x => (x.h === q.team || x.a === q.team) && (pass || !started(x)));
+          if (!gg) continue;
+          S.ui.game = gg.id; w.eval('renderGame()'); await wait(60);
+          const r = d.querySelector(`button.plrbtn[data-open="${q.id}"]`);
+          if (r) { top = q; g = gg; row = r; break; } }
+        if (row) break; }
+      if (!row) { console.log('  (no ranked quarterback has a row on a game page this week: the shield on a game view is not held)'); S.ui.game = null; w.eval('renderSlate()'); }
+      else {
+      chk(!!row.querySelector('.who .pe-badge svg.tierbadge') && new RegExp('#' + top.rank + '\\b').test(txt(row.querySelector('.pe-badge'))), 'the top quarterback\'s row in the Props game view has no shield: ' + txt(row).slice(0, 80) + ' in ' + g.id);
       chk(row.querySelector('.who').firstElementChild.classList.contains('pe-badge'), 'the shield is not in front of the name on the game view');
       chk(d.querySelectorAll(`button.plrbtn[data-open="${top.id}"] .pe-badge`).length === 1, 'the game view row has more than one shield');
       w.eval('renderGame()'); await wait(60);
       chk(d.querySelectorAll(`button.plrbtn[data-open="${top.id}"] .pe-badge`).length === 1, 'redrawing the game doubled or lost the shield');
-      S.ui.game = null; w.eval('renderSlate()'); }
+      S.ui.game = null; w.eval('renderSlate()'); } }
     /* (app v138) the market + form card at the top of the Track Record (off the bar) is gone with market + form: none drawn,
        a redraw neither */
     { w.eval('renderTrack()'); await wait(80);
