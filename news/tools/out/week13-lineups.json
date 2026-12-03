@@ -317,7 +317,7 @@
   },
   "ATL": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -387,7 +387,8 @@
      {
       "id": "00-0037815",
       "n": "Cameron Thomas",
-      "pos": "DE"
+      "pos": "DE",
+      "q": "questionable: groin"
      },
      {
       "id": "00-0039859",
@@ -527,7 +528,7 @@
   },
   "CHI": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -560,7 +561,8 @@
      {
       "id": "00-0038932",
       "n": "Darnell Wright",
-      "pos": "T"
+      "pos": "T",
+      "q": "questionable: calf"
      }
     ],
     "rb": [
@@ -630,14 +632,14 @@
   },
   "CIN": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
       "id": "00-0036442",
       "n": "Joe Burrow",
       "pos": "QB",
-      "q": "questionable: ankle"
+      "q": "questionable: ankle, not practising"
      }
     ],
     "ol": [
@@ -689,7 +691,7 @@
       "id": "00-0036410",
       "n": "Tee Higgins",
       "pos": "WR",
-      "q": "questionable: hamstring, not practising"
+      "q": "questionable: hamstring"
      },
      {
       "id": "00-0034829",
@@ -1706,7 +1708,7 @@
   },
   "PHI": {
    "kick": "2026-12-06T21:05Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -1763,7 +1765,7 @@
       "id": "00-0036912",
       "n": "DeVonta Smith",
       "pos": "WR",
-      "q": "questionable: glute, not practising"
+      "q": "questionable: glute"
      },
      {
       "id": "00-0040867",
@@ -2133,7 +2135,7 @@
   },
   "CAR": {
    "kick": "2026-12-06T21:25Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -2146,7 +2148,8 @@
      {
       "id": "00-0037196",
       "n": "Rasheed Walker",
-      "pos": "T"
+      "pos": "T",
+      "q": "questionable: groin"
      },
      {
       "id": "00-0036417",
@@ -2196,14 +2199,16 @@
      {
       "id": "00-0037005",
       "n": "Tommy Tremble",
-      "pos": "TE"
+      "pos": "TE",
+      "q": "questionable: knee"
      }
     ],
     "front": [
      {
       "id": "00-0036934",
       "n": "Jaelan Phillips",
-      "pos": "OLB"
+      "pos": "OLB",
+      "q": "questionable: knee"
      },
      {
       "id": "00-0037244",
@@ -2211,8 +2216,8 @@
       "pos": "ILB"
      },
      {
-      "id": "00-0036305",
-      "n": "Trevis Gipson",
+      "id": "00-0037007",
+      "n": "Patrick Jones II",
       "pos": "OLB"
      }
     ],
@@ -2342,7 +2347,7 @@
   },
   "BUF": {
    "kick": "2026-12-06T21:25Z",
-   "built_at": "2026-12-02T09:29:02.087Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -2382,7 +2387,8 @@
      {
       "id": "00-0037248",
       "n": "James Cook",
-      "pos": "RB"
+      "pos": "RB",
+      "q": "questionable: illness, not practising"
      },
      {
       "id": "00-0035537",
@@ -2662,7 +2668,7 @@
   },
   "PIT": {
    "kick": "2026-12-07T01:20Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-03T20:58:18.617Z",
    "units": {
     "qb": [
      {
@@ -2702,7 +2708,8 @@
      {
       "id": "00-0037228",
       "n": "Jaylen Warren",
-      "pos": "RB"
+      "pos": "RB",
+      "q": "not practising"
      },
      {
       "id": "00-0036139",
@@ -2714,7 +2721,8 @@
      {
       "id": "00-0035640",
       "n": "DK Metcalf",
-      "pos": "WR"
+      "pos": "WR",
+      "q": "questionable: groin"
      },
      {
       "id": "00-0041489",
@@ -2724,7 +2732,8 @@
      {
       "id": "00-0036894",
       "n": "Pat Freiermuth",
-      "pos": "TE"
+      "pos": "TE",
+      "q": "questionable: illness, not practising"
      }
     ],
     "front": [
