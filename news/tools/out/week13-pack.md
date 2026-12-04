@@ -54,9 +54,9 @@ Kansas City Chiefs, ESPN headlines:
 Los Angeles Rams, injuries:
 - Tyler Higbee (TE) Active: Higbee brought in two of three targets for 33 yards in the Rams' 17-10 loss to the Chiefs on Thursday.
 - Matthew Stafford (QB) Questionable, Shoulder: Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) "will get imaging done" Friday, Adam Grosbard of The Orange County Register reports.
-- Myles Garrett (DE) Questionable, Hamstring: Garrett said after Thursday's Week 13 loss to Kansas City that he hurt both of his hamstrings at different points during the game but added that he expects to be available in Week 14 against San Francisco, Adam Grosbard of The Orange County Register reports.
 - Kyren Williams (RB) Active: Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday.
 - Blake Corum (RB) Active: Corum rushed 19 times for 107 yards and brought in both targets for three yards in the Rams' 17-10 loss to the Chiefs on Thursday.
+- Myles Garrett (DE) Questionable, Hamstring: Garrett (hamstring) is questionable to return to Thursday night's game against the Chiefs.
 - Ethan Evans (P) Questionable, Knee: Evans (knee) is questionable to return to Thursday night's game against the Chiefs, Sarah Barshop of ESPN.com reports.
 - Ty Simpson (QB) Out, Coach's Decision: Simpson (coach's decision) is inactive and serving as the Rams' emergency third quarterback Thursday versus the Chiefs, Sarah Barshop of ESPN.com reports.
 - Coleman Shelton (C) Out, Hamstring: inactive
@@ -89,7 +89,7 @@ Los Angeles Rams, ESPN headlines:
 - 2026-11-26 Packers' Micah Parsons calls for accountability after Rams run wild <https://www.espn.com/nfl/story/_/id/50602564/packers-micah-parsons-accountability-rams-return>
 
 ### Detroit Lions at Atlanta Falcons
-Sun, Dec 6, 1:00 PM ET, CBS, Mercedes-Benz Stadium, Atlanta. Line: DET -5.5, O/U 54.5
+Sun, Dec 6, 1:00 PM ET, CBS, Mercedes-Benz Stadium, Atlanta. Line: DET -4.5, O/U 54.5
 
 Searches to run:
 - "Detroit Lions Atlanta Falcons preview week 13"
@@ -462,6 +462,7 @@ Green Bay Packers, injuries:
 - MarShawn Lloyd (RB) Active: Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams.
 
 Green Bay Packers, ESPN headlines:
+- 2026-12-04 Is this Josh Jacobs' final chance to fix Packers' run game? <https://www.espn.com/nfl/story/_/id/50678745/green-bay-packes-josh-jacobs-fix-rushing-game>
 - 2026-12-04 Packers look to stem a 2-game slide and start a playoff push against the struggling Saints <http://www.espn.com/nfl/preview?gameId=401873099>
 - 2026-12-03 Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays <https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints>
 - 2026-12-02 What's missing from Packers' formula for sustained winning? <https://www.espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense>
@@ -469,7 +470,6 @@ Green Bay Packers, ESPN headlines:
 - 2026-11-26 Packers' Micah Parsons calls for accountability after Rams run wild <https://www.espn.com/nfl/story/_/id/50602564/packers-micah-parsons-accountability-rams-return>
 - 2026-11-26 Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers <http://www.espn.com/nfl/recap?gameId=401873079>
 - 2026-11-26 Rams take Packers' dinner in first Thanksgiving Eve game <https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers>
-- 2026-11-26 Rams' Kam Kinchens ejected as hit leaves Packers' Christian Watson concussed <https://www.espn.com/nfl/story/_/id/50600753/rams-kam-kinchens-ejected-hit-christian-watson>
 
 New Orleans Saints, injuries:
 - Noah Fant (TE) Questionable, Calf: Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports.
@@ -546,14 +546,14 @@ San Francisco 49ers, injuries:
 - Khalid Kareem (DE) Active
 
 San Francisco 49ers, ESPN headlines:
+- 2026-12-04 Giants' defining stretch: For real or best of the rest? <https://www.espn.com/nfl/story/_/id/50666909/new-york-giants-tipping-point-week-13>
+- 2026-12-04 Do the 49ers have the best red zone offense ever? Here's what the numbers say <https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle>
 - 2026-12-03 49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants <http://www.espn.com/nfl/preview?gameId=401873095>
 - 2026-12-03 Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game <https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk>
 - 2026-12-01 How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks <https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner>
 - 2026-11-30 49ers optimistic QB Purdy will return to practice this week <https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week>
 - 2026-11-30 Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game <https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks>
 - 2026-11-30 Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17 <http://www.espn.com/nfl/recap?gameId=401873091>
-- 2026-11-28 49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks <https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks>
-- 2026-11-27 Can the 49ers lock up the NFC West after exceeding preseason expectations? <https://www.espn.com/nfl/story/_/id/50582755/san-francisco-49ers-nfc-west-playoffs-seeding>
 
 New York Giants, injuries:
 - Francis Mauigoa (OT) Questionable, Neck: Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports.
@@ -583,6 +583,7 @@ New York Giants, injuries:
 - J.C. Davis (OT) Active
 
 New York Giants, ESPN headlines:
+- 2026-12-04 Giants' defining stretch: For real or best of the rest? <https://www.espn.com/nfl/story/_/id/50666909/new-york-giants-tipping-point-week-13>
 - 2026-12-03 Von Miller says he can still contribute as he joins Giants <https://www.espn.com/nfl/story/_/id/50678895/von-miller-says-contribute-joins-giants>
 - 2026-12-03 49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants <http://www.espn.com/nfl/preview?gameId=401873095>
 - 2026-12-03 Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game <https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk>
@@ -590,7 +591,6 @@ New York Giants, ESPN headlines:
 - 2026-12-02 Sources: Giants QB Jameis Winston has minor hamstring injury, may still play <https://www.espn.com/nfl/story/_/id/50664685/sources-giants-qb-jameis-winston-minor-hamstring-injury>
 - 2026-12-01 Giants waive safety Jason Pinnock after he was healthy scratch Sunday <https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock>
 - 2026-11-30 Betting buzz: New York the Giant favorite in a new NFC East <https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads>
-- 2026-11-30 Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss <https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense>
 
 ### Los Angeles Chargers at Tampa Bay Buccaneers
 Sun, Dec 6, 1:00 PM ET, CBS, Raymond James Stadium, Tampa. Line: TB -6, O/U 41.5
@@ -667,8 +667,8 @@ Tampa Bay Buccaneers, injuries:
 - Benjamin Morrison (CB) Injured Reserve, Hamstring: The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.
 
 Tampa Bay Buccaneers, ESPN headlines:
+- 2026-12-04 The strange case of the NFL player who never was <https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media>
 - 2026-12-03 Chargers face Buccaneers in matchup of struggling teams <http://www.espn.com/nfl/preview?gameId=401873101>
-- 2026-12-03 Fantasy football buzz: Cam Ward, CeeDee Lamb and the top 10 stats to know <https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis>
 - 2026-12-02 Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers <https://www.espn.com/espn/story/_/id/50660974/chuba-hubbard-steals-show-mnf-continues-phenomenal-run-carolina-panthers>
 - 2026-12-02 Warren Sapp arrested, accused of shoving officer after records request <https://www.espn.com/nfl/story/_/id/50658525/warren-sapp-arrested-accused-shoving-officer-records-request>
 - 2026-12-01 Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller <https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes>
@@ -883,13 +883,13 @@ Carolina Panthers, injuries:
 
 Carolina Panthers, ESPN headlines:
 - 2026-12-03 Bryce Young and the surging Panthers face their biggest challenge yet, with the Vikings on the road <http://www.espn.com/nfl/preview?gameId=401873106>
-- 2026-12-03 Fantasy football buzz: Cam Ward, CeeDee Lamb and the top 10 stats to know <https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis>
 - 2026-12-02 Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks <https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks>
 - 2026-12-02 Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers <https://www.espn.com/espn/story/_/id/50660974/chuba-hubbard-steals-show-mnf-continues-phenomenal-run-carolina-panthers>
 - 2026-12-01 Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve <https://www.espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir>
 - 2026-12-01 Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead <https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead>
 - 2026-12-01 Buccaneers lose again, but Mayfield's struggles 'not injury-related at all' <https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss>
 - 2026-12-01 Panthers, Chuba Hubbard run over Bucs in NFC South showdown <https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12>
+- 2026-12-01 Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs <http://www.espn.com/nfl/recap?gameId=401873094>
 
 Minnesota Vikings, injuries:
 - Myles Price (WR) Questionable, Groin: Price (groin) did not participate in practice Thursday.
@@ -919,6 +919,7 @@ Minnesota Vikings, injuries:
 - Harrison Smith (S) Active: Smith (thigh) is active for Sunday's game against the Falcons.
 
 Minnesota Vikings, ESPN headlines:
+- 2026-12-04 Adrian "All Day" Peterson inducted into ESPN Fantasy Football Hall of Fame <https://www.espn.com/fantasy/football/story/_/id/50684414/fantasy-football-hall-fame-adrian-peterson>
 - 2026-12-03 QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins <https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins>
 - 2026-12-03 Bryce Young and the surging Panthers face their biggest challenge yet, with the Vikings on the road <http://www.espn.com/nfl/preview?gameId=401873106>
 - 2026-12-03 The nuance behind Vikings rookie Caleb Banks' tough season <https://www.espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores>
@@ -926,7 +927,6 @@ Minnesota Vikings, ESPN headlines:
 - 2026-11-30 Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks? <https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions>
 - 2026-11-30 Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation <https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause>
 - 2026-11-30 A sweet reunion: Falcons gift Kirk Cousins his favorite pound cake <https://www.espn.com/nfl/story/_/id/50638833/vikings-qb-kirk-cousins-falcons-gift-pound-cake>
-- 2026-11-29 Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team <http://www.espn.com/nfl/recap?gameId=401873084>
 
 ### Buffalo Bills at New England Patriots
 Sun, Dec 6, 4:25 PM ET, CBS, Gillette Stadium, Foxborough. Line: BUF -8.5, O/U 44.5
@@ -1134,6 +1134,7 @@ Dallas Cowboys, injuries:
 - Dak Prescott (QB) Active: Prescott completed 19 of 28 passes for 291 yards and two touchdowns with one interception in Thursday's 39-38 loss to the Eagles. He added 19 yards and a TD on two carries.
 
 Dallas Cowboys, ESPN headlines:
+- 2026-12-04 The strange case of the NFL player who never was <https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media>
 - 2026-12-03 Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night <http://www.espn.com/nfl/preview?gameId=401873108>
 - 2026-12-03 Pass rusher Von Miller staying in NFC East after Giants claim him off waivers <https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers>
 - 2026-12-02 Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season <https://www.espn.com/nfl/story/_/id/50665449/source-cowboys-og-bass-arthroscopic-surgery-knee>
@@ -1141,7 +1142,6 @@ Dallas Cowboys, ESPN headlines:
 - 2026-12-01 Cowboys waive pass rusher Von Miller, NFL's active sacks leader <https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader>
 - 2026-12-01 Seahawks decide to stick with QB Darnold next week vs. Cowboys <https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys>
 - 2026-11-30 Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks? <https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions>
-- 2026-11-30 Dak Prescott's red-hot November goes to waste for Cowboys <https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles>
 
 Seattle Seahawks, injuries:
 - Uchenna Nwosu (LB) Questionable, Ankle: Nwosu (ankle) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.
