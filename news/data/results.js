@@ -920,6 +920,7 @@ const LINES = {
  "wk14:MIN-NE": "MIN -6, O/U 39.5",
  "wk14:TB-BAL": "BAL -1.5, O/U 43.5",
  "wk14:NO-CAR": "CAR -6.5, O/U 44.5",
+ "wk14:KC-CIN": "KC -1.5, O/U 48.5",
  "wk14:ATL-CLE": "CLE -1.5, O/U 40.5",
  "wk14:TEN-DET": "DET -12.5, O/U 55.5",
  "wk14:CHI-MIA": "CHI -15.5, O/U 44.5",
@@ -928,6 +929,7 @@ const LINES = {
  "wk14:HOU-WAS": "HOU -2.5, O/U 46.5",
  "wk14:LAC-LV": "LV -3, O/U 42.5",
  "wk14:NYG-SEA": "SEA -7, O/U 41.5",
+ "wk14:LAR-SF": "SF -3.5, O/U 46.5",
  "wk14:BUF-GB": "BUF -3, O/U 46.5",
  "wk14:PIT-JAX": "JAX -7, O/U 42.5"
 };

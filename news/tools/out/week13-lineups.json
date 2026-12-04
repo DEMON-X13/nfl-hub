@@ -211,7 +211,7 @@
   },
   "DET": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-03T17:11:56.447Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -240,7 +240,7 @@
       "id": "00-0040728",
       "n": "Tate Ratledge",
       "pos": "G",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      },
      {
       "id": "00-0041439",
@@ -845,7 +845,7 @@
   },
   "GB": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -874,7 +874,7 @@
       "id": "00-0029592",
       "n": "Kevin Zeitler",
       "pos": "G",
-      "q": "questionable: back, not practising"
+      "q": "questionable: back"
      },
      {
       "id": "00-0040726",
@@ -919,7 +919,7 @@
       "id": "00-0039112",
       "n": "Lukas Van Ness",
       "pos": "OLB",
-      "q": "questionable: toe"
+      "q": "questionable: toe, not practising"
      },
      {
       "id": "00-0038398",
@@ -954,7 +954,7 @@
   },
   "NO": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -996,8 +996,7 @@
      {
       "id": "00-0036973",
       "n": "Travis Etienne",
-      "pos": "RB",
-      "q": "not practising"
+      "pos": "RB"
      },
      {
       "id": "00-0033906",
@@ -1277,7 +1276,7 @@
   },
   "LAC": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -1294,10 +1293,9 @@
       "pos": "T"
      },
      {
-      "id": "00-0041105",
-      "n": "Logan Taylor",
-      "pos": "G",
-      "q": "not practising: concussion"
+      "id": "00-0038103",
+      "n": "Cole Strange",
+      "pos": "G"
      },
      {
       "id": "00-0041392",
@@ -1489,7 +1487,7 @@
   },
   "WAS": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -1513,13 +1511,12 @@
       "id": "00-0033082",
       "n": "Lucas Patrick",
       "pos": "C",
-      "q": "questionable: back, not practising"
+      "q": "questionable: back"
      },
      {
       "id": "00-0036618",
       "n": "Sam Cosmi",
-      "pos": "G",
-      "q": "not practising: knee"
+      "pos": "G"
      },
      {
       "id": "00-0040686",
@@ -1562,8 +1559,7 @@
      {
       "id": "00-0036940",
       "n": "Odafe Oweh",
-      "pos": "OLB",
-      "q": "not practising: hip"
+      "pos": "OLB"
      },
      {
       "id": "00-0034302",
@@ -1597,7 +1593,7 @@
   },
   "TEN": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -1680,7 +1676,7 @@
       "id": "00-0034805",
       "n": "John Franklin-Myers",
       "pos": "DE",
-      "q": "questionable: back, not practising"
+      "q": "questionable: back"
      }
     ],
     "db": [
@@ -2447,7 +2443,7 @@
   },
   "NE": {
    "kick": "2026-12-06T21:25Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -2461,7 +2457,7 @@
       "id": "00-0040699",
       "n": "Will Campbell",
       "pos": "T",
-      "q": "questionable: ankle, not practising"
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0036979",
@@ -2661,7 +2657,7 @@
   },
   "PIT": {
    "kick": "2026-12-07T01:20Z",
-   "built_at": "2026-12-03T20:58:18.617Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -2701,8 +2697,7 @@
      {
       "id": "00-0037228",
       "n": "Jaylen Warren",
-      "pos": "RB",
-      "q": "not practising"
+      "pos": "RB"
      },
      {
       "id": "00-0036139",
@@ -2767,7 +2762,7 @@
   },
   "DAL": {
    "kick": "2026-12-08T01:15Z",
-   "built_at": "2026-12-04T04:07:49.734Z",
+   "built_at": "2026-12-04T08:42:01.671Z",
    "units": {
     "qb": [
      {
@@ -2833,7 +2828,7 @@
       "id": "00-0035718",
       "n": "Quinnen Williams",
       "pos": "DT",
-      "q": "questionable: oblique"
+      "q": "questionable: ribs"
      },
      {
       "id": "00-0034967",

@@ -200,17 +200,17 @@ const STATS26 = {
   "g": 11
  },
  "KC": {
-  "ppg": 25.5,
-  "pa": 16,
+  "ppg": 24.8,
+  "pa": 15.5,
   "ypp": 6.2,
   "yppa": 4.7,
-  "to": 0.7,
-  "sk": 2,
-  "ska": 1.3,
-  "third": 39.9,
-  "rz": 63.4,
-  "expl": 3.8,
-  "g": 11
+  "to": 0.5,
+  "sk": 2.1,
+  "ska": 1.2,
+  "third": 41.6,
+  "rz": 60,
+  "expl": 3.7,
+  "g": 12
  },
  "LV": {
   "ppg": 24.3,
@@ -239,17 +239,17 @@ const STATS26 = {
   "g": 11
  },
  "LAR": {
-  "ppg": 24.9,
-  "pa": 18.2,
+  "ppg": 23.7,
+  "pa": 18.1,
   "ypp": 5.6,
   "yppa": 5,
-  "to": -0.1,
-  "sk": 2,
-  "ska": 1.5,
-  "third": 43.1,
-  "rz": 65.9,
-  "expl": 3.4,
-  "g": 11
+  "to": 0.1,
+  "sk": 1.8,
+  "ska": 1.6,
+  "third": 43,
+  "rz": 65.2,
+  "expl": 3.2,
+  "g": 12
  },
  "MIA": {
   "ppg": 15.4,
@@ -421,5 +421,5 @@ const STATS26 = {
   "g": 11
  }
 };
-const STATS26_THROUGH = "Nov 30";
+const STATS26_THROUGH = "Dec 3";
 const STATS26_ASOF = "2026-12-04";
