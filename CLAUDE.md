@@ -1416,6 +1416,15 @@ suggested nowhere, on a game to come or any game of the season), V4 the moved-up
 held or cleared as the rule says, and made-up cases for each branch, the reserve, PUP and suspended
 lists among them).
 
+**A history-less starter holds his slot whatever his game's context** (app v152, `patch_qb1_slot.py`, 5 December
+2026, after every props run from 4 December went red on the audit's B3 warning "DET: a QB1 with no history, not ruled
+out: the starter shown is Joshua Dobbs (with lines), not Jared Goff with no lines"). `rosterFor`'s pool dropped a player
+whose projected usage is 0 unless someone above him on the chart was ruled out, and a player with no history projects from
+the game's context alone, clipped at 0: on DET's week-13 game it came out 0, so the history-less QB1 the audit plants left
+the pool and his QB2 was shown starting, the case the rule above forbids. A charted player with no history (`noHistory`)
+now stays in the pool at his rank, holding his slot with no lines; one with history and no projected usage is left out as
+before.
+
 **Refresh odds: DraftKings' lines from ESPN, on demand** (app v107, the owner's calls of 15 October
 2026: "if we can get free odd pulls without the prices and have you come up with a formula that gives
 the closest of what your best guess would be of that money price, that would be fine", and then "i think
