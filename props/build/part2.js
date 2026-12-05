@@ -13,7 +13,7 @@ let DATA_BUILD='baseline';   /* set by boot() once the payload is in; see loadPa
    only when rosters or depth charts do; this is the moment the payload was baked, so it
    moves on every run of the job and a published change always reaches every device. */
 let DATA_STAMP='baseline';
-const APP_BUILD='app v151 \u00b7 2026-12-03';
+const APP_BUILD='app v152 \u00b7 2026-12-05';
 const GAMES_URL='https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv';
 
 /* market catalogue */
@@ -566,7 +566,9 @@ function rosterFor(g,showAll){
       const d=depthOf(pl);
       return {pl,team,opp,ctx,use:usage(pl,opp,ctx),gp:pl.gp+pl.base_gp,
         rank:(d&&d.team===team&&d.pos===pl.grp)?d.rank:null};
-    }).filter(x=>x.use>0||(x.rank!=null&&(outAt[x.pl.grp]||[]).some(r=>r<x.rank)));
+    /* (v152) a charted player with no history stays at his rank whatever his zeroed projection reads (the game's
+       context alone can clip it to 0), so he holds his slot with no lines and the next man down stays behind him */
+    }).filter(x=>x.use>0||(x.rank!=null&&(noHistory(x.pl)||(outAt[x.pl.grp]||[]).some(r=>r<x.rank))));
     const out=[];
     for(const grp of ['QB','RB','WR','TE','K']){
       const pool=list.filter(x=>x.pl.grp===grp).sort((a,b)=>{
