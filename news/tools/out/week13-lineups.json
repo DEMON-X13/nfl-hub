@@ -727,7 +727,7 @@
   },
   "CLE": {
    "kick": "2026-12-06T18:00Z",
-   "built_at": "2026-12-05T22:16:39.859Z",
+   "built_at": "2026-12-06T11:44:52.200Z",
    "units": {
     "qb": [
      {
@@ -784,8 +784,7 @@
      {
       "id": "00-0040663",
       "n": "Harold Fannin Jr.",
-      "pos": "TE",
-      "q": "questionable: concussion"
+      "pos": "TE"
      },
      {
       "id": "00-0036407",

@@ -99,7 +99,7 @@ Searches to run:
 - "NFL week 13 picks DET ATL"
 
 Detroit Lions, injuries:
-- Malcolm Rodriguez (LB) Injured Reserve, Ankle: The Lions Tim Twentyman of the Lions' official site Rodriguez (ankle) on injured reserve Saturday.
+- Malcolm Rodriguez (LB) Injured Reserve, Ankle: Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.
 - Isiah Pacheco (RB) Injured Reserve, Back: The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports.
 - Tate Ratledge (G) Questionable, Knee: Ratledge (knee) is questionable for Sunday's game against the Falcons.
 - Ennis Rakestraw Jr. (CB) Out, Shoulder: Rakestraw (shoulder) has been ruled out for Sunday's game against the Falcons.
@@ -173,7 +173,7 @@ Atlanta Falcons, ESPN headlines:
 - 2026-11-28 Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint <https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa>
 
 ### Jacksonville Jaguars at Chicago Bears
-Sun, Dec 6, 1:00 PM ET, Fox, Soldier Field, Chicago. Line: CHI -3, O/U 43.5
+Sun, Dec 6, 1:00 PM ET, Fox, Soldier Field, Chicago. Line: CHI -3, O/U 42.5
 
 Searches to run:
 - "Jacksonville Jaguars Chicago Bears preview week 13"
@@ -257,7 +257,7 @@ Chicago Bears, ESPN headlines:
 - 2026-11-27 Sources: Bears' Colston Loveland awaiting second opinion on knee <https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir>
 
 ### Cincinnati Bengals at Cleveland Browns
-Sun, Dec 6, 1:00 PM ET, CBS, Huntington Bank Field, Cleveland. Line: CIN -7, O/U 40.5
+Sun, Dec 6, 1:00 PM ET, CBS, Huntington Bank Field, Cleveland. Line: CIN -7, O/U 39.5
 
 Searches to run:
 - "Cincinnati Bengals Cleveland Browns preview week 13"
@@ -351,7 +351,7 @@ Searches to run:
 - "NFL week 13 picks WAS TEN"
 
 Washington Commanders, injuries:
-- Ale Kaho (LB) Injured Reserve, Hamstring: The Commanders placed Kaho (hamstring) from injured reserve Saturday.
+- Ale Kaho (LB) Injured Reserve, Hamstring: The Commanders placed Kaho (hamstring) on injured reserve Saturday.
 - Nick DeGennaro (WR) Active: The Commanders elevated DeGennaro from the practice squad to the active roster Saturday.
 - Dyami Brown (WR) Active: The Commanders activated Brown (calf) from injured reserve Saturday and removed his designation for Sunday's game in Tennessee.
 - Lucas Patrick (G) Questionable, Back: Patrick (back) is officially listed as questionable for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.
@@ -425,7 +425,7 @@ Tennessee Titans, ESPN headlines:
 - 2026-11-22 Dak Prescott accounts for 5 TDs as the Cowboys roll to a 51-30 victory over the Titans <http://www.espn.com/nfl/recap?gameId=401873073>
 
 ### Green Bay Packers at New Orleans Saints
-Sun, Dec 6, 1:00 PM ET, Fox, Caesars Superdome, New Orleans. Line: GB -5.5, O/U 43.5
+Sun, Dec 6, 1:00 PM ET, Fox, Caesars Superdome, New Orleans. Line: GB -6, O/U 43.5
 
 Searches to run:
 - "Green Bay Packers New Orleans Saints preview week 13"
@@ -435,6 +435,8 @@ Searches to run:
 - "NFL week 13 picks GB NO"
 
 Green Bay Packers, injuries:
+- Josh Jacobs (RB) Questionable, Finger: Jacobs (finger) "is slated to return" Sunday against the Saints, Adam Schefter of ESPN reports.
+- Matthew Golden (WR) Questionable, Ankle: Golden (ankle) "is good to go" for Sunday's game against the Saints, Tom Pelissero of Netflix reports.
 - Jonathan Ford (DT) Injured Reserve, Calf: Ford (calf) has been downgraded to out for Sunday's game against the Saints.
 - Christian Watson (WR) Questionable, Concussion: Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports.
 - Kevin Zeitler (G) Questionable, Back: Zeitler (back) is listed as questionable for Sunday's game against the Saints, Wes Hodkiewicz of the Packers' official site reports.
@@ -445,8 +447,6 @@ Green Bay Packers, injuries:
 - Micah Parsons (DE) Active: Parsons (knee) doesn't have an injury designation for Sunday's game against the Saints.
 - Jonnu Smith (TE) Questionable, Hip: Smith (glute) is questionable for Sunday's game against the Saints.
 - Chris McClellan (DT) Active
-- Matthew Golden (WR) Questionable, Ankle: Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.
-- Josh Jacobs (RB) Questionable, Finger: Jacobs (finger) is listed as questionable for Sunday's game in New Orleans.
 - Barryn Sorrell (DE) Active: Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports.
 - Donovan Jennings (G) Active
 - Jager Burton (C) Active
@@ -677,7 +677,7 @@ Tampa Bay Buccaneers, ESPN headlines:
 - 2026-12-01 Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs <http://www.espn.com/nfl/recap?gameId=401873094>
 
 ### Miami Dolphins at Denver Broncos
-Sun, Dec 6, 4:05 PM ET, Fox, Empower Field at Mile High, Denver. Line: DEN -16.5, O/U 36.5
+Sun, Dec 6, 4:05 PM ET, Fox, Empower Field at Mile High, Denver. Line: DEN -17.5, O/U 36.5
 
 Searches to run:
 - "Miami Dolphins Denver Broncos preview week 13"
@@ -761,7 +761,7 @@ Denver Broncos, ESPN headlines:
 - 2026-11-27 Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos <http://www.espn.com/nfl/recap?gameId=401873083>
 
 ### Philadelphia Eagles at Arizona Cardinals
-Sun, Dec 6, 4:05 PM ET, Fox, State Farm Stadium, Glendale. Line: PHI -3.5, O/U 37.5
+Sun, Dec 6, 4:05 PM ET, Fox, State Farm Stadium, Glendale. Line: PHI -3.5, O/U 38.5
 
 Searches to run:
 - "Philadelphia Eagles Arizona Cardinals preview week 13"
@@ -1003,6 +1003,7 @@ New England Patriots, injuries:
 - Dametrious Crownover (OT) Active
 
 New England Patriots, ESPN headlines:
+- 2026-12-06 Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor <https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging>
 - 2026-12-05 Patriots activate WR Romeo Doubs (scapula) from IR <https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says>
 - 2026-12-03 Patriots expecting to get Josh Allen’s best when division-leading Bills visit New England <http://www.espn.com/nfl/preview?gameId=401873105>
 - 2026-12-03 Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades <https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas>
@@ -1010,10 +1011,9 @@ New England Patriots, ESPN headlines:
 - 2026-11-30 Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 <http://www.espn.com/nfl/recap?gameId=401873093>
 - 2026-11-29 Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now? <https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers>
 - 2026-11-29 Patriots star WR A.J. Brown placed on IR in latest setback <https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback>
-- 2026-11-28 DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol <https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol>
 
 ### Houston Texans at Pittsburgh Steelers
-Sun, Dec 6, 8:20 PM ET, NBC, Acrisure Stadium, Pittsburgh. Line: HOU -1.5, O/U 36.5
+Sun, Dec 6, 8:20 PM ET, NBC, Acrisure Stadium, Pittsburgh. Line: HOU -2.5, O/U 36.5
 
 Searches to run:
 - "Houston Texans Pittsburgh Steelers preview week 13"
@@ -1050,6 +1050,7 @@ Houston Texans, injuries:
 - Dalton Schultz (TE) Active: Schultz caught three passes for 26 yards and a touchdown on five targets in Sunday's 26-23 overtime win over the Ravens.
 
 Houston Texans, ESPN headlines:
+- 2026-12-06 Texans-Steelers betting preview: Tips, analysis and top prop plays <https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props>
 - 2026-12-03 Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits <http://www.espn.com/nfl/preview?gameId=401873107>
 - 2026-12-02 Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury <https://www.espn.com/nfl/story/_/id/50667512/texans-anderson-jr-back-vs-steelers-eye-injury>
 - 2026-11-30 Texans 'optimistic' DE Anderson will play vs. Steelers <https://www.espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers>
@@ -1057,7 +1058,6 @@ Houston Texans, ESPN headlines:
 - 2026-11-30 Texans All-Pro DE Will Anderson ruled out after being poked in eye <https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye>
 - 2026-11-30 Texans OT Blake Fisher inactive due to assault accusation in video <https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation>
 - 2026-11-25 Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson <http://www.espn.com/nfl/preview?gameId=401873085>
-- 2026-11-23 Struggling Ravens noncommittal on whether Humphrey will play Sunday vs. Texans <https://www.espn.com/nfl/story/_/id/50577306/ravens-noncommittal-whether-cb-humphrey-play-sunday>
 
 Pittsburgh Steelers, injuries:
 - Gennings Dunker (G) Active: The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.
@@ -1087,6 +1087,7 @@ Pittsburgh Steelers, injuries:
 - Darnell Washington (TE) Active: Washington played 37 of the Steelers' 48 offensive snaps but didn't show up in the box score otherwise during Friday's 27-5 win over the Broncos.
 
 Pittsburgh Steelers, ESPN headlines:
+- 2026-12-06 Texans-Steelers betting preview: Tips, analysis and top prop plays <https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props>
 - 2026-12-03 Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits <http://www.espn.com/nfl/preview?gameId=401873107>
 - 2026-12-02 Steelers extending stadium lease through 2045 <https://www.espn.com/nfl/story/_/id/50668757/steelers-extending-stadium-lease-2045-455m-renovation>
 - 2026-12-02 Steelers HC Mike McCarthy's ice cream sandwich assistant rumors debunked <https://www.espn.com/nfl/story/_/id/50664915/mike-mccarthy-steelers-no-ice-cream-sandwich-assistant>
@@ -1094,7 +1095,6 @@ Pittsburgh Steelers, ESPN headlines:
 - 2026-12-01 Week-by-week tracker of Aaron Rodgers' final season before it took a turn <https://www.espn.com/nfl/story/_/id/49907062/aaron-rodgers-2026-nfl-season-steelers-packers-jets-tracking-records-milestones>
 - 2026-12-01 Steelers DT Derrick Harmon headed back to IR with nagging foot injury <https://www.espn.com/nfl/story/_/id/50654889/steelers-dt-derrick-harmon-headed-back-ir>
 - 2026-12-01 Mike McCarthy says he's not worried about losing Steelers' locker room <https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room>
-- 2026-11-30 Steelers' confidence in QB Mason Rudolph born from experience, history <https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history>
 
 ### Dallas Cowboys at Seattle Seahawks
 Mon, Dec 7, 8:15 PM ET, ESPN / ABC, Lumen Field, Seattle. Line: SEA -7, O/U 51.5
