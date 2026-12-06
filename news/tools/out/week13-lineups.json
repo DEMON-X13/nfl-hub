@@ -2812,7 +2812,7 @@
   },
   "SEA": {
    "kick": "2026-12-08T01:15Z",
-   "built_at": "2026-12-05T22:16:39.859Z",
+   "built_at": "2026-12-06T00:54:09.863Z",
    "units": {
     "qb": [
      {
@@ -2874,8 +2874,7 @@
      {
       "id": "00-0033908",
       "n": "Cooper Kupp",
-      "pos": "WR",
-      "q": "not practising: hip"
+      "pos": "WR"
      }
     ],
     "front": [
