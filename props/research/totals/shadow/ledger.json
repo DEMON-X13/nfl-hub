@@ -19,7 +19,7 @@
   "before": "no verdict before 285: until then the summary gives the running numbers and how many of the 285 are in, never a verdict or a word of passing"
  },
  "bar_registered": "2026-10-11T02:01:51Z",
- "run_at": "2026-12-07T08:51:47Z",
+ "run_at": "2026-12-07T10:32:43Z",
  "fits": {
   "2026": {
    "b0": 1.294144,
@@ -3932,17 +3932,17 @@
    "home": "CLE",
    "kickoff": "2026-12-13T18:00:00Z",
    "line": 36.5,
-   "over_odds": -112,
-   "under_odds": -107,
+   "over_odds": -116,
+   "under_odds": -103,
    "p_model": 0.477477,
-   "p_market": 0.50545,
+   "p_market": 0.514193,
    "mu": 35.7547,
    "sd": 13.1937,
    "model_total": 39.4811,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-07T08:51:47Z",
+   "called_at": "2026-12-07T10:32:43Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
