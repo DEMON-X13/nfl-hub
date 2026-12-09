@@ -4,7 +4,7 @@
  "teams": {
   "MIN": {
    "kick": "2026-12-11T01:15Z",
-   "built_at": "2026-12-08T18:55:13.076Z",
+   "built_at": "2026-12-09T01:15:43.533Z",
    "units": {
     "qb": [
      {
@@ -17,14 +17,12 @@
      {
       "id": "00-0036616",
       "n": "Christian Darrisaw",
-      "pos": "T",
-      "q": "questionable: shoulder"
+      "pos": "T"
      },
      {
       "id": "00-0040500",
       "n": "Joe Huber",
-      "pos": "G",
-      "q": "questionable: knee"
+      "pos": "G"
      },
      {
       "id": "00-0036347",
@@ -68,8 +66,7 @@
      {
       "id": "00-0038994",
       "n": "Jordan Addison",
-      "pos": "WR",
-      "q": "questionable: thumb"
+      "pos": "WR"
      }
     ],
     "front": [
@@ -110,7 +107,7 @@
   },
   "NE": {
    "kick": "2026-12-11T01:15Z",
-   "built_at": "2026-12-08T18:55:13.076Z",
+   "built_at": "2026-12-09T01:15:43.533Z",
    "units": {
     "qb": [
      {
@@ -209,8 +206,7 @@
      {
       "id": "00-0037253",
       "n": "Marcus Jones",
-      "pos": "CB",
-      "q": "questionable: ankle"
+      "pos": "CB"
      }
     ]
    }
