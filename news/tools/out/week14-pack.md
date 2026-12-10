@@ -525,7 +525,7 @@ Indianapolis Colts, injuries:
 - Charvarius Ward (CB) Active: Ward (knee) was a full participant in Wednesday's practice.
 - Will Mallory (TE) Questionable, Hamstring: Mallory (hamstring) did not participate in Wednesday's practice.
 - Arden Key (DE) Questionable, Ankle: Key (calf) did not participate in Wednesday's practice.
-- Seth McGowan (RB) Questionable, Hamstring: Coach Shane Steichen noted Wednesday that McGowan (hamstring) has a chance to practice this week, Jake Arthur of Roundtable.ioreports.
+- Seth McGowan (RB) Questionable, Hamstring: McGowan (hamstring) was listed as a limited participant in Wednesday's practice.
 - Alec Pierce (WR) Injured Reserve, Heel: Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.
 - Anthony Richardson Sr. (QB) Active: Colts coach Shane Steichen said Monday that Richardson is expected to remain the starting quarterback for the rest of the season, Jake Arthur of Colts Roundtable reports.
 - Bryce Boettcher (LB) Active: Boettcher recorded 10 tackles (three solo) during the Colts' 34-30 loss to the Giants on Sunday.
@@ -845,7 +845,7 @@ Baltimore Ravens, ESPN headlines:
 - 2026-11-29 Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23 <http://www.espn.com/nfl/recap?gameId=401873085>
 
 ### Los Angeles Chargers at Las Vegas Raiders
-Sun, Dec 13, 4:05 PM ET, CBS, Allegiant Stadium, Las Vegas. Line: LV -3, O/U 43.5
+Sun, Dec 13, 4:05 PM ET, CBS, Allegiant Stadium, Las Vegas. Line: LV -2.5, O/U 43.5
 
 Searches to run:
 - "Los Angeles Chargers Las Vegas Raiders preview week 14"
@@ -860,7 +860,7 @@ Los Angeles Chargers, injuries:
 - Daiyan Henley (LB) Questionable, Knee: Henley (knee) did not practice Wednesday, Eric Smith of the Chargers' official site reports.
 - Travis Burke (OT) Questionable, Shoulder: questionable
 - Tre' Harris (WR) Questionable, Back: Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports.
-- Kimani Vidal (RB) Doubtful, Knee - MCL: Vidal (knee) isn't participating in Thursday's practice, Alex Insdorf of BoltBeat.com reports.
+- Kimani Vidal (RB) Doubtful, Knee - MCL: Vidal (knee) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.
 - David Njoku (TE) Questionable, Shoulder: Njoku (shoulder) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.
 - Charlie Kolar (TE) Active: Kolar caught his only target for six yards in Sunday's 20-12 loss to Tampa Bay.
 - Oronde Gadsden (TE) Active: Gadsden failed to haul in his lone target and recorded a tackle during the Chargers' 20-12 loss to the Buccaneers on Sunday.
