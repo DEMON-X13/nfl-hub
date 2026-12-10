@@ -1893,7 +1893,7 @@
   },
   "HOU": {
    "kick": "2026-12-13T18:00Z",
-   "built_at": "2026-12-10T09:23:28.309Z",
+   "built_at": "2026-12-10T17:58:38.370Z",
    "units": {
     "qb": [
      {
@@ -1904,10 +1904,9 @@
     ],
     "ol": [
      {
-      "id": "00-0032071",
-      "n": "Trent Brown",
-      "pos": "T",
-      "q": "questionable: finger, not practising"
+      "id": "00-0039857",
+      "n": "Blake Fisher",
+      "pos": "T"
      },
      {
       "id": "00-0041532",
