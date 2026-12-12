@@ -830,7 +830,7 @@
   },
   "ATL": {
    "kick": "2026-12-13T18:00Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -885,13 +885,14 @@
       "pos": "WR"
      },
      {
-      "id": "00-0037741",
-      "n": "Jahan Dotson",
-      "pos": "WR"
+      "id": "00-0036970",
+      "n": "Kyle Pitts",
+      "pos": "TE",
+      "q": "questionable: foot"
      },
      {
-      "id": "00-0041044",
-      "n": "Zachariah Branch",
+      "id": "00-0037741",
+      "n": "Jahan Dotson",
       "pos": "WR"
      }
     ],
@@ -905,7 +906,7 @@
       "id": "00-0039070",
       "n": "Gervon Dexter Sr.",
       "pos": "DT",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      },
      {
       "id": "00-0039859",
@@ -2280,7 +2281,7 @@
   },
   "NYG": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -2332,8 +2333,7 @@
      {
       "id": "00-0039337",
       "n": "Malik Nabers",
-      "pos": "WR",
-      "q": "not practising: heel"
+      "pos": "WR"
      },
      {
       "id": "00-0037838",
@@ -2384,7 +2384,7 @@
   },
   "SEA": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -2400,10 +2400,9 @@
       "pos": "T"
      },
      {
-      "id": "00-0034342",
-      "n": "Quenton Nelson",
-      "pos": "G",
-      "q": "questionable: knee, not practising"
+      "id": "00-0040882",
+      "n": "Beau Stephens",
+      "pos": "G"
      },
      {
       "id": "00-0039926",
@@ -2488,7 +2487,7 @@
   },
   "LAR": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-12T04:32:36.787Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -2560,14 +2559,15 @@
       "pos": "OLB"
      },
      {
+      "id": "00-0033868",
+      "n": "Myles Garrett",
+      "pos": "OLB",
+      "q": "questionable: hamstring"
+     },
+     {
       "id": "00-0031388",
       "n": "Aaron Donald",
       "pos": "DT"
-     },
-     {
-      "id": "00-0037587",
-      "n": "Nate Landman",
-      "pos": "ILB"
      }
     ],
     "db": [
@@ -2591,7 +2591,7 @@
   },
   "SF": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-12T04:32:36.787Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -2650,7 +2650,7 @@
       "id": "00-0031408",
       "n": "Mike Evans",
       "pos": "WR",
-      "q": "questionable: achilles, not practising"
+      "q": "questionable: achilles"
      },
      {
       "id": "00-0035719",
@@ -2800,7 +2800,7 @@
   },
   "GB": {
    "kick": "2026-12-14T01:20Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T11:00:45.704Z",
    "units": {
     "qb": [
      {
@@ -2871,8 +2871,7 @@
      {
       "id": "00-0039112",
       "n": "Lukas Van Ness",
-      "pos": "OLB",
-      "q": "not practising: toe"
+      "pos": "OLB"
      },
      {
       "id": "00-0037075",
