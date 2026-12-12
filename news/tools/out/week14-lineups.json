@@ -315,7 +315,7 @@
   },
   "BAL": {
    "kick": "2026-12-13T18:00Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T04:32:36.787Z",
    "units": {
     "qb": [
      {
@@ -341,9 +341,9 @@
       "pos": "C"
      },
      {
-      "id": "00-0040866",
-      "n": "Olaivavega Ioane",
-      "pos": "G"
+      "id": "00-0035698",
+      "n": "Chuma Edoga",
+      "pos": "T"
      },
      {
       "id": "00-0039233",
@@ -1037,7 +1037,7 @@
   },
   "TEN": {
    "kick": "2026-12-13T18:00Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T04:32:36.787Z",
    "units": {
     "qb": [
      {
@@ -1130,8 +1130,7 @@
      {
       "id": "00-0037758",
       "n": "Cordale Flott",
-      "pos": "CB",
-      "q": "not practising: illness"
+      "pos": "CB"
      },
      {
       "id": "00-0038121",
@@ -2489,7 +2488,7 @@
   },
   "LAR": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-11T23:48:41.000Z",
+   "built_at": "2026-12-12T04:32:36.787Z",
    "units": {
     "qb": [
      {
@@ -2583,17 +2582,16 @@
       "pos": "SS"
      },
      {
-      "id": "00-0039772",
-      "n": "Josh Wallace",
-      "pos": "CB",
-      "q": "questionable: hamstring"
+      "id": "00-0037191",
+      "n": "Trent McDuffie",
+      "pos": "CB"
      }
     ]
    }
   },
   "SF": {
    "kick": "2026-12-13T21:25Z",
-   "built_at": "2026-12-11T07:21:03.768Z",
+   "built_at": "2026-12-12T04:32:36.787Z",
    "units": {
     "qb": [
      {
@@ -2622,7 +2620,7 @@
       "id": "00-0039351",
       "n": "Dominick Puni",
       "pos": "G",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      },
      {
       "id": "00-0037287",
