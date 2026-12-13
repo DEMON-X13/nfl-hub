@@ -19,7 +19,7 @@
   "before": "no verdict before 285: until then the summary gives the running numbers and how many of the 285 are in, never a verdict or a word of passing"
  },
  "bar_registered": "2026-10-11T02:01:51Z",
- "run_at": "2026-12-13T16:04:19Z",
+ "run_at": "2026-12-13T18:19:37Z",
  "fits": {
   "2026": {
    "b0": 1.294144,
@@ -31,8 +31,8 @@
  "decision": null,
  "summary": {
   "calls": 159,
-  "to_come": 30,
-  "frozen_awaiting_final": 0,
+  "to_come": 21,
+  "frozen_awaiting_final": 9,
   "graded": 129,
   "pushes": 0,
   "graded_without_market_price": 0,
@@ -3957,8 +3957,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_CHI_MIA": {
@@ -3980,8 +3980,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T04:42:47Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_DEN_NYJ": {
@@ -4003,8 +4003,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_HOU_WAS": {
@@ -4026,8 +4026,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_IND_PHI": {
@@ -4049,8 +4049,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_KC_CIN": {
@@ -4072,8 +4072,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_NO_CAR": {
@@ -4095,8 +4095,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_TB_BAL": {
@@ -4118,8 +4118,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T16:04:19Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_TEN_DET": {
@@ -4141,8 +4141,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-13T00:18:04Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-13T18:19:37Z",
    "final": null
   },
   "2026_14_LAC_LV": {
@@ -4153,17 +4153,17 @@
    "home": "LV",
    "kickoff": "2026-12-13T21:05:00Z",
    "line": 43.5,
-   "over_odds": -104,
-   "under_odds": -115,
+   "over_odds": -103,
+   "under_odds": -117,
    "p_model": 0.481967,
-   "p_market": 0.487997,
+   "p_market": 0.484816,
    "mu": 42.9034,
    "sd": 13.1937,
    "model_total": 45.8863,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-11T06:00:05Z",
+   "called_at": "2026-12-13T18:19:37Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
@@ -4200,16 +4200,16 @@
    "kickoff": "2026-12-13T21:25:00Z",
    "line": 39.5,
    "over_odds": -116,
-   "under_odds": -104,
+   "under_odds": -103,
    "p_model": 0.48267,
-   "p_market": 0.513007,
+   "p_market": 0.514193,
    "mu": 38.9267,
    "sd": 13.1937,
    "model_total": 41.7932,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-13T16:04:19Z",
+   "called_at": "2026-12-13T18:19:37Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
@@ -4222,17 +4222,17 @@
    "home": "GB",
    "kickoff": "2026-12-14T01:20:00Z",
    "line": 51.5,
-   "over_odds": -102,
-   "under_odds": -118,
+   "over_odds": -108,
+   "under_odds": -111,
    "p_model": 0.520337,
-   "p_market": 0.482636,
+   "p_market": 0.49673,
    "mu": 52.1729,
    "sd": 13.1937,
    "model_total": 48.8085,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-13T16:04:19Z",
+   "called_at": "2026-12-13T18:19:37Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
