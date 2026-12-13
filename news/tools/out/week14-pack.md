@@ -425,7 +425,7 @@ Miami Dolphins, ESPN headlines:
 - 2026-11-30 Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets <https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl>
 
 ### Denver Broncos at New York Jets
-Sun, Dec 13, 1:00 PM ET, CBS, MetLife Stadium, East Rutherford. Line: DEN -3, O/U 42.5
+Sun, Dec 13, 1:00 PM ET, CBS, MetLife Stadium, East Rutherford. Line: DEN -3, O/U 43.5
 
 Searches to run:
 - "Denver Broncos New York Jets preview week 14"
@@ -509,7 +509,7 @@ New York Jets, ESPN headlines:
 - 2026-11-29 Jets get first win at Miami since 2014, top reeling Dolphins 23-12 <http://www.espn.com/nfl/recap?gameId=401873089>
 
 ### Indianapolis Colts at Philadelphia Eagles
-Sun, Dec 13, 1:00 PM ET, Fox, Lincoln Financial Field, Philadelphia. Line: PHI -3, O/U 42.5
+Sun, Dec 13, 1:00 PM ET, Fox, Lincoln Financial Field, Philadelphia. Line: PHI -2.5, O/U 42.5
 
 Searches to run:
 - "Indianapolis Colts Philadelphia Eagles preview week 14"
