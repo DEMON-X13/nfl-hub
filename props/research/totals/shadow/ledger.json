@@ -19,7 +19,7 @@
   "before": "no verdict before 285: until then the summary gives the running numbers and how many of the 285 are in, never a verdict or a word of passing"
  },
  "bar_registered": "2026-10-11T02:01:51Z",
- "run_at": "2026-12-13T03:13:31Z",
+ "run_at": "2026-12-13T04:42:47Z",
  "fits": {
   "2026": {
    "b0": 1.294144,
@@ -3969,17 +3969,17 @@
    "home": "MIA",
    "kickoff": "2026-12-13T18:00:00Z",
    "line": 39.5,
-   "over_odds": -116,
-   "under_odds": -103,
+   "over_odds": -112,
+   "under_odds": -107,
    "p_model": 0.463731,
-   "p_market": 0.514193,
+   "p_market": 0.50545,
    "mu": 38.2989,
    "sd": 13.1937,
    "model_total": 44.3045,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-13T03:13:31Z",
+   "called_at": "2026-12-13T04:42:47Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
