@@ -34,7 +34,7 @@ owner's browser alone asks The Odds API, with his own key, for the key's free ch
 parlay card. Five scheduled GitHub Actions jobs, one per model
 or site, rebuild the data from their sources and commit it; none of them buys anything.
 
-X NHL Bets and CFB Hub are in their own repos. `nflbets/index.html` (beside the page's source, `nflbets/build/`),
+X NHL Bets is in its own repo; CFB Hub, in its own from October 2026, was retired on 2026-12-13. `nflbets/index.html` (beside the page's source, `nflbets/build/`),
 `pickems/` and `live/` are redirects to the root for old bookmarks (`nflbets/` with its own tab and query, `pickems/`
 with its hash, `live/` to `#xparlays`), and
 `liveparlays/` holds one too (to `#xparlays`), beside the X Parlays section's source and `parlays.json`.
@@ -46,7 +46,7 @@ props/     Prop Model                no page: the parts, build, job and payload.
 betting/   X NFL Betting Model       no page: the app source, tools, job and state.json; framed into the page
 elo/       Player Elo                no page: build.py, job and data/
 news/      the news job              no page: the Deep Dive and the game notes the Game snapshot reads, and the stat bars
-cfb/       a redirect to DEMON-X13/cfb-hub, where CFB Hub lives now
+cfb/       a notice: CFB Hub, retired 2026-12-13 (it lived in DEMON-X13/cfb-hub from October)
 picks/     Weekly Picks              a standalone page: pick each game of the current week, save the picks as a file;
                                      friends.json, the friends' picks the Pick'em Record draws (kept by tools/add.js)
 nhl/       a redirect to DEMON-X13/nhl-hub, where X NHL Bets lives now
@@ -3007,7 +3007,9 @@ Bet Log, read only (the page hands the frames `window.XBETS`; see "X's parlays a
 ## College
 
 CFB Hub (then X College Football Bets) moved whole to `DEMON-X13/cfb-hub` on 2026-10-14 with its history (page at
-the root, `tools/`, `data/`, `.github/workflows/update.yml`); `cfb/index.html` here redirects to it.
+the root, `tools/`, `data/`, `.github/workflows/update.yml`), and was retired there on 2026-12-13: the workflow is
+disabled and gone with the job's code and data, and the site is one notice page. `cfb/index.html` here is a notice of
+its own, with a link to the root.
 
 ## Hockey
 
