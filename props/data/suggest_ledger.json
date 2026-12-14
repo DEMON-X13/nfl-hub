@@ -1,7 +1,7 @@
 {
  "how": "The suggestions record, written by props/build/suggest_ledger.js in the props job. prime (since 16 October 2026): each Thursday, Sunday and Monday night game's four parlays on the Suggested Parlays tab (Safe, Medium, Aggressive, Extreme, every leg from that game), taken from the published page on the payload just baked, keyed season|week|kickoff|game, rewritten while the set's lock (2 hours before kickoff) is to come and locked from it, so each entry is the set as the job last published it before the lock; from the lock to kickoff a level holding a player ruled out since is built again, that level alone, and recorded in updates. From app v118 to app v141 each entry held the unit's Elo picks too (elo: elo-safe to elo-xtrm, each leg with its Elo chance pe); since app v142 none is taken (an entry not yet locked is rewritten without them), and an entry locked with them keeps them as they locked, graded as before and never built again. Since app v145 (8 November 2026) every level with legs taken is the likeliest parlay of 2 to 12 legs, of any size, paying its own least price (minDec: Safe 2.1, +110; Medium 4, +300; Aggressive 8, +700; Extreme 16, +1500; pick: likeliest-any, the rule it was chosen by), and a Sunday slot's legs may be of any of its games (one set searched across them); a level taken under app v144 (7 to 8 November 2026) is the likeliest parlay of its fixed size (2, 3, 4 and 5 legs) paying the same prices, a slot level one game's, and carries pick: likeliest; a level taken under app v143 (7 November 2026, until app v144 the same day) pays +100 or more and carries minDec: 2 and no pick (Safe the likeliest pair paying +100; Medium, Aggressive and Extreme the least costly landing 25%, 12% or 5% among those, else the likeliest of their size among those); a level taken before, and an empty level, carries no minDec (an empty level taken since app v145 carries its pick). slot holds each week's Sunday slot (every Sunday game before 7 pm Eastern, one set across them), keyed season|week|first kickoff|<season>_<WW>_SUN with its games, locked 2 hours before its first kickoff by the same rules. entries (12 to 16 October 2026): the Parlay Builder's retired all-games panel under its default choices, keyed season|week|kickoff wave and frozen at that kickoff; no new one is taken. A frozen entry of either kind is graded by the app's settleLeg once every leg has settled (a push or void leg drops out as a book drops it; every leg a push or void is a push; a player with no stat line who took a snap, by nflverse's snap counts, is graded on zero, one who did not is void), the payout on a $1 stake. prime_summary, slot_summary (each with its elo, the Elo picks' history) and summary: per level, parlays graded won or lost (prime: each game's level once; entries: each parlay once however many waves showed it), won, the wins expected by the fair chance and by the model's, and units on $1. Never edited by hand: the script refuses a ledger whose frozen or locked entries moved.",
  "since": "2026-10-12",
- "updated": "2026-12-13T19:39:07Z",
+ "updated": "2026-12-14T03:40:19Z",
  "summary": {
   "tiers": {
    "safe": {"label":"Safe","graded":2,"won":1,"lost":1,"push":0,"exp_fair":0.4531,"fair_n":2,"exp_model":0.6879,"units":2.199},
@@ -206,7 +206,7 @@
    "aggr": {"label":"Aggressive","graded":24,"won":3,"lost":21,"push":0,"exp_fair":2.2281,"fair_n":24,"exp_model":3.8416,"units":-1.56},
    "xtrm": {"label":"Extreme","graded":24,"won":1,"lost":23,"push":0,"exp_fair":1.0764,"fair_n":24,"exp_model":2.3368,"units":-8}
   },
-  "pending": 0,
+  "pending": 4,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":8,"won":3,"lost":5,"push":0,"exp_fair":2.2281,"fair_n":8,"exp_model":2.8343,"units":0.544},
@@ -218,7 +218,7 @@
   },
   "games": 26,
   "entries": 26,
-  "graded_entries": 24,
+  "graded_entries": 25,
   "updates": 0
  },
  "prime": {
@@ -3413,7 +3413,13 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-13T19:39:07Z"
+   "taken_at": "2026-12-13T19:39:07Z",
+   "grade": {
+    "safe": {"result":"pending","legs":[null,null]},
+    "med": {"result":"pending","legs":[null,null,null]},
+    "aggr": {"result":"pending","legs":[null,null,null,null]},
+    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+   }
   },
   "2026|14|2026-12-15T01:15:00Z|2026_14_PIT_JAX": {
    "season": 2026,
@@ -3423,7 +3429,7 @@
    "home": "JAX",
    "kickoff": "2026-12-15T01:15:00Z",
    "lock": "2026-12-14T23:15:00Z",
-   "baked_at": "2026-12-13T19:31+00:00",
+   "baked_at": "2026-12-14T03:36+00:00",
    "pool": {"pref":0,"thin":31,"mkt":1,"far":0},
    "tiers": [
     {
@@ -3432,13 +3438,13 @@
      "n": 2,
      "floor": 0,
      "legs": [
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"team:JAX","team":"JAX","grp":"TEAM","stat":"ml","k":0,"side":"over","main":false,"price":-285,"src":"real","name":"Jaguars","label":"To win","p":0.6357,"fair":0.7114,"fair_est":false,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041100","team":"JAX","grp":"WR","stat":"receptions","k":3.5,"side":"under","main":true,"price":-136,"src":"dkline","name":"Josh Cameron","label":"Under 3.5 receptions","p":0.7459,"fair":0.544,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"team:JAX","team":"JAX","grp":"TEAM","stat":"ml","k":0,"side":"over","main":false,"price":-282,"src":"real","name":"Jaguars","label":"To win","p":0.6357,"fair":0.7096,"fair_est":false,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041100","team":"JAX","grp":"WR","stat":"receptions","k":3.5,"side":"under","main":true,"price":-136,"src":"dkline","name":"Josh Cameron","label":"Under 3.5 receptions","p":0.7459,"fair":0.5442,"fair_est":true,"thin":true,"market":false}
      ],
      "p": 0.4742,
-     "fair": 0.387,
+     "fair": 0.3862,
      "fair_est": true,
-     "dec": 2.1,
+     "dec": 2.106,
      "likeliest": false,
      "thin": 2,
      "mkt": 0,
@@ -3452,14 +3458,14 @@
      "n": 3,
      "floor": 0,
      "legs": [
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0035640","team":"PIT","grp":"WR","stat":"receptions","k":3.5,"side":"under","main":true,"price":-120,"src":"dkline","name":"DK Metcalf","label":"Under 3.5 receptions","p":0.5928,"fair":0.5156,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041489","team":"PIT","grp":"WR","stat":"receptions","k":2.5,"side":"under","main":true,"price":-150,"src":"dkline","name":"Germie Bernard","label":"Under 2.5 receptions","p":0.4879,"fair":0.5667,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0034771","team":"PIT","grp":"QB","stat":"passing_yards","k":181.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Mason Rudolph","label":"Under 181.5 passing yards","p":0.5958,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0039893","team":"JAX","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-127,"src":"dkline","name":"Brian Thomas Jr.","label":"Under 1.5 receptions","p":0.5183,"fair":0.5273,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041503","team":"JAX","grp":"TE","stat":"receptions","k":1.5,"side":"under","main":true,"price":-157,"src":"dkline","name":"Nate Boerkircher","label":"Under 1.5 receptions","p":0.6661,"fair":0.5763,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036971","team":"JAX","grp":"QB","stat":"passing_yards","k":228.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Trevor Lawrence","label":"Under 228.5 passing yards","p":0.5908,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.219,
-     "fair": 0.1972,
+     "p": 0.2478,
+     "fair": 0.195,
      "fair_est": true,
-     "dec": 4.036,
+     "dec": 4.059,
      "likeliest": false,
      "thin": 3,
      "mkt": 0,
@@ -3473,13 +3479,13 @@
      "n": 4,
      "floor": 0,
      "legs": [
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0035640","team":"PIT","grp":"WR","stat":"receiving_yards","k":40.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"DK Metcalf","label":"Under 40.5 receiving yards","p":0.5284,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041100","team":"JAX","grp":"WR","stat":"receiving_yards","k":36.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Josh Cameron","label":"Under 36.5 receiving yards","p":0.6742,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0034771","team":"PIT","grp":"QB","stat":"passing_yards","k":181.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Mason Rudolph","label":"Under 181.5 passing yards","p":0.5958,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036252","team":"PIT","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-126,"src":"dkline","name":"Michael Pittman","label":"Under 1.5 receptions","p":0.2756,"fair":0.5264,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0035640","team":"PIT","grp":"WR","stat":"receiving_yards","k":41.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"DK Metcalf","label":"Under 41.5 receiving yards","p":0.5371,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041100","team":"JAX","grp":"WR","stat":"receiving_yards","k":36.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Josh Cameron","label":"Under 36.5 receiving yards","p":0.6732,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0034771","team":"PIT","grp":"QB","stat":"passing_yards","k":182.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Mason Rudolph","label":"Under 182.5 passing yards","p":0.5961,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036252","team":"PIT","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-126,"src":"dkline","name":"Michael Pittman","label":"Under 1.5 receptions","p":0.2763,"fair":0.5265,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.0829,
-     "fair": 0.0954,
+     "p": 0.0842,
+     "fair": 0.0955,
      "fair_est": true,
      "dec": 8.004,
      "likeliest": false,
@@ -3495,16 +3501,16 @@
      "n": 5,
      "floor": 0,
      "legs": [
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0038935","team":"JAX","grp":"TE","stat":"receiving_yards","k":32.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Brenton Strange","label":"Under 32.5 receiving yards","p":0.5692,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0034960","team":"JAX","grp":"WR","stat":"receiving_yards","k":52.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jakobi Meyers","label":"Under 52.5 receiving yards","p":0.5409,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0037228","team":"PIT","grp":"RB","stat":"receiving_yards","k":18.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jaylen Warren","label":"Under 18.5 receiving yards","p":0.6639,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036894","team":"PIT","grp":"TE","stat":"receptions","k":2.5,"side":"under","main":true,"price":-118,"src":"dkline","name":"Pat Freiermuth","label":"Under 2.5 receptions","p":0.4569,"fair":0.5114,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036971","team":"JAX","grp":"QB","stat":"passing_yards","k":227.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Trevor Lawrence","label":"Under 227.5 passing yards","p":0.5923,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0039893","team":"JAX","grp":"WR","stat":"receptions","k":1.5,"side":"under","main":true,"price":-127,"src":"dkline","name":"Brian Thomas Jr.","label":"Under 1.5 receptions","p":0.5183,"fair":0.5273,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0035640","team":"PIT","grp":"WR","stat":"receptions","k":3.5,"side":"under","main":true,"price":-118,"src":"dkline","name":"DK Metcalf","label":"Under 3.5 receptions","p":0.5928,"fair":0.5099,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0041503","team":"JAX","grp":"TE","stat":"receiving_yards","k":10.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Nate Boerkircher","label":"Under 10.5 receiving yards","p":0.5152,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"team:PIT","team":"PIT","grp":"TEAM","stat":"ats","k":6.5,"side":"over","main":false,"price":-111,"src":"real","name":"Steelers","label":"To cover +6.5","p":0.5534,"fair":0.5033,"fair_est":false,"thin":true,"market":false},
+      {"gid":"2026_14_PIT_JAX","week":14,"pid":"00-0036971","team":"JAX","grp":"QB","stat":"passing_yards","k":228.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Trevor Lawrence","label":"Under 228.5 passing yards","p":0.5908,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.0713,
-     "fair": 0.0455,
+     "p": 0.0663,
+     "fair": 0.0462,
      "fair_est": true,
-     "dec": 16.13,
+     "dec": 16.086,
      "likeliest": false,
      "thin": 5,
      "mkt": 0,
@@ -3513,18 +3519,18 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-13T19:39:07Z"
+   "taken_at": "2026-12-14T03:40:19Z"
   }
  },
  "slot_since": "2026-10-19",
  "slot_summary": {
   "tiers": {
-   "safe": {"label":"Safe","graded":7,"won":5,"lost":2,"push":0,"exp_fair":2.9507,"fair_n":7,"exp_model":2.6999,"units":2.952},
-   "med": {"label":"Medium","graded":7,"won":2,"lost":5,"push":0,"exp_fair":1.5131,"fair_n":7,"exp_model":1.5685,"units":-0.033},
-   "aggr": {"label":"Aggressive","graded":7,"won":3,"lost":4,"push":0,"exp_fair":0.7037,"fair_n":7,"exp_model":0.7311,"units":15.191},
-   "xtrm": {"label":"Extreme","graded":7,"won":2,"lost":5,"push":0,"exp_fair":0.3426,"fair_n":7,"exp_model":0.3585,"units":36.83}
+   "safe": {"label":"Safe","graded":8,"won":5,"lost":3,"push":0,"exp_fair":3.3834,"fair_n":8,"exp_model":3.0984,"units":1.952},
+   "med": {"label":"Medium","graded":8,"won":2,"lost":6,"push":0,"exp_fair":1.7389,"fair_n":8,"exp_model":1.7602,"units":-1.033},
+   "aggr": {"label":"Aggressive","graded":8,"won":3,"lost":5,"push":0,"exp_fair":0.81,"fair_n":8,"exp_model":0.7834,"units":14.191},
+   "xtrm": {"label":"Extreme","graded":8,"won":2,"lost":6,"push":0,"exp_fair":0.3934,"fair_n":8,"exp_model":0.4127,"units":35.83}
   },
-  "pending": 4,
+  "pending": 0,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":2,"won":0,"lost":2,"push":0,"exp_fair":0.4592,"fair_n":2,"exp_model":0.7326,"units":-2},
@@ -4517,10 +4523,10 @@
    ],
    "taken_at": "2026-12-13T10:05:15Z",
    "grade": {
-    "safe": {"result":"pending","legs":[null,null]},
-    "med": {"result":"pending","legs":[null,null]},
-    "aggr": {"result":"pending","legs":[null,null,null]},
-    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+    "safe": {"result":"lost","legs":["loss","win"],"payout":0},
+    "med": {"result":"lost","legs":["loss","win"],"payout":0},
+    "aggr": {"result":"lost","legs":["win","loss","win"],"payout":0},
+    "xtrm": {"result":"lost","legs":["win","win","loss","loss","loss"],"payout":0}
    }
   }
  }
