@@ -829,6 +829,10 @@ const RESULTS = {
  "wk14:BUF-GB": [
   40,
   37
+ ],
+ "wk14:PIT-JAX": [
+  9,
+  27
  ]
 };
 const LINES = {
@@ -1042,14 +1046,14 @@ const LINES = {
  "wk14:PIT-JAX": "JAX -5.5, O/U 37.5",
  "wk15:SF-LAC": "SF -11.5, O/U 49.5",
  "wk15:SEA-PHI": "SEA -11.5, O/U 39.5",
- "wk15:CHI-BUF": "BUF -2.5, O/U 55.5",
+ "wk15:CHI-BUF": "BUF -2.5, O/U 56.5",
  "wk15:CIN-CAR": "CIN -3.5, O/U 55.5",
  "wk15:MIA-GB": "GB -13.5, O/U 43.5",
- "wk15:JAX-HOU": "JAX -2.5, O/U 47.5",
+ "wk15:JAX-HOU": "HOU -1.5, O/U 45.5",
  "wk15:CLE-NYG": "NYG -2.5, O/U 39.5",
- "wk15:BAL-PIT": "PIT -2.5, O/U 39.5",
+ "wk15:BAL-PIT": "PIT -2.5, O/U 38.5",
  "wk15:NO-TB": "TB -6.5, O/U 42.5",
- "wk15:IND-TEN": "TEN -1.5, O/U 48.5",
+ "wk15:IND-TEN": "TEN -1.5, O/U 47.5",
  "wk15:ATL-WAS": "WAS -5.5, O/U 41.5",
  "wk15:NYJ-ARI": "NYJ -3.5, O/U 43.5",
  "wk15:DAL-LAR": "LAR -3.5, O/U 51.5",
