@@ -4,7 +4,7 @@
  "teams": {
   "SF": {
    "kick": "2026-12-18T01:15Z",
-   "built_at": "2026-12-16T02:31:44.070Z",
+   "built_at": "2026-12-16T07:21:25.846Z",
    "units": {
     "qb": [
      {
@@ -94,7 +94,7 @@
       "id": "00-0036563",
       "n": "Deommodore Lenoir",
       "pos": "CB",
-      "q": "questionable: knee - mcl, not practising"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0039345",
@@ -321,7 +321,7 @@
   },
   "PHI": {
    "kick": "2026-12-19T22:00Z",
-   "built_at": "2026-12-16T02:31:44.070Z",
+   "built_at": "2026-12-16T07:21:25.846Z",
    "units": {
     "qb": [
      {
@@ -345,7 +345,7 @@
       "id": "00-0040587",
       "n": "Drew Kendall",
       "pos": "C",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0039001",
@@ -1777,7 +1777,7 @@
   },
   "TB": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-16T02:31:44.070Z",
+   "built_at": "2026-12-16T07:21:25.846Z",
    "units": {
     "qb": [
      {
@@ -1820,8 +1820,8 @@
       "pos": "RB"
      },
      {
-      "id": "00-0040429",
-      "n": "Josh Williams",
+      "id": "00-0038951",
+      "n": "Sean Tucker",
       "pos": "RB"
      }
     ],

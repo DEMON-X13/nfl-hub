@@ -341,7 +341,7 @@ Green Bay Packers, ESPN headlines:
 - 2026-12-10 Josh Allen returns to Lambeau Field for the first time since his rookie year as Bills visit Packers <http://www.espn.com/nfl/preview?gameId=401873122>
 
 ### Indianapolis Colts at Tennessee Titans
-Sun, Dec 20, 1:00 PM ET, CBS, Nissan Stadium, Nashville. Line: TEN -1.5, O/U 48.5
+Sun, Dec 20, 1:00 PM ET, CBS, Nissan Stadium, Nashville. Line: TEN -1.5, O/U 47.5
 
 Searches to run:
 - "Indianapolis Colts Tennessee Titans preview week 15"
@@ -1013,7 +1013,7 @@ Arizona Cardinals, ESPN headlines:
 - 2026-12-01 Inside the Cardinals' nine months of quarterback drama <https://www.espn.com/nfl/story/_/id/50647353/cardinals-quarterback-carson-beck-jacoby-brissett>
 
 ### Denver Broncos at Las Vegas Raiders
-Sun, Dec 20, 4:25 PM ET, CBS, Allegiant Stadium, Las Vegas. Line: DEN -6.5, O/U 45.5
+Sun, Dec 20, 4:25 PM ET, CBS, Allegiant Stadium, Las Vegas. Line: DEN -6.5, O/U 44.5
 
 Searches to run:
 - "Denver Broncos Las Vegas Raiders preview week 15"
