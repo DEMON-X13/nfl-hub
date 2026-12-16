@@ -1,6 +1,6 @@
 # Week 14 Deep Dive lineups against who played
 
-Graded 2026-12-15 from nflverse's snap counts: 28 teams, 476 players named, 8 without a snap (1.7%).
+Graded 2026-12-16 from nflverse's snap counts: 30 teams, 510 players named, 10 without a snap (2.0%).
 
 - TB rec: Chris Godwin Jr. (WR, questionable: shoulder)
 - TEN ol: Fernando Carmona (G)
@@ -10,3 +10,5 @@ Graded 2026-12-15 from nflverse's snap counts: 28 teams, 476 players named, 8 wi
 - HOU rb: Emari Demercado (RB)
 - LAC ol: Logan Taylor (G)
 - LAC rec: Tre Harris (WR, questionable: back)
+- PIT rb: Lew Nichols III (RB)
+- JAX ol: Robert Hainsey (C)
