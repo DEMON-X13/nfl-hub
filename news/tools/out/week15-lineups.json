@@ -947,7 +947,7 @@
   },
   "GB": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-17T01:45:39.680Z",
+   "built_at": "2026-12-17T19:24:17.698Z",
    "units": {
     "qb": [
      {
@@ -1005,7 +1005,8 @@
      {
       "id": "00-0038124",
       "n": "Christian Watson",
-      "pos": "WR"
+      "pos": "WR",
+      "q": "questionable: undisclosed"
      },
      {
       "id": "00-0040009",
@@ -1585,7 +1586,7 @@
   },
   "PIT": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-16T22:36:02.493Z",
+   "built_at": "2026-12-17T19:24:17.698Z",
    "units": {
     "qb": [
      {
@@ -1606,9 +1607,10 @@
       "pos": "G"
      },
      {
-      "id": "00-0036783",
-      "n": "Ryan McCollum",
-      "pos": "C"
+      "id": "00-0039896",
+      "n": "Zach Frazier",
+      "pos": "C",
+      "q": "questionable: knee"
      },
      {
       "id": "00-0037336",
@@ -2215,7 +2217,7 @@
   },
   "WAS": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-17T09:38:43.516Z",
+   "built_at": "2026-12-17T19:24:17.698Z",
    "units": {
     "qb": [
      {
@@ -2277,10 +2279,9 @@
       "pos": "TE"
      },
      {
-      "id": "00-0041040",
-      "n": "Antonio Williams",
-      "pos": "WR",
-      "q": "questionable: knee"
+      "id": "00-0037742",
+      "n": "Treylon Burks",
+      "pos": "WR"
      }
     ],
     "front": [
