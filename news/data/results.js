@@ -1063,7 +1063,7 @@ const LINES = {
  "wk16:HOU-PHI": "HOU -6.5, O/U 41.5",
  "wk16:GB-CHI": "CHI -4.5, O/U 49.5",
  "wk16:BUF-DEN": "BUF -2.5, O/U 48.5",
- "wk16:LAR-SEA": "SEA -4.5, O/U 41.5",
+ "wk16:LAR-SEA": "SEA -4.5, O/U 40.5",
  "wk16:CIN-IND": "CIN -7.5, O/U 51.5",
  "wk16:WAS-MIN": "MIN -6.5, O/U 43.5",
  "wk16:TB-ATL": "TB -3.5, O/U 43.5",
@@ -1077,4 +1077,4 @@ const LINES = {
  "wk16:JAX-DAL": "JAX -3.5, O/U 54.5",
  "wk16:NYG-DET": "DET -6.5, O/U 49.5"
 };
-const LINES_ASOF = "2026-12-16";
+const LINES_ASOF = "2026-12-17";
