@@ -19,7 +19,7 @@
   "before": "no verdict before 285: until then the summary gives the running numbers and how many of the 285 are in, never a verdict or a word of passing"
  },
  "bar_registered": "2026-10-11T02:01:51Z",
- "run_at": "2026-12-17T15:15:27Z",
+ "run_at": "2026-12-17T21:28:13Z",
  "fits": {
   "2026": {
    "b0": 1.294144,
@@ -4619,17 +4619,17 @@
    "home": "ARI",
    "kickoff": "2026-12-20T21:05:00Z",
    "line": 43.5,
-   "over_odds": -110,
-   "under_odds": -109,
+   "over_odds": -102,
+   "under_odds": -117,
    "p_model": 0.469072,
-   "p_market": 0.50109,
+   "p_market": 0.483613,
    "mu": 42.4761,
    "sd": 13.1937,
    "model_total": 47.5955,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-15T05:34:28Z",
+   "called_at": "2026-12-17T21:28:13Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
