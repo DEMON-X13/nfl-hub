@@ -1053,7 +1053,7 @@ const LINES = {
  "wk15:CHI-BUF": "BUF -3, O/U 56.5",
  "wk15:CIN-CAR": "CIN -3.5, O/U 55.5",
  "wk15:MIA-GB": "GB -13.5, O/U 42.5",
- "wk15:JAX-HOU": "HOU -3, O/U 41.5",
+ "wk15:JAX-HOU": "HOU -3.5, O/U 40.5",
  "wk15:CLE-NYG": "NYG -3, O/U 41.5",
  "wk15:BAL-PIT": "PIT -2.5, O/U 39.5",
  "wk15:NO-TB": "TB -6.5, O/U 42.5",

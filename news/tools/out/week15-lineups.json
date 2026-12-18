@@ -1049,14 +1049,13 @@
   },
   "JAX": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-18T13:09:14.306Z",
+   "built_at": "2026-12-18T16:57:03.647Z",
    "units": {
     "qb": [
      {
-      "id": "00-0036971",
-      "n": "Trevor Lawrence",
-      "pos": "QB",
-      "q": "questionable: concussion, not practising"
+      "id": "00-0040234",
+      "n": "Quinn Ewers",
+      "pos": "QB"
      }
     ],
     "ol": [
@@ -1793,7 +1792,7 @@
   },
   "TB": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-18T13:09:14.306Z",
+   "built_at": "2026-12-18T16:57:03.647Z",
    "units": {
     "qb": [
      {
@@ -1831,14 +1830,13 @@
     ],
     "rb": [
      {
-      "id": "00-0039361",
-      "n": "Bucky Irving",
-      "pos": "RB",
-      "q": "questionable: ankle, not practising"
-     },
-     {
       "id": "00-0038951",
       "n": "Sean Tucker",
+      "pos": "RB"
+     },
+     {
+      "id": "00-0040429",
+      "n": "Josh Williams",
       "pos": "RB"
      }
     ],
