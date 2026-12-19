@@ -3693,6 +3693,8 @@ game snapshot and a tab changed by the address, the redraws (renderParlay, a pri
 an Elo pick's card), the reader's scroll, a stale stored price, and nothing written to storage, all on fixtures of its
 own at any hour (the builder's legs on a made-up game two days out).
 
+**A team's results in its bubble** (the owner's ask of 19 December 2026: a team's matchup bubble shows its season game by game as a player's shows his). A team's bubble (a moneyline or spread), after the picks, lists that club's games before this one with a score (`resultsHtml` in `glance.js`: the season's schedule through `window.pkBoard`, each scored by `pkBoard.outcome`), its week, opponent (vs or @) and W, L or T with the score; a game total's bubble lists both clubs'.
+
 **A player's card, and a game page's search** (app v134, `patch_player_card.py`, the owner's call of 24 October 2026:
 "anytime a player name is mentioned you are able to click that for more information ... show what the attachment shows
 [the Show stats game log] ALSO what their projections are for next game ... have button: opens the prop leg for that
