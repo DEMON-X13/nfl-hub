@@ -8483,7 +8483,7 @@ function applyBaked(){
    SHA-256 (taken with this placeholder in it), so a change to any source -- the page's glue,
    the X Parlays section, the parlay card, the storage layer, the X Bet Log, the admin link, the
    betting app -- shows as a new tag. */
-const PAGE_HASH='6c9db20';
+const PAGE_HASH='c4b8375';
 document.addEventListener('app-ready',()=>{ const bt=document.getElementById('buildTag');
   if(bt&&typeof APP_BUILD!=='undefined') bt.textContent=APP_BUILD+' \u00b7 '+PAGE_HASH; });
 (function(){
@@ -13228,7 +13228,23 @@ function teamHtml(){
       if(!x||(x.pick!==a&&x.pick!==h)) return `<li data-glance-model="${id}"><span>${lab}</span><span class="glance-q">no call</span></li>`;
       const p=R.chanceOf(x,g), mine=toWin&&x.pick===me;
       return `<li data-glance-model="${id}" data-pick="${esc(x.pick)}"${mine?' class="glance-with"':''}><span>${lab}</span><span>${tg(x.pick)} ${N('p:'+id,p!=null?Math.round(p*100)+'%':'–')}${mine?' <span class="glance-chk" aria-label="picks this leg to win" role="img">✓</span>':''}</span></li>`; }).join('')}</ul>`; }
-  return {title,body:`${sub}${tbl}<p class="glance-line"><span class="glance-k">Line</span> ${line}</p>${poss}${picks}${legHtml(K)}${snapBtn(gid)}`};
+  return {title,body:`${sub}${tbl}<p class="glance-line"><span class="glance-k">Line</span> ${line}</p>${poss}${picks}${resultsHtml(me?[me]:[a,h],G)}${legHtml(K)}${snapBtn(gid)}`};
+}
+/* (the owner's ask of 19 December 2026) each club's games so far this season, week by week, as a player's bubble shows
+   his season: the season's schedule (state.json, through window.pkBoard), every game of the club before this one with a
+   score (pkBoard.outcome: the published result, else the payload's final), its opponent, home or away, and the score */
+function resultsHtml(teams,G){
+  const P=board(); if(!P||!P.ST||!Array.isArray(P.ST.sched)||typeof P.outcome!=='function') return '';
+  return teams.map(t=>{
+    const rows=P.ST.sched.filter(x=>(x.away_team===t||x.home_team===t)&&x.game_id!==G.g.game_id&&+x.week<G.week)
+      .sort((x,y)=>(+x.week)-(+y.week)).map(x=>{ let o=null; try{ o=P.outcome(x); }catch(e){ o=null; }
+        if(!o||!o.final||o.as==null||o.hs==null) return '';
+        const home=x.home_team===t, opp=home?x.away_team:x.home_team, us=home?o.hs:o.as, them=home?o.as:o.hs;
+        const r=us>them?'W':us<them?'L':'T';
+        return `<tr data-glance-res="${esc(x.game_id)}"><td class="glance-n">${esc(+x.week>18&&P.weekName?P.weekName(+x.week):x.week)}</td><td>${home?'vs':'@'} ${tg(opp)}</td><td><b class="glance-r${r}">${r}</b> ${esc(us)}–${esc(them)}</td></tr>`; }).join('');
+    return `<p class="glance-h4">${tg(t)} results</p>`+(rows?`<table class="glance-t glance-res" aria-label="${esc(nick(t))} results this season"><thead><tr><th scope="col">Week</th><th scope="col">Opponent</th><th scope="col">Result</th></tr></thead><tbody>${rows}</tbody></table>`
+      :`<p class="glance-q" data-glance-n="nores">No games played yet.</p>`);
+  }).join('');
 }
 
 /* ---- the window ---- */
@@ -13455,6 +13471,7 @@ css.textContent=`
 .glance-sh{display:inline-flex;vertical-align:-4px;margin-right:4px}
 .glance-sh .tierbadge{width:16px;height:18px}
 .glance-prov{color:var(--ink-2);font-size:11.5px;font-weight:600}
+.glance-pop .glance-rW{color:var(--pick)}.glance-pop .glance-rL{color:var(--miss)}
 .glance-pop table.glance-t,.glance-pop table.glance-vs{width:100%;border-collapse:collapse;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible;margin:0 0 8px;font-size:12.5px}
 .glance-pop .glance-t th,.glance-pop .glance-t td,.glance-pop .glance-vs th,.glance-pop .glance-vs td{padding:4px 6px;background:none;border:0;border-top:1px solid var(--line);text-align:left;vertical-align:middle;font-size:12.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink);white-space:normal}
 .glance-pop .glance-t thead th,.glance-pop .glance-vs thead th,.glance-pop .glance-vs thead td{border-top:0;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
