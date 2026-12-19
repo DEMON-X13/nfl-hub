@@ -628,7 +628,7 @@
   },
   "CIN": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -671,10 +671,9 @@
       "pos": "RB"
      },
      {
-      "id": "00-0033526",
-      "n": "Samaje Perine",
-      "pos": "RB",
-      "q": "questionable: hip"
+      "id": "00-0040208",
+      "n": "Tahj Brooks",
+      "pos": "RB"
      }
     ],
     "rec": [
@@ -732,7 +731,7 @@
   },
   "CAR": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-17T09:38:43.516Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -751,7 +750,7 @@
       "id": "00-0036417",
       "n": "Damien Lewis",
       "pos": "G",
-      "q": "questionable: ankle, not practising"
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0037814",
@@ -836,7 +835,7 @@
   },
   "MIA": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -874,13 +873,14 @@
     ],
     "rb": [
      {
-      "id": "00-0039874",
-      "n": "Jaylen Wright",
-      "pos": "RB"
+      "id": "00-0040198",
+      "n": "Ollie Gordon II",
+      "pos": "RB",
+      "q": "questionable: ankle"
      },
      {
-      "id": "00-0041096",
-      "n": "Kaytron Allen",
+      "id": "00-0039874",
+      "n": "Jaylen Wright",
       "pos": "RB"
      }
     ],
@@ -939,7 +939,7 @@
   },
   "GB": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1008,8 +1008,7 @@
      {
       "id": "00-0039112",
       "n": "Lukas Van Ness",
-      "pos": "OLB",
-      "q": "not practising: toe"
+      "pos": "OLB"
      },
      {
       "id": "00-0037075",
@@ -1146,7 +1145,7 @@
   },
   "HOU": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1173,8 +1172,8 @@
       "pos": "C"
      },
      {
-      "id": "00-0034399",
-      "n": "Wyatt Teller",
+      "id": "00-0041559",
+      "n": "Febechi Nwaiwu",
       "pos": "G"
      },
      {
@@ -1225,10 +1224,10 @@
       "pos": "DE"
      },
      {
-      "id": "00-0038599",
-      "n": "Henry To'oTo'o",
-      "pos": "OLB",
-      "q": "questionable: hand"
+      "id": "00-0037457",
+      "n": "Jake Hansen",
+      "pos": "MLB",
+      "q": "questionable: back"
      }
     ],
     "db": [
@@ -1252,7 +1251,7 @@
   },
   "CLE": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1290,13 +1289,13 @@
     ],
     "rb": [
      {
-      "id": "00-0040162",
-      "n": "Dylan Sampson",
+      "id": "00-0040466",
+      "n": "Raheim Sanders",
       "pos": "RB"
      },
      {
-      "id": "00-0040466",
-      "n": "Raheim Sanders",
+      "id": "00-0040162",
+      "n": "Dylan Sampson",
       "pos": "RB"
      }
     ],
@@ -1315,7 +1314,7 @@
       "id": "00-0041037",
       "n": "Denzel Boston",
       "pos": "WR",
-      "q": "questionable: concussion, not practising"
+      "q": "questionable: concussion"
      }
     ],
     "front": [
@@ -1459,7 +1458,7 @@
   },
   "BAL": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1529,7 +1528,7 @@
       "id": "00-0040722",
       "n": "Mike Green",
       "pos": "OLB",
-      "q": "questionable: foot, not practising"
+      "q": "questionable: foot"
      },
      {
       "id": "00-0038504",
@@ -1539,8 +1538,7 @@
      {
       "id": "00-0036130",
       "n": "Nnamdi Madubuike",
-      "pos": "DT",
-      "q": "not practising: hamstring"
+      "pos": "DT"
      }
     ],
     "db": [
@@ -1667,7 +1665,7 @@
   },
   "NO": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1747,7 +1745,7 @@
       "id": "00-0035316",
       "n": "Kaden Elliss",
       "pos": "ILB",
-      "q": "questionable: hamstring, not practising"
+      "q": "questionable: hamstring"
      }
     ],
     "db": [
@@ -1771,7 +1769,7 @@
   },
   "TB": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -1833,8 +1831,7 @@
      {
       "id": "00-0033921",
       "n": "Chris Godwin Jr.",
-      "pos": "WR",
-      "q": "not practising: shoulder"
+      "pos": "WR"
      }
     ],
     "front": [
@@ -2185,7 +2182,7 @@
   },
   "WAS": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -2214,7 +2211,7 @@
       "id": "00-0036618",
       "n": "Sam Cosmi",
       "pos": "G",
-      "q": "questionable: ankle, not practising"
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0040686",
@@ -2246,9 +2243,10 @@
       "pos": "TE"
      },
      {
-      "id": "00-0037742",
-      "n": "Treylon Burks",
-      "pos": "WR"
+      "id": "00-0041040",
+      "n": "Antonio Williams",
+      "pos": "WR",
+      "q": "questionable: knee"
      }
     ],
     "front": [
@@ -2593,7 +2591,7 @@
   },
   "LAR": {
    "kick": "2026-12-20T21:25Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -2668,7 +2666,7 @@
       "id": "00-0033868",
       "n": "Myles Garrett",
       "pos": "OLB",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      },
      {
       "id": "00-0031388",
@@ -2800,7 +2798,7 @@
   },
   "LV": {
    "kick": "2026-12-20T21:25Z",
-   "built_at": "2026-12-19T00:23:19.962Z",
+   "built_at": "2026-12-19T19:04:45.401Z",
    "units": {
     "qb": [
      {
@@ -2826,10 +2824,9 @@
       "pos": "C"
      },
      {
-      "id": "00-0040871",
-      "n": "Trey Zuhn III",
-      "pos": "C",
-      "q": "questionable: illness, not practising"
+      "id": "00-0040150",
+      "n": "Caleb Rogers",
+      "pos": "G"
      },
      {
       "id": "00-0039349",
@@ -2853,8 +2850,7 @@
      {
       "id": "00-0039338",
       "n": "Brock Bowers",
-      "pos": "TE",
-      "q": "not practising: ankle"
+      "pos": "TE"
      },
      {
       "id": "00-0038563",
