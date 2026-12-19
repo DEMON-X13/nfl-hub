@@ -1251,7 +1251,7 @@
   },
   "CLE": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T19:04:45.401Z",
+   "built_at": "2026-12-19T22:00:06.984Z",
    "units": {
     "qb": [
      {
@@ -1311,10 +1311,9 @@
       "pos": "WR"
      },
      {
-      "id": "00-0041037",
-      "n": "Denzel Boston",
-      "pos": "WR",
-      "q": "questionable: concussion"
+      "id": "00-0036407",
+      "n": "Jerry Jeudy",
+      "pos": "WR"
      }
     ],
     "front": [
@@ -3108,7 +3107,7 @@
   },
   "NE": {
    "kick": "2026-12-22T01:15Z",
-   "built_at": "2026-12-18T13:09:14.306Z",
+   "built_at": "2026-12-19T22:00:06.984Z",
    "units": {
     "qb": [
      {
@@ -3122,8 +3121,7 @@
      {
       "id": "00-0040699",
       "n": "Will Campbell",
-      "pos": "T",
-      "q": "questionable: ankle"
+      "pos": "T"
      },
      {
       "id": "00-0036979",
@@ -3138,22 +3136,19 @@
      {
       "id": "00-0034417",
       "n": "Matt Pryor",
-      "pos": "G",
-      "q": "questionable: thumb"
+      "pos": "G"
      },
      {
       "id": "00-0031330",
       "n": "Morgan Moses",
-      "pos": "T",
-      "q": "questionable: knee"
+      "pos": "T"
      }
     ],
     "rb": [
      {
       "id": "00-0036875",
       "n": "Rhamondre Stevenson",
-      "pos": "RB",
-      "q": "questionable: knee"
+      "pos": "RB"
      },
      {
       "id": "00-0040556",
