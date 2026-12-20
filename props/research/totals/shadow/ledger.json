@@ -19,7 +19,7 @@
   "before": "no verdict before 285: until then the summary gives the running numbers and how many of the 285 are in, never a verdict or a word of passing"
  },
  "bar_registered": "2026-10-11T02:01:51Z",
- "run_at": "2026-12-20T18:45:46Z",
+ "run_at": "2026-12-20T22:43:31Z",
  "fits": {
   "2026": {
    "b0": 1.294144,
@@ -31,41 +31,41 @@
  "decision": null,
  "summary": {
   "calls": 175,
-  "to_come": 21,
-  "frozen_awaiting_final": 8,
-  "graded": 146,
+  "to_come": 18,
+  "frozen_awaiting_final": 3,
+  "graded": 154,
   "pushes": 0,
   "graded_without_market_price": 0,
-  "compared": 146,
+  "compared": 154,
   "scores": {
    "model": {
-    "brier": 0.250377,
-    "logloss": 0.693906
+    "brier": 0.249805,
+    "logloss": 0.69276
    },
    "market": {
-    "brier": 0.250169,
-    "logloss": 0.693485
+    "brier": 0.250069,
+    "logloss": 0.693284
    },
-   "brier_diff": 0.000208,
+   "brier_diff": -0.000264,
    "brier_diff_ci90": [
-    -0.003719,
-    0.004136
+    -0.003982,
+    0.00343
    ],
-   "logloss_diff": 0.000422,
+   "logloss_diff": -0.000524,
    "logloss_diff_ci90": [
-    -0.007441,
-    0.008292
+    -0.007974,
+    0.006876
    ]
   },
   "picks": {
-   "bets": 11,
-   "won": 4,
+   "bets": 12,
+   "won": 5,
    "lost": 7,
    "push": 0,
-   "units": -3.233878,
+   "units": -2.27234,
    "at_est_price": 0
   },
-  "standing": "146 of 285 graded games toward the verdict; the bar is judged at 285, not before"
+  "standing": "154 of 285 graded games toward the verdict; the bar is judged at 285, not before"
  },
  "calls": {
   "2026_05_PHI_JAX": {
@@ -4469,7 +4469,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 21,
+    "away": 22,
+    "total": 43,
+    "result": "under",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_BAL_PIT": {
    "season": 2026,
@@ -4492,7 +4499,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 13,
+    "away": 13,
+    "total": 26,
+    "result": "under",
+    "units": 0.961538,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_CIN_CAR": {
    "season": 2026,
@@ -4515,7 +4529,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 45,
+    "away": 20,
+    "total": 65,
+    "result": "over",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_CLE_NYG": {
    "season": 2026,
@@ -4538,7 +4559,14 @@
    "called_at": "2026-12-20T06:59:51Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 21,
+    "away": 13,
+    "total": 34,
+    "result": "under",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_IND_TEN": {
    "season": 2026,
@@ -4561,7 +4589,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 20,
+    "away": 14,
+    "total": 34,
+    "result": "under",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_JAX_HOU": {
    "season": 2026,
@@ -4584,7 +4619,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 10,
+    "away": 16,
+    "total": 26,
+    "result": "under",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_MIA_GB": {
    "season": 2026,
@@ -4607,7 +4649,14 @@
    "called_at": "2026-12-20T06:59:51Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 28,
+    "away": 7,
+    "total": 35,
+    "result": "under",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_NO_TB": {
    "season": 2026,
@@ -4630,7 +4679,14 @@
    "called_at": "2026-12-20T13:42:25Z",
    "frozen": true,
    "frozen_at": "2026-12-20T18:45:46Z",
-   "final": null
+   "final": {
+    "home": 20,
+    "away": 32,
+    "total": 52,
+    "result": "over",
+    "units": null,
+    "graded_at": "2026-12-20T22:43:31Z"
+   }
   },
   "2026_15_NYJ_ARI": {
    "season": 2026,
@@ -4651,8 +4707,8 @@
    "pick_price": -101,
    "pick_price_est": false,
    "called_at": "2026-12-20T18:45:46Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-20T22:43:31Z",
    "final": null
   },
   "2026_15_DAL_LA": {
@@ -4674,8 +4730,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-20T06:59:51Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-20T22:43:31Z",
    "final": null
   },
   "2026_15_DEN_LV": {
@@ -4697,8 +4753,8 @@
    "pick_price": null,
    "pick_price_est": null,
    "called_at": "2026-12-20T18:45:46Z",
-   "frozen": false,
-   "frozen_at": null,
+   "frozen": true,
+   "frozen_at": "2026-12-20T22:43:31Z",
    "final": null
   },
   "2026_15_DET_MIN": {
@@ -4708,18 +4764,18 @@
    "away": "DET",
    "home": "MIN",
    "kickoff": "2026-12-21T01:20:00Z",
-   "line": 45.5,
-   "over_odds": -117,
-   "under_odds": -102,
-   "p_model": 0.523162,
-   "p_market": 0.516387,
-   "mu": 46.2664,
+   "line": 46.5,
+   "over_odds": -105,
+   "under_odds": -114,
+   "p_model": 0.530704,
+   "p_market": 0.490183,
+   "mu": 47.5164,
    "sd": 13.1937,
    "model_total": 42.4343,
    "pick": null,
    "pick_price": null,
    "pick_price_est": null,
-   "called_at": "2026-12-20T18:45:46Z",
+   "called_at": "2026-12-20T22:43:31Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
@@ -4734,15 +4790,15 @@
    "line": 36.5,
    "over_odds": -119,
    "under_odds": -101,
-   "p_model": 0.466339,
+   "p_model": 0.467035,
    "p_market": 0.519549,
-   "mu": 35.3854,
+   "mu": 35.4085,
    "sd": 13.1937,
-   "model_total": 40.9582,
+   "model_total": 40.8659,
    "pick": "under",
    "pick_price": -101,
    "pick_price_est": false,
-   "called_at": "2026-12-20T18:45:46Z",
+   "called_at": "2026-12-20T22:43:31Z",
    "frozen": false,
    "frozen_at": null,
    "final": null
