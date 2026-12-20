@@ -1251,7 +1251,7 @@
   },
   "CLE": {
    "kick": "2026-12-20T18:00Z",
-   "built_at": "2026-12-19T22:00:06.984Z",
+   "built_at": "2026-12-20T09:15:23.443Z",
    "units": {
     "qb": [
      {
@@ -1311,9 +1311,10 @@
       "pos": "WR"
      },
      {
-      "id": "00-0036407",
-      "n": "Jerry Jeudy",
-      "pos": "WR"
+      "id": "00-0041037",
+      "n": "Denzel Boston",
+      "pos": "WR",
+      "q": "questionable: concussion"
      }
     ],
     "front": [
