@@ -1,7 +1,7 @@
 {
  "how": "The suggestions record, written by props/build/suggest_ledger.js in the props job. prime (since 16 October 2026): each Thursday, Sunday and Monday night game's four parlays on the Suggested Parlays tab (Safe, Medium, Aggressive, Extreme, every leg from that game), taken from the published page on the payload just baked, keyed season|week|kickoff|game, rewritten while the set's lock (2 hours before kickoff) is to come and locked from it, so each entry is the set as the job last published it before the lock; from the lock to kickoff a level holding a player ruled out since is built again, that level alone, and recorded in updates. From app v118 to app v141 each entry held the unit's Elo picks too (elo: elo-safe to elo-xtrm, each leg with its Elo chance pe); since app v142 none is taken (an entry not yet locked is rewritten without them), and an entry locked with them keeps them as they locked, graded as before and never built again. Since app v145 (8 November 2026) every level with legs taken is the likeliest parlay of 2 to 12 legs, of any size, paying its own least price (minDec: Safe 2.1, +110; Medium 4, +300; Aggressive 8, +700; Extreme 16, +1500; pick: likeliest-any, the rule it was chosen by), and a Sunday slot's legs may be of any of its games (one set searched across them); a level taken under app v144 (7 to 8 November 2026) is the likeliest parlay of its fixed size (2, 3, 4 and 5 legs) paying the same prices, a slot level one game's, and carries pick: likeliest; a level taken under app v143 (7 November 2026, until app v144 the same day) pays +100 or more and carries minDec: 2 and no pick (Safe the likeliest pair paying +100; Medium, Aggressive and Extreme the least costly landing 25%, 12% or 5% among those, else the likeliest of their size among those); a level taken before, and an empty level, carries no minDec (an empty level taken since app v145 carries its pick). slot holds each week's Sunday slot (every Sunday game before 7 pm Eastern, one set across them), keyed season|week|first kickoff|<season>_<WW>_SUN with its games, locked 2 hours before its first kickoff by the same rules. entries (12 to 16 October 2026): the Parlay Builder's retired all-games panel under its default choices, keyed season|week|kickoff wave and frozen at that kickoff; no new one is taken. A frozen entry of either kind is graded by the app's settleLeg once every leg has settled (a push or void leg drops out as a book drops it; every leg a push or void is a push; a player with no stat line who took a snap, by nflverse's snap counts, is graded on zero, one who did not is void), the payout on a $1 stake. prime_summary, slot_summary (each with its elo, the Elo picks' history) and summary: per level, parlays graded won or lost (prime: each game's level once; entries: each parlay once however many waves showed it), won, the wins expected by the fair chance and by the model's, and units on $1. Never edited by hand: the script refuses a ledger whose frozen or locked entries moved.",
  "since": "2026-10-12",
- "updated": "2026-12-20T17:12:48Z",
+ "updated": "2026-12-21T02:02:19Z",
  "summary": {
   "tiers": {
    "safe": {"label":"Safe","graded":2,"won":1,"lost":1,"push":0,"exp_fair":0.4531,"fair_n":2,"exp_model":0.6879,"units":2.199},
@@ -206,7 +206,7 @@
    "aggr": {"label":"Aggressive","graded":27,"won":4,"lost":23,"push":0,"exp_fair":2.5121,"fair_n":27,"exp_model":4.2606,"units":-0.366},
    "xtrm": {"label":"Extreme","graded":27,"won":1,"lost":26,"push":0,"exp_fair":1.2137,"fair_n":27,"exp_model":2.5725,"units":-11}
   },
-  "pending": 0,
+  "pending": 4,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":8,"won":3,"lost":5,"push":0,"exp_fair":2.2281,"fair_n":8,"exp_model":2.8343,"units":0.544},
@@ -218,7 +218,7 @@
   },
   "games": 29,
   "entries": 29,
-  "graded_entries": 27,
+  "graded_entries": 28,
   "updates": 0
  },
  "prime": {
@@ -3731,7 +3731,13 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-20T17:12:48Z"
+   "taken_at": "2026-12-20T17:12:48Z",
+   "grade": {
+    "safe": {"result":"pending","legs":[null,null]},
+    "med": {"result":"pending","legs":[null,null,null]},
+    "aggr": {"result":"pending","legs":[null,null,null,null]},
+    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+   }
   },
   "2026|15|2026-12-22T01:15:00Z|2026_15_NE_KC": {
    "season": 2026,
@@ -3741,7 +3747,7 @@
    "home": "KC",
    "kickoff": "2026-12-22T01:15:00Z",
    "lock": "2026-12-21T23:15:00Z",
-   "baked_at": "2026-12-20T17:05+00:00",
+   "baked_at": "2026-12-21T01:58+00:00",
    "pool": {"pref":0,"thin":35,"mkt":1,"far":0},
    "tiers": [
     {
@@ -3750,13 +3756,13 @@
      "n": 2,
      "floor": 0,
      "legs": [
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0038134","team":"KC","grp":"RB","stat":"any_td","k":1,"side":"over","main":false,"price":-155,"src":"dkline","name":"Kenneth Walker III","label":"Scores a touchdown","p":0.3829,"fair":0.5753,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0036875","team":"NE","grp":"RB","stat":"receptions","k":2.5,"side":"over","main":true,"price":-157,"src":"dkline","name":"Rhamondre Stevenson","label":"Over 2.5 receptions","p":0.4566,"fair":0.5757,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0041395","team":"NE","grp":"TE","stat":"receptions","k":2.5,"side":"under","main":true,"price":-183,"src":"dkline","name":"Eli Raridon","label":"Under 2.5 receptions","p":0.765,"fair":0.61,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0038134","team":"KC","grp":"RB","stat":"any_td","k":1,"side":"over","main":false,"price":-158,"src":"dkline","name":"Kenneth Walker III","label":"Scores a touchdown","p":0.3882,"fair":0.5796,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.1748,
-     "fair": 0.3312,
+     "p": 0.297,
+     "fair": 0.3536,
      "fair_est": true,
-     "dec": 2.413,
+     "dec": 2.263,
      "likeliest": false,
      "thin": 2,
      "mkt": 0,
@@ -3770,14 +3776,14 @@
      "n": 3,
      "floor": 0,
      "legs": [
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4212,"fair":0.5368,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":222.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 222.5 passing yards","p":0.6125,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0030506","team":"KC","grp":"TE","stat":"receptions","k":3.5,"side":"over","main":true,"price":-137,"src":"dkline","name":"Travis Kelce","label":"Over 3.5 receptions","p":0.6633,"fair":0.5457,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4222,"fair":0.5366,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0038997","team":"KC","grp":"WR","stat":"receptions","k":3.5,"side":"over","main":true,"price":-122,"src":"dkline","name":"Josh Downs","label":"Over 3.5 receptions","p":0.5057,"fair":0.5187,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":226.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 226.5 passing yards","p":0.5915,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.2138,
-     "fair": 0.1926,
+     "p": 0.1702,
+     "fair": 0.1931,
      "fair_est": true,
-     "dec": 4.008,
+     "dec": 4.044,
      "likeliest": false,
      "thin": 3,
      "mkt": 0,
@@ -3792,11 +3798,11 @@
      "floor": 0,
      "legs": [
       {"gid":"2026_15_NE_KC","week":15,"pid":"team:KC","team":"KC","grp":"TEAM","stat":"ats","k":-10.5,"side":"over","main":false,"price":-110,"src":"real","name":"Chiefs","label":"To cover -10.5","p":0.4087,"fair":0.5011,"fair_est":false,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4212,"fair":0.5368,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0038134","team":"KC","grp":"RB","stat":"receptions","k":2.5,"side":"over","main":true,"price":-124,"src":"dkline","name":"Kenneth Walker III","label":"Over 2.5 receptions","p":0.4727,"fair":0.5225,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":222.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 222.5 passing yards","p":0.6125,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4222,"fair":0.5366,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0038134","team":"KC","grp":"RB","stat":"receptions","k":2.5,"side":"over","main":true,"price":-124,"src":"dkline","name":"Kenneth Walker III","label":"Over 2.5 receptions","p":0.4753,"fair":0.5224,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":226.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 226.5 passing yards","p":0.5915,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.0654,
+     "p": 0.0641,
      "fair": 0.0935,
      "fair_est": true,
      "dec": 8.068,
@@ -3814,12 +3820,12 @@
      "floor": 0,
      "legs": [
       {"gid":"2026_15_NE_KC","week":15,"pid":"team:KC","team":"KC","grp":"TEAM","stat":"ats","k":-10.5,"side":"over","main":false,"price":-110,"src":"real","name":"Chiefs","label":"To cover -10.5","p":0.4087,"fair":0.5011,"fair_est":false,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4212,"fair":0.5368,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":222.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 222.5 passing yards","p":0.6125,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0039067","team":"KC","grp":"WR","stat":"receiving_yards","k":34.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Rashee Rice","label":"Over 34.5 receiving yards","p":0.5857,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0037816","team":"NE","grp":"WR","stat":"receiving_yards","k":27.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Romeo Doubs","label":"Under 27.5 receiving yards","p":0.5015,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0040890","team":"KC","grp":"WR","stat":"receptions","k":1.5,"side":"over","main":true,"price":-132,"src":"dkline","name":"Cyrus Allen","label":"Over 1.5 receptions","p":0.4222,"fair":0.5366,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0033873","team":"KC","grp":"QB","stat":"passing_yards","k":226.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Patrick Mahomes","label":"Over 226.5 passing yards","p":0.5915,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0039067","team":"KC","grp":"WR","stat":"receiving_yards","k":34.5,"side":"over","main":true,"price":-112,"src":"dkline","name":"Rashee Rice","label":"Over 34.5 receiving yards","p":0.5887,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_15_NE_KC","week":15,"pid":"00-0037816","team":"NE","grp":"WR","stat":"receiving_yards","k":28.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Romeo Doubs","label":"Under 28.5 receiving yards","p":0.5111,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.039,
+     "p": 0.0393,
      "fair": 0.046,
      "fair_est": true,
      "dec": 16.232,
@@ -3831,16 +3837,16 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-20T17:12:48Z"
+   "taken_at": "2026-12-21T02:02:19Z"
   }
  },
  "slot_since": "2026-10-19",
  "slot_summary": {
   "tiers": {
-   "safe": {"label":"Safe","graded":8,"won":5,"lost":3,"push":0,"exp_fair":3.3834,"fair_n":8,"exp_model":3.0984,"units":1.952},
-   "med": {"label":"Medium","graded":8,"won":2,"lost":6,"push":0,"exp_fair":1.7389,"fair_n":8,"exp_model":1.7602,"units":-1.033},
-   "aggr": {"label":"Aggressive","graded":8,"won":3,"lost":5,"push":0,"exp_fair":0.81,"fair_n":8,"exp_model":0.7834,"units":14.191},
-   "xtrm": {"label":"Extreme","graded":8,"won":2,"lost":6,"push":0,"exp_fair":0.3934,"fair_n":8,"exp_model":0.4127,"units":35.83}
+   "safe": {"label":"Safe","graded":9,"won":6,"lost":3,"push":0,"exp_fair":3.8213,"fair_n":9,"exp_model":3.4608,"units":3.057},
+   "med": {"label":"Medium","graded":9,"won":3,"lost":6,"push":0,"exp_fair":1.9628,"fair_n":9,"exp_model":1.9343,"units":1.968},
+   "aggr": {"label":"Aggressive","graded":9,"won":3,"lost":6,"push":0,"exp_fair":0.917,"fair_n":9,"exp_model":0.8578,"units":13.191},
+   "xtrm": {"label":"Extreme","graded":9,"won":2,"lost":7,"push":0,"exp_fair":0.4441,"fair_n":9,"exp_model":0.4421,"units":34.83}
   },
   "pending": 0,
   "elo": {
@@ -3854,7 +3860,7 @@
   },
   "games": 9,
   "entries": 9,
-  "graded_entries": 8,
+  "graded_entries": 9,
   "updates": 0
  },
  "slot": {
@@ -4936,7 +4942,13 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-20T10:33:07Z"
+   "taken_at": "2026-12-20T10:33:07Z",
+   "grade": {
+    "safe": {"result":"won","legs":["win","win"],"payout":2.105},
+    "med": {"result":"won","legs":["win","win"],"payout":4.001},
+    "aggr": {"result":"lost","legs":["win","loss","loss"],"payout":0},
+    "xtrm": {"result":"lost","legs":["win","loss","loss","win"],"payout":0}
+   }
   }
  }
 }
