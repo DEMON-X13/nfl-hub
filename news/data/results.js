@@ -834,6 +834,18 @@ const RESULTS = {
   9,
   27
  ],
+ "wk15:SF-LAC": [
+  31,
+  21
+ ],
+ "wk15:SEA-PHI": [
+  25,
+  17
+ ],
+ "wk15:CHI-BUF": [
+  28,
+  34
+ ],
  "wk15:MIA-GB": [
   7,
   28
@@ -878,17 +890,9 @@ const RESULTS = {
   23,
   30
  ],
- "wk15:SF-LAC": [
-  31,
-  21
- ],
- "wk15:SEA-PHI": [
-  25,
-  17
- ],
- "wk15:CHI-BUF": [
-  28,
-  34
+ "wk15:DET-MIN": [
+  27,
+  24
  ]
 };
 const LINES = {
@@ -1116,19 +1120,21 @@ const LINES = {
  "wk15:DEN-LV": "DEN -6.5, O/U 44.5",
  "wk15:DET-MIN": "MIN -3.5, O/U 47.5",
  "wk15:NE-KC": "KC -10.5, O/U 37.5",
- "wk16:HOU-PHI": "HOU -8.5, O/U 37.5",
- "wk16:GB-CHI": "CHI -4.5, O/U 48.5",
- "wk16:BUF-DEN": "BUF -3, O/U 49.5",
- "wk16:LAR-SEA": "SEA -4.5, O/U 41.5",
+ "wk16:HOU-PHI": "HOU -6.5, O/U 37.5",
+ "wk16:GB-CHI": "CHI -3.5, O/U 48.5",
+ "wk16:BUF-DEN": "BUF -3, O/U 50.5",
+ "wk16:LAR-SEA": "SEA -4.5, O/U 40.5",
  "wk16:CIN-IND": "CIN -7.5, O/U 53.5",
- "wk16:TB-ATL": "TB -2.5, O/U 42.5",
- "wk16:CLE-BAL": "BAL -1.5, O/U 40.5",
+ "wk16:WAS-MIN": "MIN -6.5, O/U 42.5",
+ "wk16:TB-ATL": "TB -3, O/U 42.5",
+ "wk16:CLE-BAL": "BAL -2.5, O/U 40.5",
  "wk16:LAC-MIA": "LAC -4.5, O/U 41.5",
- "wk16:ARI-NO": "NO -4.5, O/U 44.5",
+ "wk16:ARI-NO": "NO -6, O/U 44.5",
  "wk16:NE-NYJ": "NYJ -3, O/U 40.5",
  "wk16:CAR-PIT": "CAR -2.5, O/U 43.5",
  "wk16:TEN-LV": "LV -2.5, O/U 51.5",
- "wk16:SF-KC": "SF -3, O/U 48.5",
- "wk16:JAX-DAL": "JAX -3.5, O/U 53.5"
+ "wk16:SF-KC": "SF -2.5, O/U 48.5",
+ "wk16:JAX-DAL": "JAX -3.5, O/U 53.5",
+ "wk16:NYG-DET": "DET -6.5, O/U 49.5"
 };
 const LINES_ASOF = "2026-12-21";
