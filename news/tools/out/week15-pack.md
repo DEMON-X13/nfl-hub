@@ -388,12 +388,12 @@ Indianapolis Colts, ESPN headlines:
 - 2026-12-13 Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0 <http://www.espn.com/nfl/recap?gameId=401873114>
 
 Tennessee Titans, injuries:
+- Carnell Tate (WR) Questionable, Ankle: Tate was diagnosed Monday with a low-grade ankle sprain and is expected to be viewed as week-to-week, Adam Schefter of ESPN reports.
 - Xavier Restrepo (WR) Active: Restrepo caught eight of 10 targets for 66 yards in Sunday's 20-14 win over the Colts.
 - Gunnar Helm (TE) Active: Helm caught four of seven targets for 56 yards and a touchdown in Sunday's 20-14 win over the Colts.
 - Elic Ayomanor (WR) Active: Ayomanor caught all six of his targets for 70 yards and a touchdown in Sunday's 20-14 win over the Colts.
 - Cam Ward (QB) Active: Ward completed 25 of 37 passes for 249 yards and two touchdowns in Sunday's 20-14 win over the Colts. He added eight rushing yards on four carries.
 - Tony Pollard (RB) Active: Pollard carried the ball 25 times for 143 yards and caught two of four targets for 15 yards in Sunday's 20-14 win over the Colts.
-- Carnell Tate (WR) Questionable, Ankle: Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports.
 - John Franklin-Myers (DE) Questionable, Concussion: Franklin-Myers (concussion) has been ruled out for the remainder of Sunday's clash against the Colts.
 - Chandler Zavala (G) Out, Coach's Decision: Zavala (coach's decision) is a healthy inactive for Sunday's game against the Colts.
 - JC Latham (OT) Active: Latham (shoulder) is active for Sunday's game against the Colts.
@@ -415,6 +415,7 @@ Tennessee Titans, injuries:
 - Nicholas Singleton (RB) Active: Singleton caught his lone target for five yards in Sunday's 31-24 loss to the Lions.
 
 Tennessee Titans, ESPN headlines:
+- 2026-12-21 Source: Titans star rookie WR Carnell Tate has low ankle sprain, is week-to-week <https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain>
 - 2026-12-20 Titans hold off a late Colts rally for a 20-14 win and rare AFC South sweep of division rival <http://www.espn.com/nfl/recap?gameId=401873131>
 - 2026-12-21 Titans star rookie WR Carnell Tate leaves victory with ankle injury <https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury>
 - 2026-12-18 Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine <https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine>
@@ -422,7 +423,6 @@ Tennessee Titans, ESPN headlines:
 - 2026-12-17 Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts' <https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts>
 - 2026-12-15 Vanderbilt, Auburn to meet Sept. 4 in first college game at Titans' new stadium <https://www.espn.com/college-football/story/_/id/50791917/vanderbilt-auburn-meet-sept-4-titans-new-stadium>
 - 2026-12-14 NFL suspends Lions safety Chuck Clark one game without pay <https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game>
-- 2026-12-13 Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota <http://www.espn.com/nfl/recap?gameId=401873117>
 
 ### Cleveland Browns at New York Giants
 Sun, Dec 20, 1:00 PM ET, CBS, MetLife Stadium, East Rutherford
@@ -472,6 +472,7 @@ Cleveland Browns, ESPN headlines:
 - 2026-12-16 Todd Monken doesn't want Cleveland Browns players to be like Patrick Star <https://www.espn.com/nfl/story/_/id/50801246/todd-monken-cleveland-browns-spongebob>
 
 New York Giants, injuries:
+- Jon Runyan (G) Questionable, Lower Leg: questionable
 - Isaiah Likely (TE) Active: Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.
 - Tyrone Tracy Jr. (RB) Active: Tracy rushed 12 times for 52 yards and a touchdown and brought in his only target for nine yards in the Giants' 21-13 win over the Browns on Sunday.
 - J.J. McCarthy (QB) Active: McCarthy completed 11 of 18 passes for 133 yards with one touchdown and no interceptions and rushed seven times for minus-8 yards in the Giants' 21-13 win over the Browns on Sunday.
@@ -496,7 +497,6 @@ New York Giants, injuries:
 - Aaron Stinnie (G) Active
 - CJ Okoye (DT) Active
 - Chauncey Golston (DE) Injured Reserve, Neck: Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.
-- Colton Hood (CB) Active: Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.
 
 New York Giants, ESPN headlines:
 - 2026-12-20 Giants' rare rally puts them on verge of NFC East title <https://www.espn.com/nfl/story/_/id/50842266/giants-rare-rally-puts-verge-nfc-east-title>
@@ -640,6 +640,7 @@ New Orleans Saints, ESPN headlines:
 - 2026-12-10 Panthers look to get back to run game success in NFC South rematch against Saints <http://www.espn.com/nfl/preview?gameId=401873115>
 
 Tampa Bay Buccaneers, injuries:
+- Josiah Trotter (LB) Active: Trotter registered 14 tackles (two for loss) in Sunday's 32-20 loss to the Saints.
 - Chris Godwin Jr. (WR) Active: Godwin failed to catch in his only target during Sunday's 32-20 loss to the Saints.
 - Josh Williams (RB) Active: Williams rushed twice for seven yards and brought in four of five targets for 35 yards in the Buccaneers' 32-20 loss to the Saints on Sunday. He also returned four kickoffs for 119 yards.
 - Emeka Egbuka (WR) Active: Egbuka brought in two of three targets for 21 yards in the Buccaneers' 32-20 loss to the Saints on Sunday.
@@ -662,7 +663,6 @@ Tampa Bay Buccaneers, injuries:
 - Jalen McMillan (WR) Active: McMillan caught three of four targets for 22 yards during the Buccaneers' 33-32 win over the Ravens on Sunday.
 - Cody Mauch (G) Active: Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports.
 - Calijah Kancey (DT) Active
-- Josiah Trotter (LB) Active: Trotter recorded nine tackles (five solo) including 0.5 sacks during Sunday's 20-12 win versus the Chargers.
 - JJ Roberts (S) Active
 - Billy Schrauth (G) Active
 
@@ -724,6 +724,7 @@ Atlanta Falcons, ESPN headlines:
 - 2026-12-10 Falcons QB Michael Penix says he has Grade 2 AC joint sprain <https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain>
 
 Washington Commanders, injuries:
+- Sonny Styles (LB) Active: Styles registered a career-high 20 tackles (eight solo) -- including two for loss -- and recovered a fumble that he returned 58 yards for a touchdown during Sunday's 22-21 loss to the Falcons.
 - Treylon Burks (WR) Active: Burks caught three of four targets for 44 yards and a touchdown during Sunday's 22-21 loss to the Falcons.
 - Antonio Williams (WR) Active: Williams caught four of five targets for 46 yards and a touchdown in Sunday's 22-21 loss to the Falcons.
 - Stefon Diggs (WR) Active: Diggs caught five of six targets for 74 yards in Sunday's 22-21 loss to the Falcons.
@@ -748,7 +749,6 @@ Washington Commanders, injuries:
 - Van Jefferson (WR) Active: Jefferson caught his only target for four yards during Sunday's 22-19 overtime win against the Texans.
 - John Bates (TE) Active: Bates hauled in his lone target for a five-yard touchdown in Sunday's 22-19 overtime win over the Texans.
 - Drew Stevens (PK) Active: Stevens made all three of his field-goal attempts and one of two PATs in Sunday's 22-19 overtime win over the Texans.
-- Chig Okonkwo (TE) Active: Okonkwo caught three of six passes for 12 yards during the Commanders' 22-19 overtime win over the Texans on Sunday.
 
 Washington Commanders, ESPN headlines:
 - 2026-12-20 Commanders coach Dan Quinn says he's not thinking about job security <https://www.espn.com/nfl/story/_/id/50842522/commanders-coach-dan-quinn-not-thinking-job-security>
@@ -939,6 +939,7 @@ Searches to run:
 - "NFL week 15 picks NYJ ARI"
 
 New York Jets, injuries:
+- Cade Klubnik (QB) Active: Klubnik completed two of two pass attempts for 42 yards and a touchdown while logging four snaps in total during Sunday's 35-14 win over the Cardinals.
 - Omar Cooper Jr. (WR) Active: Cooper caught his only target for 14 yards during Sunday's 35-14 win over the Cardinals.
 - Mason Taylor (TE) Active: Taylor caught all three of his targets for 47 yards and a touchdown during Sunday's 35-14 win over Arizona.
 - Kenyon Sadiq (TE) Active: Sadiq caught all four of his targets for 48 yards and a touchdown in Sunday's 35-14 win over the Cardinals.
@@ -963,7 +964,6 @@ New York Jets, injuries:
 - Blake Freeland (OT) Injured Reserve, Back: The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports.
 - Jason Sanders (PK) Active: Sanders went 5-for-6 on field-goal attempts and made his only PAT during Sunday's 24-22 loss to the Broncos.
 - Jamien Sherwood (LB) Active: Sherwood (toe) is active for Sunday's game against the Broncos.
-- Malachi Moore (S) Active: Moore (knee) is active for Sunday's game against the Broncos.
 
 New York Jets, ESPN headlines:
 - 2026-12-21 Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season <http://www.espn.com/nfl/recap?gameId=401873135>
@@ -1191,7 +1191,7 @@ Searches to run:
 - "NFL week 15 picks DET MIN"
 
 Detroit Lions, injuries:
-- Amon-Ra St. Brown (WR) Questionable, Ribs: Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports.
+- Amon-Ra St. Brown (WR) Questionable, Ribs: Lions head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) doesn't appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports.
 - Sam LaPorta (TE) Active: LaPorta caught five of eight targets for 13 yards in Sunday's 27-24 win over the Vikings.
 - Jared Goff (QB) Active: Goff completed 19 of 26 passes for 167 yards, no touchdowns and no interceptions in Sunday's 27-24 win over the Vikings. He also rushed once for minus-1 yard.
 - Jameson Williams (WR) Active: Williams caught six of eight targets for 78 yards in Sunday's 27-24 win over the Vikings.
@@ -1265,7 +1265,7 @@ Minnesota Vikings, ESPN headlines:
 - 2026-12-17 The Vikings got Kirk Cousins for games like SNF vs. Lions <https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions>
 
 ### New England Patriots at Kansas City Chiefs
-Mon, Dec 21, 8:15 PM ET, ESPN / ABC, Arrowhead Stadium, Kansas City. Line: KC -10.5, O/U 37.5
+Mon, Dec 21, 8:15 PM ET, ESPN / ABC, Arrowhead Stadium, Kansas City. Line: KC -10.5, O/U 36.5
 
 Searches to run:
 - "New England Patriots Kansas City Chiefs preview week 15"
@@ -1275,8 +1275,9 @@ Searches to run:
 - "NFL week 15 picks NE KC"
 
 New England Patriots, injuries:
-- Rhamondre Stevenson (RB) Active: With TreVeyon Henderson (illness) ruled out for Monday's matchup against Kansas City, Stevenson will likely continue to log a heavy share of the work out of New England's backfield.
-- TreVeyon Henderson (RB) Injured Reserve, Illness: Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs.
+- Tommy DeVito (QB) Questionable, Chest: DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports.
+- Rhamondre Stevenson (RB) Active: Stevenson remains on track to handle the bulk of the snaps and touches out of the New England backfield Monday against Kansas City after the Patriots ruled out TreVeyon Henderson (illness) for Week 15.
+- TreVeyon Henderson (RB) Injured Reserve, Illness: Henderson (illness) has been downgraded to out for Monday's game against the Chiefs.
 - Caleb Lomu (OT) Out, Knee: Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports.
 - DeMario Douglas (WR) Questionable, Ankle: Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs.
 - Darius Muasau (LB) Active
@@ -1284,7 +1285,6 @@ New England Patriots, injuries:
 - Matt Pryor (OT) Active
 - Morgan Moses (OT) Active
 - Will Campbell (OT) Active
-- Tommy DeVito (QB) Questionable, Chest: DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.
 - Marcus Jones (CB) Active: Jones (chest) was not listed on the Patriots' injury report Friday.
 - Cory Durden (DT) Active
 - A.J. Brown (WR) Injured Reserve, Hamstring: Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.
@@ -1302,14 +1302,14 @@ New England Patriots, injuries:
 - Christian Gonzalez (CB) Active: Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.
 
 New England Patriots, ESPN headlines:
+- 2026-12-21 Patriots-Chiefs betting preview: Tips, analysis and our top prop plays <https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props>
 - 2026-12-21 Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades <https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas>
+- 2026-12-21 Why the Patriots have struggled to recapture their 2025 success this season <https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff>
 - 2026-12-20 Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes <https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes>
 - 2026-12-20 Patriots QB Tommy DeVito (ribs) questionable for MNF <https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf>
 - 2026-12-17 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium <http://www.espn.com/nfl/preview?gameId=401873139>
 - 2026-12-17 Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots <https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots>
 - 2026-12-16 Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery <https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip>
-- 2026-12-15 Bad luck or sign of things to come? A.J. Brown's first six months with Patriots <https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return>
-- 2026-12-16 Texans claim former Patriots DL Christian Barmore off waivers <https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers>
 
 Kansas City Chiefs, injuries:
 - Jaylon Moore (OT) Questionable, Ankle: Moore (ankle) is listed as questionable for Monday's game against the Patriots, Matt McMullen of the Chiefs' official site reports.
@@ -1339,12 +1339,12 @@ Kansas City Chiefs, injuries:
 - R Mason Thomas (DE) Active: Thomas (ankle) was a full participant in Wednesday's practice.
 
 Kansas City Chiefs, ESPN headlines:
+- 2026-12-21 Patriots-Chiefs betting preview: Tips, analysis and our top prop plays <https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props>
+- 2026-12-21 How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it <https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates>
 - 2026-12-17 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium <http://www.espn.com/nfl/preview?gameId=401873139>
 - 2026-12-17 Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots <https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots>
 - 2026-12-15 Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals <https://www.espn.com/nfl/story/_/id/50782656/chiefs-penalties-bengals-loss-andy-reid>
 - 2026-12-14 Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes <https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes>
 - 2026-12-13 Burrow, Bengals hold off Mahomes, Chiefs 30-20 <http://www.espn.com/nfl/recap?gameId=401873119>
 - 2026-12-12 How Chiefs defense has overtaken Vikings Seahawks as NFL's best <https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks>
-- 2026-12-11 Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits <https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing>
-- 2026-12-11 Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty <http://www.espn.com/nfl/preview?gameId=401873119>
 
