@@ -325,7 +325,7 @@
   },
   "CHI": {
    "kick": "2026-12-25T18:00Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T20:47:25.193Z",
    "units": {
     "qb": [
      {
@@ -353,7 +353,8 @@
      {
       "id": "00-0036258",
       "n": "Jonah Jackson",
-      "pos": "G"
+      "pos": "G",
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0038932",
@@ -846,13 +847,14 @@
   },
   "CIN": {
    "kick": "2026-12-26T21:30Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T20:47:25.193Z",
    "units": {
     "qb": [
      {
       "id": "00-0036442",
       "n": "Joe Burrow",
-      "pos": "QB"
+      "pos": "QB",
+      "q": "questionable: undisclosed"
      }
     ],
     "ol": [
