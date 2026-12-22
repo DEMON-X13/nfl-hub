@@ -429,7 +429,7 @@
   },
   "BUF": {
    "kick": "2026-12-25T21:30Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T18:18:23.373Z",
    "units": {
     "qb": [
      {
@@ -496,6 +496,12 @@
     ],
     "front": [
      {
+      "id": "00-0036914",
+      "n": "Greg Rousseau",
+      "pos": "OLB",
+      "q": "questionable: knee"
+     },
+     {
       "id": "00-0035230",
       "n": "Ed Oliver",
       "pos": "DE"
@@ -504,11 +510,6 @@
       "id": "00-0034832",
       "n": "Bradley Chubb",
       "pos": "OLB"
-     },
-     {
-      "id": "00-0040710",
-      "n": "Deone Walker",
-      "pos": "DT"
      }
     ],
     "db": [
@@ -1572,7 +1573,7 @@
   },
   "BAL": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T18:18:23.373Z",
    "units": {
     "qb": [
      {
@@ -1633,8 +1634,8 @@
       "pos": "TE"
      },
      {
-      "id": "00-0036550",
-      "n": "Rashod Bateman",
+      "id": "00-0040870",
+      "n": "Ja'Kobi Lane",
       "pos": "WR"
      }
     ],
@@ -1676,7 +1677,7 @@
   },
   "LAC": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T18:18:23.373Z",
    "units": {
     "qb": [
      {
@@ -1736,9 +1737,10 @@
       "pos": "WR"
      },
      {
-      "id": "00-0033885",
-      "n": "David Njoku",
-      "pos": "TE"
+      "id": "00-0040727",
+      "n": "Tre Harris",
+      "pos": "WR",
+      "q": "questionable: back"
      }
     ],
     "front": [
@@ -1779,7 +1781,7 @@
   },
   "MIA": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T18:18:23.373Z",
    "units": {
     "qb": [
      {
@@ -1818,15 +1820,16 @@
     ],
     "rb": [
      {
+      "id": "00-0040198",
+      "n": "Ollie Gordon II",
+      "pos": "RB",
+      "q": "questionable: ankle"
+     },
+     {
       "id": "00-0039874",
       "n": "Jaylen Wright",
       "pos": "RB",
       "q": "questionable: shoulder"
-     },
-     {
-      "id": "00-0041096",
-      "n": "Kaytron Allen",
-      "pos": "RB"
      }
     ],
     "rec": [
@@ -1875,9 +1878,10 @@
       "pos": "CB"
      },
      {
-      "id": "00-0039156",
-      "n": "Julius Brents",
-      "pos": "CB"
+      "id": "00-0040182",
+      "n": "Dante Trader Jr.",
+      "pos": "FS",
+      "q": "questionable: groin"
      }
     ]
    }
@@ -2819,7 +2823,7 @@
   },
   "KC": {
    "kick": "2026-12-27T21:25Z",
-   "built_at": "2026-12-22T14:27:57.549Z",
+   "built_at": "2026-12-22T18:18:23.373Z",
    "units": {
     "qb": [
      {
@@ -2830,9 +2834,10 @@
     ],
     "ol": [
      {
-      "id": "00-0041019",
-      "n": "Kahlil Benson",
-      "pos": "T"
+      "id": "00-0036557",
+      "n": "Jaylon Moore",
+      "pos": "T",
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0039844",
