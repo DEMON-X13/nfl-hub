@@ -171,7 +171,11 @@ jobs:
         # the files just committed. It runs once the commit has
         # landed, so a page case the smoke has never seen turns the run red with the ratings already
         # live, and is fixed in the page or the smoke
+        # the smoke's heap grows with the season: by week 16 (25 December 2026) it passed Node's default old space
+        # (about 4 GB here) and died of out-of-memory, as smoke_live.js did in the props gate's job C
         if: steps.season.outputs.calls != '0'
+        env:
+          NODE_OPTIONS: "--max-old-space-size=6144"
         run: node nflbets/build/smoke.js
       # the scorecard's commit: the ledger its record step wrote and checked, moved into place and committed alone, after
       # the page smoke (whatever the smoke said). A pull that brings in a ledger other than the one checked (nothing but
