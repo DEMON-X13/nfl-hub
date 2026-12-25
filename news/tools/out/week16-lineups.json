@@ -1884,7 +1884,7 @@
   },
   "ARI": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-25T14:09:21.143Z",
+   "built_at": "2026-12-25T17:57:34.125Z",
    "units": {
     "qb": [
      {
@@ -1922,13 +1922,14 @@
     ],
     "rb": [
      {
-      "id": "00-0037263",
-      "n": "Tyler Allgeier",
-      "pos": "RB"
+      "id": "00-0041027",
+      "n": "Jeremiyah Love",
+      "pos": "RB",
+      "q": "questionable: ankle"
      },
      {
-      "id": "00-0037157",
-      "n": "Bam Knight",
+      "id": "00-0037263",
+      "n": "Tyler Allgeier",
       "pos": "RB"
      }
     ],

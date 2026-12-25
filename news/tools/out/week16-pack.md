@@ -15,12 +15,16 @@ Searches to run:
 - "NFL week 16 picks HOU PHI"
 
 Houston Texans, injuries:
+- Jake Hansen (LB) Active: Hansen posted nine tackles (five solo) Thursday in a 17-13 win over Philadelphia.
+- Ka'imi Fairbairn (PK) Active: Fairbairn went 1-for-3 on field-goal attempts and made both of his extra-point tries during the Texans' 17-13 win over the Eagles on Thursday.
+- Kayshon Boutte (WR) Active: Boutte did not log a target or a touch Thursday against the Eagles in a 17-13 win.
+- Dalton Schultz (TE) Active: Schultz did not haul in his only target in Thursday's 17-13 victory versus the Eagles.
+- Xavier Hutchinson (WR) Active: Hutchinson finished Thursday's 17-13 win against Philadelphia with three catches for five yards on six targets.
 - Emari Demercado (RB) Active: Demercado rushed 14 times for 54 yards and brought in one of two targets for eight yards in the Texans' 17-13 win over the Eagles on Thursday.
 - Marvin Harrison Jr. (WR) Active: Harrison secured six of eight targets for 66 yards and a touchdown in the Texans' 17-13 win over the Eagles on Thursday.
 - C.J. Stroud (QB) Active: Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday.
 - Nico Collins (WR) Active: Collins secured three of five targets for eight yards and rushed once for five yards in the Texans' 17-13 win over the Eagles on Thursday.
 - Woody Marks (RB) Active: Marks (ankle) has returned to Thursday's game in Philadelphia, Aaron Wilson of KPRC 2 Houston reports.
-- Kayshon Boutte (WR) Active: Boutte is active for Thursday's game against Philadelphia.
 - Tank Dell (WR) Out, Abdomen: Dell (abdomen) is inactive for Thursday night's game against the Eagles.
 - Wyatt Teller (G) Out, Coach's Decision: inactive
 - Jaden Crumedy (DT) Out, Coach's Decision: inactive
@@ -30,28 +34,32 @@ Houston Texans, injuries:
 - Tommy Togiai (DT) Out, Hip: Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles.
 - Henry To'oTo'o (LB) Out, Hand: To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles.
 - Marlin Klein (TE) Out, Concussion: Klein (concussion) is officially listed as out for Thursday's game at Philadelphia.
-- Xavier Hutchinson (WR) Active: Hutchinson (hip) was a full participant at practice Tuesday.
 - Derek Stingley Jr. (CB) Active
 - Jadeveon Clowney (DE) Active
 - Will Anderson Jr. (DE) Active
 - Reed Blankenship (S) Active
 - Dylan Horton (DE) Injured Reserve, Achilles: Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.
-- Ka'imi Fairbairn (PK) Active: Fairbairn made his sole field-goal attempt and only PAT in the Texans' 16-10 loss to the Jaguars on Sunday.
-- Jake Hansen (LB) Active: Hansen (back) was listed as a full participant in the Texans' walkthrough practice Monday.
 - Dominique Robinson (DE) Injured Reserve, Knee: Robinson (knee) was placed on injured reserve by the Texans on Monday.
-- Dalton Schultz (TE) Active: Schultz caught five of eight targets for 36 yards during Sunday's 16-10 loss to the Jaguars.
 
 Houston Texans, ESPN headlines:
 - 2026-12-25 Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison <https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison>
 - 2026-12-25 Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly <http://www.espn.com/nfl/recap?gameId=401873140>
 - 2026-12-25 Texans score late to beat Eagles in sloppy Christmas Eve game <https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve>
-- 2026-12-25 Week 16 NFL highlights: Best plays, moments, touchdowns, more <https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026>
 - 2026-12-24 Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays <https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props>
 - 2026-12-24 Losses continue to pile up for Texans' inexplicable season <https://www.espn.com/nfl/story/_/id/50851069/texans-losing-season-demeco-ryans-cj-stroud>
 - 2026-12-23 Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race <http://www.espn.com/nfl/preview?gameId=401873140>
 - 2026-12-21 C.J. Stroud calls Texans' season 'embarrassing' after loss to Jaguars <https://www.espn.com/nfl/story/_/id/50842919/cj-stroud-calls-texans-season-embarrassing>
+- 2026-12-20 Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title <http://www.espn.com/nfl/recap?gameId=401873132>
 
 Philadelphia Eagles, injuries:
+- Smael Mondon Jr. (LB) Active: Mondon posted 10 tackles (four solo) against the Houston in Thursday's loss.
+- Cooper DeJean (CB) Active: DeJean posted 10 tackles (four solo) and one pass defense during Philadelphia's 17-13 loss to Houston on Thursday.
+- Andrew Mukuba (S) Active: Mukuba posted 10 tackles (five solo) during the Eagles' 17-13 loss to the Texans on Thursday.
+- Elijah Moore (WR) Active: Moore turned one carry into minus-2 yards during Thursday's 17-13 loss to Houston.
+- Jake Elliott (PK) Active: Elliott made both of his field-goal attempts and his lone extra-point try during the Eagles' 17-13 loss to the Texans on Thursday.
+- Zach Ertz (TE) Active: Ertz did not tally any targets or touches in Thursday's Week 16 loss to the Texans.
+- Eli Stowers (TE) Active: Stowers did not catch his only target Thursday in a Week 16 loss to Houston.
+- Makai Lemon (WR) Active: Lemon recorded four receptions for 34 yards on seven targets Thursday in a loss to the Texans.
 - Dallas Goedert (TE) Active: Goedert secured all three targets for 39 yards in the Eagles' 17-13 loss to the Texans on Thursday.
 - AJ Dillon (RB) Active: Dillon rushed 14 times for 44 yards and brought in two of four targets for 14 yards in the Eagles' 17-13 loss to the Texans on Thursday.
 - Tanner McKee (QB) Active: McKee completed 14 of 26 passes for 119 yards with no touchdowns or interceptions and rushed once for five yards in the Eagles' 17-13 loss to the Texans on Thursday.
@@ -69,24 +77,16 @@ Philadelphia Eagles, injuries:
 - Ajani Cornelius (OT) Out, Coach's Decision: inactive
 - Erik Ezukanma (WR) Active: The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.
 - Carson Steele (RB) Active: The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.
-- Nolan Smith Jr. (LB) Active: Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston.
-- Jihaad Campbell (LB) Active: Campbell (hip) practiced in full Wednesday and does not carry an injury designation for Thursday's game against Houston.
-- Byron Young (DT) Injured Reserve, Pectoral: The Eagles placed Young (pectoral) on injured reserve Wednesday.
-- Eli Stowers (TE) Active: Stowers (ankle) doesn't have an injury designation for Thursday's game against the Texans.
-- Joe Milton III (QB) Injured Reserve, Ankle: The Eagles placed Milton (ankle) on injured reserve Wednesday.
-- Drew Kendall (C) Active
-- Landon Dickerson (G) Active
-- Saquon Barkley (RB) Injured Reserve, Neck: The Eagles placed Barkley (neck) on injured reserve Wednesday.
 
 Philadelphia Eagles, ESPN headlines:
 - 2026-12-25 Zach Ertz gets no targets, denied shot at Eagles record in likely home finale <https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark>
 - 2026-12-25 Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly <http://www.espn.com/nfl/recap?gameId=401873140>
 - 2026-12-25 Texans score late to beat Eagles in sloppy Christmas Eve game <https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve>
 - 2026-12-25 Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans <https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans>
-- 2026-12-25 Week 16 NFL highlights: Best plays, moments, touchdowns, more <https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026>
 - 2026-12-24 Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays <https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props>
 - 2026-12-24 What awaits Nick Sirianni after most tumultuous season under his watch? <https://www.espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026>
 - 2026-12-23 Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race <http://www.espn.com/nfl/preview?gameId=401873140>
+- 2026-12-23 Eagles place Saquon Barkley on IR, ending RB's injury-plagued season <https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir>
 
 ### Green Bay Packers at Chicago Bears
 Fri, Dec 25, 1:00 PM ET, Netflix, Soldier Field, Chicago. Line: CHI -3.5, O/U 47.5
@@ -99,33 +99,34 @@ Searches to run:
 - "NFL week 16 picks GB CHI"
 
 Green Bay Packers, injuries:
-- Warren Brinson (DT) Questionable, Groin: Brinson (groin) was activated from injured reserve Thursday.
+- Warren Brinson (DT) Active: Brinson (groin) is active for Friday's Week 16 clash against Chicago.
+- MarShawn Lloyd (RB) Active: Lloyd is active for Friday's game against the Bears.
+- Kaleb Johnson (RB) Out, Coach's Decision: Johnson (coach's decision) is inactive for Friday's game against Chicago.
+- Travis Glover (OT) Out, Coach's Decision: inactive
+- Donovan Jennings (G) Out, Coach's Decision: inactive
+- Jager Burton (C) Out, Coach's Decision: inactive
 - Collin Oliver (DE) Injured Reserve, Calf: Oliver (calf) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports.
 - Kamal Hadden (CB) Out, Hamstring: Hadden (hamstring) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports.
 - Brandon Cisse (CB) Out, Ankle: Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports.
 - Lukas Van Ness (DE) Active
 - Josh Jacobs (RB) Active: Jacobs (finger/illness) doesn't have a designation for Friday's game in Chicago, Adam Schefter of ESPN reports.
 - Christian Watson (WR) Active: Watson (quadricep) doesn't have a designation for Friday's game at Chicago, Adam Schefter of ESPN reports.
-- Kaleb Johnson (RB) Active: Johnson logged two carries for three yards and failed to haul in either of his two targets during the Packers' 28-7 win over the Dolphins on Sunday.
 - Aaron Banks (G) Active: Banks (elbow/shoulder) was listed as a full practice participant on Tuesday's estimated report.
 - Trey Smack (PK) Active: Smack went 4-for-4 on extra point tries in the Packers' 28-7 win over the Dolphins.
 - Jonnu Smith (TE) Active: Smith caught both of two targets for 13 yards during Sunday's 28-7 win versus the Dolphins.
-- Donovan Jennings (G) Active
 - Tanner Arkin (TE) Active
-- Jager Burton (C) Active
 - Savion Williams (WR) Active: Williams caught five of six targets for 62 yards during Sunday's 28-7 win over the Dolphins.
 - Chris Brooks (RB) Active: Brooks rushed five times for 25 yards while reeling in all three of his targets for 29 yards and a touchdown during Sunday's 28-7 win over Miami.
 - Matthew Golden (WR) Active: Golden caught all four of his targets for 38 yards and rushed once for six yards in Sunday's 28-7 win over the Dolphins.
 - Jordan Love (QB) Active: Love completed 21 of 31 passes for 215 yards and two touchdowns in Sunday's 28-7 win over the Dolphins. He also rushed six times for 47 yards and a touchdown.
-- MarShawn Lloyd (RB) Active: Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports.
 - Skyy Moore (WR) Active: Moore (ribs) is active for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports.
 - Karl Brooks (DT) Injured Reserve, Knee: The Packers placed Brooks (knee) on injured reserve Saturday.
 - Micah Parsons (DE) Active: Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.
 - Tucker Kraft (TE) Injured Reserve, Knee - MCL: Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.
 - Josh Whyle (TE) Injured Reserve, Concussion: Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.
-- Mark Redman (TE) Active: Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.
 
 Green Bay Packers, ESPN headlines:
+- 2026-12-25 Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance <https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa>
 - 2026-12-24 Packers-Bears rivalry has a different look for the second meeting of the season <http://www.espn.com/nfl/preview?gameId=401873141>
 - 2026-12-24 Best bets and top prop plays for Packers-Bears on Christmas Day <https://www.espn.com/espn/betting/story/_/id/50871121/nfl-week-16-odds-packers-bears-christmas-preview-bets>
 - 2026-12-24 Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts' <https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation>
@@ -133,9 +134,11 @@ Green Bay Packers, ESPN headlines:
 - 2026-12-23 Can Packers avoid another embarrassing loss to Bears at Soldier Field? <https://www.espn.com/nfl/story/_/id/50861731/packers-bears-soldier-field-loss-nfc-north-playoffs>
 - 2026-12-21 Ty'Ron Hopper loses front teeth, but Packers still show plenty of bite in win <https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins>
 - 2026-12-20 Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7 <http://www.espn.com/nfl/recap?gameId=401873133>
-- 2026-12-20 Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot <https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status>
 
 Chicago Bears, injuries:
+- Salvon Ahmed (RB) Out, Coach's Decision: Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay.
+- Case Keenum (QB) Out, Coach's Decision: Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.
+- Jordan van den Berg (DT) Out, Coach's Decision: inactive
 - Dillon Thieneman (S) Active: Thieneman no longer has an injury designation for Friday's game against the Packers after clearing the league's concussion protocol.
 - Zavier Scott (RB) Injured Reserve, Thumb: Scott (thumb) has been ruled out for Friday's game against the Packers.
 - C.J. Gardner-Johnson (S) Active: The Bears elevated Gardner-Johnson from the practice squad to the active roster Thursday.
@@ -151,9 +154,6 @@ Chicago Bears, injuries:
 - Zavion Thomas (WR) Active: Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.
 - Jahdae Walker (WR) Active: Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.
 - Hayden Large (TE) Active: Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo.
-- Salvon Ahmed (RB) Active
-- Jordan van den Berg (DT) Active
-- Case Keenum (QB) Active
 - Sam Roush (TE) Active: Roush caught all three of his targets for 22 yards during the Bears' 34-28 loss to the Bills on Saturday.
 - Kalif Raymond (WR) Active: Raymond caught three of six targets for 46 yards during the Bears' 34-28 loss to the Bills on Saturday.
 - Cairo Santos (PK) Active: Santos missed his sole field-goal attempt but made all four of the Bears' PAT tries in Sunday's 34-28 loss to the Bills.
@@ -173,7 +173,7 @@ Chicago Bears, ESPN headlines:
 - 2026-12-20 Bears' injury woes in secondary mount as Bills snap eight-game winning streak <https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills>
 
 ### Buffalo Bills at Denver Broncos
-Fri, Dec 25, 4:30 PM ET, Netflix, Empower Field at Mile High, Denver. Line: BUF -3, O/U 52.5
+Fri, Dec 25, 4:30 PM ET, Netflix, Empower Field at Mile High, Denver. Line: BUF -3, O/U 53.5
 
 Searches to run:
 - "Buffalo Bills Denver Broncos preview week 16"
@@ -305,7 +305,7 @@ Los Angeles Rams, ESPN headlines:
 
 Seattle Seahawks, injuries:
 - Julian Neal (CB) Injured Reserve, Hamstring: Neal (hamstring) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports.
-- Josh Jobe (CB) Out, Knee - MCL: Jobe (knee) has been ruled out for Friday's game against the Seahawks, John Boyle of the Seahawks' official site reports.
+- Josh Jobe (CB) Out, Knee - MCL: Jobe (knee) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports.
 - Emanuel Wilson (RB) Active: Wilson is expected to operate as the Seahawks' RB1 against the Rams on Friday due to the absence of Zach Charbonnet (concussion), Bob Condotta of The Seattle Times reports.
 - Quenton Nelson (G) Active
 - Zach Charbonnet (RB) Out, Concussion: Charbonnet (concussion) has been ruled out for Friday's game against the Rams, Bob Condotta of The Seattle Times reports.
@@ -771,12 +771,13 @@ Searches to run:
 - "NFL week 16 picks NE NYJ"
 
 New England Patriots, injuries:
+- Drake Maye (QB) Out, Lower Leg: Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.
+- Tommy DeVito (QB) Questionable, Chest: DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.
 - Rhamondre Stevenson (RB) Questionable, Knee: Stevenson (knee) was listed as a limited practice participant Thursday.
 - DeMario Douglas (WR) Active: Douglas (ankle/hip) was a full participant in Thursday's practice.
 - TreVeyon Henderson (RB) Injured Reserve, Illness: Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports.
 - Jack Westover (TE) Active: The Patriots signed Westover to their 53-man roster Wednesday.
 - Corey Kiner (RB) Active: Kiner didn't appear on Wednesday's injury report.
-- Tommy DeVito (QB) Questionable, Chest: DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.
 - Morgan Moses (OT) Questionable, Knee: questionable
 - Reggie Gilliam (FB) Doubtful, Wrist: Patriots head coach Mike Vrabel said that Gilliam (wrist) is expected to play Sunday versus the Jets after not practicing Wednesday, Mike Reiss of ESPN.com reports.
 - Cameron Latu (TE) Active: Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams.
@@ -785,7 +786,6 @@ New England Patriots, injuries:
 - Lan Larison (RB) Active: Larison recorded a two-yard carry and returned one kick for 35 yards during the Patriots' 23-20 win over the Chiefs on Monday.
 - Andy Borregales (PK) Active: Borregales made all three field-goal attempts and both PATs in Monday night's 23-20 win over Kansas City.
 - Romeo Doubs (WR) Active: Doubs caught all three of his targets for 27 yards in Monday night's 23-20 win over the Chiefs.
-- Drake Maye (QB) Out, Lower Leg: Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports.
 - Channing Canada (CB) Active
 - Karon Prunty (CB) Active
 - Dametrious Crownover (OT) Active
@@ -1181,7 +1181,7 @@ Kansas City Chiefs, ESPN headlines:
 - 2026-12-21 Patriots-Chiefs betting preview: Tips, analysis and our top prop plays <https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props>
 
 ### Jacksonville Jaguars at Dallas Cowboys
-Sun, Dec 27, 8:20 PM ET, NBC, AT&T Stadium, Arlington. Line: JAX -3.5, O/U 54.5
+Sun, Dec 27, 8:20 PM ET, NBC, AT&T Stadium, Arlington. Line: JAX -3.5, O/U 55.5
 
 Searches to run:
 - "Jacksonville Jaguars Dallas Cowboys preview week 16"
@@ -1312,7 +1312,7 @@ New York Giants, ESPN headlines:
 - 2026-12-17 Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position <http://www.espn.com/nfl/preview?gameId=401873130>
 
 Detroit Lions, injuries:
-- Devin Cochran (OT) Questionable, Knee - Meniscus: questionable
+- Devin Cochran (OT) Questionable, Knee - Meniscus: Cochran (knee) returned to practice Thursday as a limited participant Thursday after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports.
 - Ennis Rakestraw Jr. (CB) Active: Rakestraw (shoulder) was a full participant in Thursday's practice.
 - Isiah Pacheco (RB) Questionable, Ankle: Pacheco (ankle) was a limited participant in Thursday's practice, Tim Twentyman of the Lions' official site reports.
 - Amon-Ra St. Brown (WR) Questionable, Ribs: St. Brown said Thursday that he has a broken rib, and his status for Monday's game versus the Giants will be dependent on "pain tolerance," Tim Twentyman of the Lions' official site reports.
