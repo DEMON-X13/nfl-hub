@@ -3108,7 +3108,7 @@
   },
   "NYG": {
    "kick": "2026-12-29T01:15Z",
-   "built_at": "2026-12-25T14:09:21.143Z",
+   "built_at": "2026-12-26T22:43:37.770Z",
    "units": {
     "qb": [
      {
@@ -3124,10 +3124,9 @@
       "pos": "T"
      },
      {
-      "id": "00-0036246",
-      "n": "Jon Runyan",
-      "pos": "G",
-      "q": "questionable: knee, not practising"
+      "id": "00-0037138",
+      "n": "Josh Sills",
+      "pos": "G"
      },
      {
       "id": "00-0039019",
@@ -3198,15 +3197,14 @@
       "pos": "FS"
      },
      {
-      "id": "00-0039000",
-      "n": "Deonte Banks",
-      "pos": "CB",
-      "q": "questionable: concussion, not practising"
-     },
-     {
       "id": "00-0039821",
       "n": "Andru Phillips",
       "pos": "CB"
+     },
+     {
+      "id": "00-0036587",
+      "n": "Ar'Darius Washington",
+      "pos": "FS"
      }
     ]
    }
