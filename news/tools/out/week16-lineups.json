@@ -1350,7 +1350,7 @@
   },
   "ATL": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -1442,7 +1442,7 @@
       "id": "00-0036281",
       "n": "C.J. Henderson",
       "pos": "CB",
-      "q": "questionable: ankle, not practising"
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0036285",
@@ -1454,7 +1454,7 @@
   },
   "CLE": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -1488,7 +1488,7 @@
       "id": "00-0035234",
       "n": "Tytus Howard",
       "pos": "T",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      }
     ],
     "rb": [
@@ -1558,7 +1558,7 @@
   },
   "BAL": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -1650,7 +1650,7 @@
       "id": "00-0038038",
       "n": "Kyle Hamilton",
       "pos": "SS",
-      "q": "questionable: groin, not practising"
+      "q": "questionable: groin"
      },
      {
       "id": "00-0033281",
@@ -1870,7 +1870,7 @@
   },
   "ARI": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -1908,13 +1908,13 @@
     ],
     "rb": [
      {
-      "id": "00-0041027",
-      "n": "Jeremiyah Love",
+      "id": "00-0037263",
+      "n": "Tyler Allgeier",
       "pos": "RB"
      },
      {
-      "id": "00-0037263",
-      "n": "Tyler Allgeier",
+      "id": "00-0041027",
+      "n": "Jeremiyah Love",
       "pos": "RB"
      }
     ],
@@ -2286,7 +2286,7 @@
   },
   "CAR": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -2314,8 +2314,7 @@
      {
       "id": "00-0036417",
       "n": "Damien Lewis",
-      "pos": "G",
-      "q": "not practising: ankle"
+      "pos": "G"
      },
      {
       "id": "00-0041034",
@@ -2342,15 +2341,14 @@
       "pos": "WR"
      },
      {
-      "id": "00-0039491",
-      "n": "Jalen Coker",
-      "pos": "WR",
-      "q": "questionable: quadricep, not practising"
-     },
-     {
       "id": "00-0037005",
       "n": "Tommy Tremble",
       "pos": "TE"
+     },
+     {
+      "id": "00-0037614",
+      "n": "John Metchie III",
+      "pos": "WR"
      }
     ],
     "front": [
@@ -2494,7 +2492,7 @@
   },
   "TEN": {
    "kick": "2026-12-27T21:05Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -2546,8 +2544,7 @@
      {
       "id": "00-0040170",
       "n": "Elic Ayomanor",
-      "pos": "WR",
-      "q": "not practising"
+      "pos": "WR"
      },
      {
       "id": "00-0040584",
@@ -2598,7 +2595,7 @@
   },
   "LV": {
    "kick": "2026-12-27T21:05Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -2665,12 +2662,6 @@
     ],
     "front": [
      {
-      "id": "00-0034973",
-      "n": "Maxx Crosby",
-      "pos": "DE",
-      "q": "questionable: shoulder, not practising"
-     },
-     {
       "id": "00-0036479",
       "n": "Kwity Paye",
       "pos": "DE"
@@ -2678,6 +2669,11 @@
      {
       "id": "00-0037615",
       "n": "Nakobe Dean",
+      "pos": "ILB"
+     },
+     {
+      "id": "00-0037074",
+      "n": "Quay Walker",
       "pos": "ILB"
      }
     ],
@@ -2805,7 +2801,7 @@
   },
   "KC": {
    "kick": "2026-12-27T21:25Z",
-   "built_at": "2026-12-24T10:07:59.217Z",
+   "built_at": "2026-12-26T19:23:40.605Z",
    "units": {
     "qb": [
      {
@@ -2829,7 +2825,7 @@
       "id": "00-0036623",
       "n": "Creed Humphrey",
       "pos": "C",
-      "q": "questionable: knee, not practising"
+      "q": "questionable: knee"
      },
      {
       "id": "00-0036660",
