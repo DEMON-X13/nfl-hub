@@ -519,10 +519,10 @@ Searches to run:
 - "NFL week 16 picks TB ATL"
 
 Tampa Bay Buccaneers, injuries:
+- Bucky Irving (RB) Out, Personal: Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN.
 - Alex Anzalone (LB) Questionable, Ankle: Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta.
 - Antoine Winfield Jr. (S) Out, Ankle: Winfield (ankle) has been ruled out for Sunday's game against the Falcons.
 - Sean Tucker (RB) Active: Tucker will once again operate as the Buccaneers' top running back after Bucky Irving (personal/ankle) was ruled out for Sunday's game against the Falcons.
-- Bucky Irving (RB) Out, Personal: Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports.
 - Craig Reynolds (RB) Active: Reynolds signed to the Buccaneers' active roster Wednesday.
 - Tristan Wirfs (OT) Injured Reserve, Knee: The Buccaneers placed Wirfs (knee) on injured reserve Wednesday.
 - Kameron Johnson (WR) Injured Reserve, Ankle: The Buccaneers placed Johnson (ankle) on injured reserve Wednesday.
@@ -546,6 +546,7 @@ Tampa Bay Buccaneers, injuries:
 - Cody Mauch (G) Active: Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports.
 
 Tampa Bay Buccaneers, ESPN headlines:
+- 2026-12-27 Buccaneers RB Bucky Irving not expected to play again this season, sources say <https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season>
 - 2026-12-24 Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027 <http://www.espn.com/nfl/preview?gameId=401873146>
 - 2026-12-24 Antonio Brown, putting troubles behind him, tries stand-up comedy <https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick>
 - 2026-12-23 Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons <https://www.espn.com/nfl/story/_/id/50867411/buccaneers-place-lt-tristan-wirfs-dt-vita-vea-ir>
@@ -553,7 +554,6 @@ Tampa Bay Buccaneers, ESPN headlines:
 - 2026-12-20 Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes <http://www.espn.com/nfl/recap?gameId=401873134>
 - 2026-12-20 Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future <https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving>
 - 2026-12-18 Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority <https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being>
-- 2026-12-17 Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints <http://www.espn.com/nfl/preview?gameId=401873134>
 
 Atlanta Falcons, injuries:
 - Antwane Wells Jr. (WR) Active: The Falcons elevated Wells from the practice squad to the active roster Saturday.
@@ -771,12 +771,12 @@ Searches to run:
 - "NFL week 16 picks NE NYJ"
 
 New England Patriots, injuries:
+- Drake Maye (QB) Out, Lower Leg: Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action.
 - Reggie Gilliam (FB) Injured Reserve, Wrist: The Patriots placed Gilliam (wrist) on injured reserve Saturday.
 - Christian Gonzalez (CB) Questionable, Illness: Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets.
 - TreVeyon Henderson (RB) Injured Reserve, Illness: Henderson (illness) has been ruled out for Sunday's game against the Jets.
 - Morgan Moses (OT) Active
 - Rhamondre Stevenson (RB) Questionable, Knee: Stevenson (knee) is listed as questionable for Sunday's contest against the Jets.
-- Drake Maye (QB) Out, Lower Leg: Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.
 - Tommy DeVito (QB) Questionable, Chest: DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.
 - DeMario Douglas (WR) Active: Douglas (ankle/hip) was a full participant in Thursday's practice.
 - Jack Westover (TE) Active: The Patriots signed Westover to their 53-man roster Wednesday.
@@ -798,14 +798,14 @@ New England Patriots, injuries:
 - Darius Muasau (LB) Active
 
 New England Patriots, ESPN headlines:
+- 2026-12-27 Sources: Drake Maye likely to practice next week, could play for Pats in Week 18 <https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week>
+- 2026-12-27 Patriots-Jets features two breakout rookie LBs: Gabe Jacas and David Bailey <https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey>
 - 2026-12-26 Tracking Ann Michael Maye's 'Bakemas' recipes <https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas>
 - 2026-12-24 Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets <http://www.espn.com/nfl/preview?gameId=401873151>
 - 2026-12-24 Antonio Brown, putting troubles behind him, tries stand-up comedy <https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick>
 - 2026-12-23 Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona <https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato>
 - 2026-12-22 Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF <https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs>
 - 2026-12-22 Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback <http://www.espn.com/nfl/recap?gameId=401873139>
-- 2026-12-22 Patriots shock Chiefs with late TD, improve playoff chances <https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf>
-- 2026-12-21 Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve <https://www.espn.com/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve>
 
 New York Jets, injuries:
 - Dylan Parham (G) Doubtful, Knee: Parham (knee) has been downgraded from questionable to doubtful for Sunday's game against the Patriots.
@@ -835,17 +835,17 @@ New York Jets, injuries:
 - Malik McClain (WR) Active: McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.
 
 New York Jets, ESPN headlines:
-- 2026-12-26 Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record <https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record>
+- 2026-12-27 Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record <https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record>
+- 2026-12-27 Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record <https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record>
 - 2026-12-24 Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets <http://www.espn.com/nfl/preview?gameId=401873151>
 - 2026-12-24 Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76 <https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies>
 - 2026-12-22 Can the Jets carry momentum from recent winning ways into final 3 games? <https://www.espn.com/nfl/story/_/id/50851510/jets-winning-ways-momentum-aaron-glenn>
 - 2026-12-21 Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season <http://www.espn.com/nfl/recap?gameId=401873135>
 - 2026-12-20 Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job? <https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future>
 - 2026-12-17 After a big win and long break, Cardinals look to continue momentum vs. the Jets <http://www.espn.com/nfl/preview?gameId=401873135>
-- 2026-12-17 Frank Reich says he has 'underperformed' amid Jets' prolonged red zone struggles <https://www.espn.com/nfl/story/_/id/50811427/jets-frank-reich-says-underperformed-amid-rz-struggles>
 
 ### Carolina Panthers at Pittsburgh Steelers
-Sun, Dec 27, 1:00 PM ET, Fox, Acrisure Stadium, Pittsburgh. Line: CAR -2.5, O/U 42.5
+Sun, Dec 27, 1:00 PM ET, Fox, Acrisure Stadium, Pittsburgh. Line: CAR -3, O/U 42.5
 
 Searches to run:
 - "Carolina Panthers Pittsburgh Steelers preview week 16"
@@ -919,6 +919,7 @@ Pittsburgh Steelers, injuries:
 - Zach Frazier (C) Active
 
 Pittsburgh Steelers, ESPN headlines:
+- 2026-12-27 Sources shed light on embattled Mike McCarthy's clock management sequence <https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence>
 - 2026-12-26 Steelers rule out TE Pat Freiermuth (knee, hamstring) <https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring>
 - 2026-12-24 Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh <http://www.espn.com/nfl/preview?gameId=401873144>
 - 2026-12-24 Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning <https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs>
@@ -926,10 +927,9 @@ Pittsburgh Steelers, ESPN headlines:
 - 2026-12-22 Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury <https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured>
 - 2026-12-21 Warren says Steelers lacking game plan, culture after tie against Ravens <https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture>
 - 2026-12-20 Steelers and Ravens play to an ugly and mystifying 13-13 tie <http://www.espn.com/nfl/recap?gameId=401873128>
-- 2026-12-20 Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns <https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back>
 
 ### Cleveland Browns at Baltimore Ravens
-Sun, Dec 27, 1:00 PM ET, CBS, M&T Bank Stadium, Baltimore. Line: BAL -3, O/U 41.5
+Sun, Dec 27, 1:00 PM ET, CBS, M&T Bank Stadium, Baltimore. Line: BAL -3, O/U 42.5
 
 Searches to run:
 - "Cleveland Browns Baltimore Ravens preview week 16"
@@ -976,6 +976,7 @@ Cleveland Browns, ESPN headlines:
 - 2026-12-18 Playoff hero Jerome Harrison inducted into Fantasy Football Hall of Fame <https://www.espn.com/fantasy/football/story/_/id/50801797/fantasy-football-hall-fame-jerome-harrison>
 
 Baltimore Ravens, injuries:
+- Lamar Jackson (QB) Injured Reserve, Thumb: The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.
 - Gage Larvadain (WR) Active: Larvadain was elevated from the practice squad to the Ravens' active roster Saturday.
 - Mike Green (LB) Injured Reserve, Foot: The Ravens placed Green (foot) on injured reserve Saturday.
 - Nate Wiggins (CB) Out, Concussion: Wiggins (concussion) has been ruled out from suiting up Sunday versus the Browns.
@@ -1000,7 +1001,6 @@ Baltimore Ravens, injuries:
 - Emery Jones Jr. (OT) Active
 - John Jenkins (DT) Active
 - Adam Randall (RB) Active
-- Rayshawn Jenkins (S) Active
 
 Baltimore Ravens, ESPN headlines:
 - 2026-12-25 Ravens sack leader Green ruled out vs. Browns with foot injury <https://www.espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury>
@@ -1097,7 +1097,7 @@ Las Vegas Raiders, ESPN headlines:
 - 2026-12-17 Broncos chase another AFC West title while Raiders seek a spark in rematch <http://www.espn.com/nfl/preview?gameId=401873137>
 
 ### San Francisco 49ers at Kansas City Chiefs
-Sun, Dec 27, 4:25 PM ET, CBS, Arrowhead Stadium, Kansas City. Line: SF -3, O/U 46.5
+Sun, Dec 27, 4:25 PM ET, CBS, Arrowhead Stadium, Kansas City. Line: SF -2.5, O/U 47.5
 
 Searches to run:
 - "San Francisco 49ers Kansas City Chiefs preview week 16"
@@ -1181,7 +1181,7 @@ Kansas City Chiefs, ESPN headlines:
 - 2026-12-21 Patriots-Chiefs betting preview: Tips, analysis and our top prop plays <https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props>
 
 ### Jacksonville Jaguars at Dallas Cowboys
-Sun, Dec 27, 8:20 PM ET, NBC, AT&T Stadium, Arlington. Line: JAX -3.5, O/U 54.5
+Sun, Dec 27, 8:20 PM ET, NBC, AT&T Stadium, Arlington. Line: JAX -3, O/U 55.5
 
 Searches to run:
 - "Jacksonville Jaguars Dallas Cowboys preview week 16"
@@ -1218,6 +1218,7 @@ Jacksonville Jaguars, injuries:
 - Dennis Gardeck (LB) Active
 
 Jacksonville Jaguars, ESPN headlines:
+- 2026-12-27 Best bets and top prop plays for Sunday night's Jaguars-Cowboys game <https://www.espn.com/espn/betting/story/_/id/50672943/nfl-week-16-odds-jaguars-cowboys-betting-preview-props>
 - 2026-12-24 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys <http://www.espn.com/nfl/preview?gameId=401873154>
 - 2026-12-24 Jaguars' Trevor Lawrence clears concussion protocol, to start <https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start>
 - 2026-12-21 Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle <https://www.espn.com/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle>
@@ -1225,7 +1226,6 @@ Jacksonville Jaguars, ESPN headlines:
 - 2026-12-21 Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99 <https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title>
 - 2026-12-20 Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title <http://www.espn.com/nfl/recap?gameId=401873132>
 - 2026-12-18 Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot <https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans>
-- 2026-12-18 Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins <https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins>
 
 Dallas Cowboys, injuries:
 - Tyler Goodson (RB) Questionable, Knee - ACL + MCL: The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports.
@@ -1255,6 +1255,7 @@ Dallas Cowboys, injuries:
 - T.J. Bass (G) Injured Reserve, Knee: The Cowboys placed Bass (knee) on injured reserve Monday.
 
 Dallas Cowboys, ESPN headlines:
+- 2026-12-27 Best bets and top prop plays for Sunday night's Jaguars-Cowboys game <https://www.espn.com/espn/betting/story/_/id/50672943/nfl-week-16-odds-jaguars-cowboys-betting-preview-props>
 - 2026-12-26 Schottenheimer: Cowboys' scout team cards found, not game plan <https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan>
 - 2026-12-24 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys <http://www.espn.com/nfl/preview?gameId=401873154>
 - 2026-12-24 Jaguars' Trevor Lawrence clears concussion protocol, to start <https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start>
@@ -1262,7 +1263,6 @@ Dallas Cowboys, ESPN headlines:
 - 2026-12-24 Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K <https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k>
 - 2026-12-23 Cowboys TE Jake Ferguson has season-ending surgery <https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery>
 - 2026-12-23 What went wrong -- again -- for Cowboys' defense in 2026? <https://www.espn.com/nfl/story/_/id/50859047/dallas-cowboys-defense-schottenheimer-parker-pettine>
-- 2026-12-23 Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer <https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer>
 
 ### New York Giants at Detroit Lions
 Mon, Dec 28, 8:15 PM ET, ESPN / ABC, Ford Field, Detroit. Line: DET -6, O/U 50.5
@@ -1339,6 +1339,7 @@ Detroit Lions, injuries:
 - Penei Sewell (OT) Injured Reserve, Knee - MCL: The Lions placed Sewell (knee) on injured reserve Saturday.
 
 Detroit Lions, ESPN headlines:
+- 2026-12-27 Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season <https://www.espn.com/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery>
 - 2026-12-27 First-place Giants will be without Deonte Banks, Paulson Adebo against Lions <https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf>
 - 2026-12-25 Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants <https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants>
 - 2026-12-24 Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title <http://www.espn.com/nfl/preview?gameId=401873155>
@@ -1346,5 +1347,4 @@ Detroit Lions, ESPN headlines:
 - 2026-12-22 Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants <https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury>
 - 2026-12-21 Kirk Cousins shoulders blame for interception on Vikings' final offensive play <https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play>
 - 2026-12-21 Lions forge into first-place tie in NFC North, complete season sweep of Vikings <https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush>
-- 2026-12-21 Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears <http://www.espn.com/nfl/recap?gameId=401873138>
 
