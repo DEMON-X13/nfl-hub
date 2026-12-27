@@ -1350,12 +1350,12 @@
   },
   "ATL": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T19:23:40.605Z",
+   "built_at": "2026-12-27T10:07:23.931Z",
    "units": {
     "qb": [
      {
-      "id": "00-0027973",
-      "n": "Andy Dalton",
+      "id": "00-0035710",
+      "n": "Daniel Jones",
       "pos": "QB"
      }
     ],
@@ -2076,7 +2076,7 @@
   },
   "NE": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-27T10:07:23.931Z",
    "units": {
     "qb": [
      {
@@ -2174,14 +2174,15 @@
      {
       "id": "00-0039147",
       "n": "Christian Gonzalez",
-      "pos": "CB"
+      "pos": "CB",
+      "q": "questionable: illness"
      }
     ]
    }
   },
   "NYJ": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-24T01:20:24.660Z",
+   "built_at": "2026-12-27T10:07:23.931Z",
    "units": {
     "qb": [
      {
@@ -2197,10 +2198,9 @@
       "pos": "T"
      },
      {
-      "id": "00-0037255",
-      "n": "Dylan Parham",
-      "pos": "G",
-      "q": "questionable: knee"
+      "id": "00-0036604",
+      "n": "Jordan Meredith",
+      "pos": "C"
      },
      {
       "id": "00-0036622",
@@ -2286,7 +2286,7 @@
   },
   "CAR": {
    "kick": "2026-12-27T18:00Z",
-   "built_at": "2026-12-26T19:23:40.605Z",
+   "built_at": "2026-12-27T10:07:23.931Z",
    "units": {
     "qb": [
      {
@@ -2297,9 +2297,10 @@
     ],
     "ol": [
      {
-      "id": "00-0037196",
-      "n": "Rasheed Walker",
-      "pos": "T"
+      "id": "00-0037229",
+      "n": "Ikem Ekwonu",
+      "pos": "T",
+      "q": "questionable: knee"
      },
      {
       "id": "00-0036325",
@@ -3010,7 +3011,7 @@
   },
   "DAL": {
    "kick": "2026-12-28T01:20Z",
-   "built_at": "2026-12-26T01:05:13.254Z",
+   "built_at": "2026-12-27T10:07:23.931Z",
    "units": {
     "qb": [
      {
@@ -3051,6 +3052,12 @@
       "id": "00-0036997",
       "n": "Javonte Williams",
       "pos": "RB"
+     },
+     {
+      "id": "00-0037120",
+      "n": "Tyler Goodson",
+      "pos": "RB",
+      "q": "questionable: knee"
      }
     ],
     "rec": [
