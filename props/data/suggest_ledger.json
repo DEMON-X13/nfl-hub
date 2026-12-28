@@ -1,7 +1,7 @@
 {
  "how": "The suggestions record, written by props/build/suggest_ledger.js in the props job. prime (since 16 October 2026): each Thursday, Sunday and Monday night game's four parlays on the Suggested Parlays tab (Safe, Medium, Aggressive, Extreme, every leg from that game), taken from the published page on the payload just baked, keyed season|week|kickoff|game, rewritten while the set's lock (2 hours before kickoff) is to come and locked from it, so each entry is the set as the job last published it before the lock; from the lock to kickoff a level holding a player ruled out since is built again, that level alone, and recorded in updates. From app v118 to app v141 each entry held the unit's Elo picks too (elo: elo-safe to elo-xtrm, each leg with its Elo chance pe); since app v142 none is taken (an entry not yet locked is rewritten without them), and an entry locked with them keeps them as they locked, graded as before and never built again. Since app v145 (8 November 2026) every level with legs taken is the likeliest parlay of 2 to 12 legs, of any size, paying its own least price (minDec: Safe 2.1, +110; Medium 4, +300; Aggressive 8, +700; Extreme 16, +1500; pick: likeliest-any, the rule it was chosen by), and a Sunday slot's legs may be of any of its games (one set searched across them); a level taken under app v144 (7 to 8 November 2026) is the likeliest parlay of its fixed size (2, 3, 4 and 5 legs) paying the same prices, a slot level one game's, and carries pick: likeliest; a level taken under app v143 (7 November 2026, until app v144 the same day) pays +100 or more and carries minDec: 2 and no pick (Safe the likeliest pair paying +100; Medium, Aggressive and Extreme the least costly landing 25%, 12% or 5% among those, else the likeliest of their size among those); a level taken before, and an empty level, carries no minDec (an empty level taken since app v145 carries its pick). slot holds each week's Sunday slot (every Sunday game before 7 pm Eastern, one set across them), keyed season|week|first kickoff|<season>_<WW>_SUN with its games, locked 2 hours before its first kickoff by the same rules. entries (12 to 16 October 2026): the Parlay Builder's retired all-games panel under its default choices, keyed season|week|kickoff wave and frozen at that kickoff; no new one is taken. A frozen entry of either kind is graded by the app's settleLeg once every leg has settled (a push or void leg drops out as a book drops it; every leg a push or void is a push; a player with no stat line who took a snap, by nflverse's snap counts, is graded on zero, one who did not is void), the payout on a $1 stake. prime_summary, slot_summary (each with its elo, the Elo picks' history) and summary: per level, parlays graded won or lost (prime: each game's level once; entries: each parlay once however many waves showed it), won, the wins expected by the fair chance and by the model's, and units on $1. Never edited by hand: the script refuses a ledger whose frozen or locked entries moved.",
  "since": "2026-10-12",
- "updated": "2026-12-28T02:49:58Z",
+ "updated": "2026-12-28T09:44:29Z",
  "summary": {
   "tiers": {
    "safe": {"label":"Safe","graded":2,"won":1,"lost":1,"push":0,"exp_fair":0.4531,"fair_n":2,"exp_model":0.6879,"units":2.199},
@@ -201,12 +201,12 @@
  "prime_since": "2026-10-16",
  "prime_summary": {
   "tiers": {
-   "safe": {"label":"Safe","graded":30,"won":10,"lost":20,"push":0,"exp_fair":10.9338,"fair_n":30,"exp_model":11.0425,"units":-9.174},
-   "med": {"label":"Medium","graded":30,"won":8,"lost":22,"push":0,"exp_fair":5.7458,"fair_n":30,"exp_model":7.8367,"units":0.328},
-   "aggr": {"label":"Aggressive","graded":30,"won":5,"lost":25,"push":0,"exp_fair":2.7972,"fair_n":30,"exp_model":4.6872,"units":4.648},
-   "xtrm": {"label":"Extreme","graded":30,"won":3,"lost":27,"push":0,"exp_fair":1.3509,"fair_n":30,"exp_model":2.9174,"units":18.072}
+   "safe": {"label":"Safe","graded":31,"won":10,"lost":21,"push":0,"exp_fair":11.3121,"fair_n":31,"exp_model":11.5084,"units":-10.174},
+   "med": {"label":"Medium","graded":31,"won":8,"lost":23,"push":0,"exp_fair":5.9425,"fair_n":31,"exp_model":8.0883,"units":-0.672},
+   "aggr": {"label":"Aggressive","graded":31,"won":5,"lost":26,"push":0,"exp_fair":2.8934,"fair_n":31,"exp_model":4.8213,"units":3.648},
+   "xtrm": {"label":"Extreme","graded":31,"won":3,"lost":28,"push":0,"exp_fair":1.3972,"fair_n":31,"exp_model":2.988,"units":17.072}
   },
-  "pending": 4,
+  "pending": 0,
   "elo": {
    "tiers": {
     "elo-safe": {"label":"Safe","graded":8,"won":3,"lost":5,"push":0,"exp_fair":2.2281,"fair_n":8,"exp_model":2.8343,"units":0.544},
@@ -4051,10 +4051,10 @@
    ],
    "taken_at": "2026-12-27T18:04:00Z",
    "grade": {
-    "safe": {"result":"pending","legs":[null,null]},
-    "med": {"result":"pending","legs":[null,null,null]},
-    "aggr": {"result":"pending","legs":[null,null,null,null]},
-    "xtrm": {"result":"pending","legs":[null,null,null,null,null]}
+    "safe": {"result":"lost","legs":["win","loss"],"payout":0},
+    "med": {"result":"lost","legs":["loss","loss","win"],"payout":0},
+    "aggr": {"result":"lost","legs":["loss","loss","win","win"],"payout":0},
+    "xtrm": {"result":"lost","legs":["win","win","loss","loss","win"],"payout":0}
    }
   },
   "2026|16|2026-12-29T01:15:00Z|2026_16_NYG_DET": {
@@ -4065,7 +4065,7 @@
    "home": "DET",
    "kickoff": "2026-12-29T01:15:00Z",
    "lock": "2026-12-28T23:15:00Z",
-   "baked_at": "2026-12-28T02:46+00:00",
+   "baked_at": "2026-12-28T09:39+00:00",
    "pool": {"pref":0,"thin":24,"mkt":1,"far":0},
    "tiers": [
     {
@@ -4074,13 +4074,13 @@
      "n": 2,
      "floor": 0,
      "legs": [
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_tds","k":1.5,"side":"under","main":true,"price":-158,"src":"dkline","name":"J.J. McCarthy","label":"Under 1.5 passing tds","p":0.6572,"fair":0.5784,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_tds","k":2.5,"side":"under","main":true,"price":-212,"src":"dkline","name":"Jared Goff","label":"Under 2.5 passing tds","p":0.8292,"fair":0.6416,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_tds","k":1.5,"side":"under","main":true,"price":-158,"src":"dkline","name":"J.J. McCarthy","label":"Under 1.5 passing tds","p":0.6571,"fair":0.5784,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_tds","k":2.5,"side":"under","main":true,"price":-214,"src":"dkline","name":"Jared Goff","label":"Under 2.5 passing tds","p":0.8291,"fair":0.6431,"fair_est":true,"thin":true,"market":false}
      ],
      "p": 0.5478,
-     "fair": 0.3811,
+     "fair": 0.382,
      "fair_est": true,
-     "dec": 2.113,
+     "dec": 2.107,
      "likeliest": false,
      "thin": 2,
      "mkt": 0,
@@ -4094,14 +4094,14 @@
      "n": 3,
      "floor": 0,
      "legs": [
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0040715","team":"NYG","grp":"RB","stat":"receptions","k":1.5,"side":"under","main":true,"price":-129,"src":"dkline","name":"Cam Skattebo","label":"Under 1.5 receptions","p":0.4637,"fair":0.5306,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039139","team":"DET","grp":"RB","stat":"receptions","k":4.5,"side":"under","main":true,"price":-117,"src":"dkline","name":"Jahmyr Gibbs","label":"Under 4.5 receptions","p":0.6729,"fair":0.5096,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"team:DET","team":"DET","grp":"TEAM","stat":"ml","k":0,"side":"over","main":false,"price":-322,"src":"real","name":"Lions","label":"To win","p":0.6931,"fair":0.7337,"fair_est":false,"thin":true,"market":false}
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0040715","team":"NYG","grp":"RB","stat":"receptions","k":1.5,"side":"under","main":true,"price":-128,"src":"dkline","name":"Cam Skattebo","label":"Under 1.5 receptions","p":0.4628,"fair":0.5304,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039139","team":"DET","grp":"RB","stat":"receptions","k":4.5,"side":"under","main":true,"price":-117,"src":"dkline","name":"Jahmyr Gibbs","label":"Under 4.5 receptions","p":0.6724,"fair":0.5096,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"team:DET","team":"DET","grp":"TEAM","stat":"ml","k":0,"side":"over","main":false,"price":-323,"src":"real","name":"Lions","label":"To win","p":0.6931,"fair":0.7338,"fair_est":false,"thin":true,"market":false}
      ],
-     "p": 0.2104,
+     "p": 0.2098,
      "fair": 0.1918,
      "fair_est": true,
-     "dec": 4.007,
+     "dec": 4.02,
      "likeliest": false,
      "thin": 3,
      "mkt": 0,
@@ -4115,12 +4115,12 @@
      "n": 4,
      "floor": 0,
      "legs": [
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_yards","k":223.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"J.J. McCarthy","label":"Under 223.5 passing yards","p":0.6473,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_yards","k":258.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jared Goff","label":"Under 258.5 passing yards","p":0.5495,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0041042","team":"NYG","grp":"WR","stat":"receiving_yards","k":37.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malachi Fields","label":"Under 37.5 receiving yards","p":0.5901,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039337","team":"NYG","grp":"WR","stat":"receptions","k":5.5,"side":"under","main":true,"price":-114,"src":"dkline","name":"Malik Nabers","label":"Under 5.5 receptions","p":0.5161,"fair":0.5032,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_yards","k":223.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"J.J. McCarthy","label":"Under 223.5 passing yards","p":0.6471,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_yards","k":257.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jared Goff","label":"Under 257.5 passing yards","p":0.5434,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0041042","team":"NYG","grp":"WR","stat":"receiving_yards","k":38.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malachi Fields","label":"Under 38.5 receiving yards","p":0.6019,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039337","team":"NYG","grp":"WR","stat":"receptions","k":5.5,"side":"under","main":true,"price":-114,"src":"dkline","name":"Malik Nabers","label":"Under 5.5 receptions","p":0.5157,"fair":0.5031,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.1437,
+     "p": 0.1446,
      "fair": 0.0961,
      "fair_est": true,
      "dec": 8.05,
@@ -4137,13 +4137,13 @@
      "n": 5,
      "floor": 0,
      "legs": [
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_yards","k":223.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"J.J. McCarthy","label":"Under 223.5 passing yards","p":0.6473,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_yards","k":258.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jared Goff","label":"Under 258.5 passing yards","p":0.5495,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0041042","team":"NYG","grp":"WR","stat":"receiving_yards","k":37.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malachi Fields","label":"Under 37.5 receiving yards","p":0.5901,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039337","team":"NYG","grp":"WR","stat":"receiving_yards","k":69.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malik Nabers","label":"Under 69.5 receiving yards","p":0.5482,"fair":0.5,"fair_est":true,"thin":true,"market":false},
-      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039384","team":"NYG","grp":"RB","stat":"rushing_yards","k":23.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Tyrone Tracy Jr.","label":"Under 23.5 rushing yards","p":0.6156,"fair":0.5,"fair_est":true,"thin":true,"market":false}
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039923","team":"NYG","grp":"QB","stat":"passing_yards","k":223.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"J.J. McCarthy","label":"Under 223.5 passing yards","p":0.6471,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0033106","team":"DET","grp":"QB","stat":"passing_yards","k":257.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Jared Goff","label":"Under 257.5 passing yards","p":0.5434,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0041042","team":"NYG","grp":"WR","stat":"receiving_yards","k":38.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malachi Fields","label":"Under 38.5 receiving yards","p":0.6019,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039337","team":"NYG","grp":"WR","stat":"receiving_yards","k":69.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Malik Nabers","label":"Under 69.5 receiving yards","p":0.5481,"fair":0.5,"fair_est":true,"thin":true,"market":false},
+      {"gid":"2026_16_NYG_DET","week":16,"pid":"00-0039384","team":"NYG","grp":"RB","stat":"rushing_yards","k":23.5,"side":"under","main":true,"price":-112,"src":"dkline","name":"Tyrone Tracy Jr.","label":"Under 23.5 rushing yards","p":0.6154,"fair":0.5,"fair_est":true,"thin":true,"market":false}
      ],
-     "p": 0.0898,
+     "p": 0.0901,
      "fair": 0.0457,
      "fair_est": true,
      "dec": 16.203,
@@ -4155,7 +4155,7 @@
      "pick": "likeliest-any"
     }
    ],
-   "taken_at": "2026-12-28T02:49:58Z"
+   "taken_at": "2026-12-28T09:44:29Z"
   }
  },
  "slot_since": "2026-10-19",
