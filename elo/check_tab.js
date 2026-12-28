@@ -697,7 +697,10 @@ async function oldSpTag(MUo, lab) {
   const C = JSON.parse(JSON.stringify(MUo)), A = tg[0], B = sl[0], Cc = tg.find(r => r.pid !== A.pid && String(r.gid) !== String(A.gid)) || tg.find(r => r.pid !== A.pid);
   const Dd = tg.find(r => r.pid !== A.pid && r.pid !== Cc.pid);
   const g1 = [...new Set(Object.values(C.players).map(v => v.game_id))].find(x => x && String(x) !== String(A.gid));
-  C.players[B.pid].game_id = A.gid; C.players[Dd.pid].game_id = A.gid; if (String(Cc.gid) === String(A.gid) && g1) C.players[Cc.pid].game_id = g1;
+  C.players[B.pid].game_id = A.gid; C.players[Dd.pid].game_id = A.gid;
+  /* c in another game: where the file holds one game alone (late in a week, the Elo job of 28 December 2026 02:12 UTC)
+     c goes to a made-up one, which the stand-in schedule never reads as begun */
+  if (String(Cc.gid) === String(A.gid)) C.players[Cc.pid].game_id = g1 || '2099_99_MMX_MMY';
   const LEAD = { QB: 'passing_yards', RB: 'rushing_yards', WR: 'receiving_yards', TE: 'receiving_yards' };
   const rowsOf = w => oldTagRowsC(C, { inactive: w.eval('S').inactive, kicked: gid => kickedC(w, gid) });
   await spTagHeld(C, `${lab}, Suggested Parlays' cards`, rowsOf, { a: A.pid, b: B.pid, c: Cc.pid, d: Dd.pid, g0: A.gid, stat: LEAD[A.group], team: C.players[A.pid].team, name: pid => (P.players[pid] || {}).name || pid });
@@ -1092,7 +1095,14 @@ async function oldSpTag(MUo, lab) {
       /* two clubs level on Pass Defense: X and Y (the rated club, by a game or carried, ranked furthest from X), a second
          receiver made to face Y */
       const ML = JSON.parse(JSON.stringify(M)), TL = ML.units.pass_def, Y = Object.keys(TL).filter(t => t !== X && (TL[t].games || TL[t].carried)).sort((a, b) => Math.abs(TL[b].rank - TL[X].rank) - Math.abs(TL[a].rank - TL[X].rank) || a.localeCompare(b))[0];
-      const MUL = JSON.parse(JSON.stringify(MU0)), r2 = P.groups.WR.top.slice(0, 10).find(x => x.id !== r1.id && entryOwn(MUL, x.id) && !w0.eloRuledOut(x.id));
+      const MUL = JSON.parse(JSON.stringify(MU0)), r2 = P.groups.WR.top.slice(0, 10).find(x => x.id !== r1.id && entryOwn(MUL, x.id) && !w0.eloRuledOut(x.id))
+        || (() => { /* late in a week few receivers have a matchup left (the Elo job of 28 December 2026 02:12 UTC found
+             none but r1): a ranked receiver is given a copy of r1's, which the level copy then sets against Y */
+          const x = P.groups.WR.top.slice(0, 10).find(v => v.id !== r1.id && !w0.eloRuledOut(v.id)); if (!x) return null;
+          const src = entryOwn(MUL, r1.id); if (!src) return null;
+          if (avgOn(MUL)) MUL.avg[x.id] = JSON.parse(JSON.stringify(src)); else MUL.players[x.id] = JSON.parse(JSON.stringify(src));
+          if (avgOn(MUL) && MUL.players && MUL.players[r1.id]) MUL.players[x.id] = JSON.parse(JSON.stringify(MUL.players[r1.id]));
+          return x; })();
       if (!Y || !r2) chk(false, `the window's defence tables: the level copy has nothing to stand on (${Y || 'no other rated club on Pass Defense'}, ${r2 ? r2.id : 'no second receiver'})`);
       else { TL[Y].elo = TL[X].elo; rerank(TL);
         const e2 = entryOwn(MUL, r2.id); e2.opp = Y; if (MUL.players && MUL.players[r2.id]) MUL.players[r2.id].opp = Y;
