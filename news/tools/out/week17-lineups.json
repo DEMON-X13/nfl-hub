@@ -527,7 +527,7 @@
   },
   "LAC": {
    "kick": "2027-01-03T01:00Z",
-   "built_at": "2026-12-29T15:18:52.585Z",
+   "built_at": "2026-12-29T21:47:57.169Z",
    "units": {
     "qb": [
      {
@@ -604,10 +604,9 @@
       "pos": "OLB"
      },
      {
-      "id": "00-0036181",
-      "n": "Teair Tart",
-      "pos": "DT",
-      "q": "questionable: hamstring"
+      "id": "00-0040144",
+      "n": "Jamaree Caldwell",
+      "pos": "DT"
      }
     ],
     "db": [
@@ -2506,7 +2505,7 @@
   },
   "DET": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-29T15:18:52.585Z",
+   "built_at": "2026-12-29T21:47:57.169Z",
    "units": {
     "qb": [
      {
@@ -2517,10 +2516,9 @@
     ],
     "ol": [
      {
-      "id": "00-0029963",
-      "n": "Chris Hubbard",
-      "pos": "T",
-      "q": "questionable: knee"
+      "id": "00-0029316",
+      "n": "Kelvin Beachum",
+      "pos": "T"
      },
      {
       "id": "00-0039408",
