@@ -1425,6 +1425,12 @@ the pool and his QB2 was shown starting, the case the rule above forbids. A char
 now stays in the pool at his rank, holding his slot with no lines; one with history and no projected usage is left out as
 before.
 
+**A released player is on the club that released him** (app v153, `patch_released_team.py`, 30 December 2026, after every
+props run from 29 December 19:48 UTC was refused on the audit's V7: "players on the wrong team: Jacob De Jesus KC, roster
+SEA"). His one stat line was KC's in week 10, and SEA released him from its practice squad after week 16; `applyRoster`
+marked a released player as on no roster before it read his last row's club, so he stayed on KC. The club is read first
+now. He was on no page either way. V7 holds it on a made-up release too, blocking.
+
 **Refresh odds: DraftKings' lines from ESPN, on demand** (app v107, the owner's calls of 15 October
 2026: "if we can get free odd pulls without the prices and have you come up with a formula that gives
 the closest of what your best guess would be of that money price, that would be fine", and then "i think

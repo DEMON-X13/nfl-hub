@@ -819,8 +819,9 @@ function applyRoster(R){
   let LW=0; for(const id in R) LW=Math.max(LW,+R[id][3]||0);
   const filed=new Set(); for(const id in R) if(+R[id][3]===LW) filed.add(R[id][0]);
   for(const id in R){ const [team,st,,wk]=R[id]; RSTAT[id]=st;
-    if((st==='ACT'||st==='DEV')&&LW&&+wk<LW&&filed.has(team)){ RSTAT[id]='NONE'; S.inactive[id]={week:'season',status:'NONE'}; season++; continue; }
+    /* (v153) the club first, a released player's too: his last roster row's, not his last stat line's */
     const p=S.players[id]; if(p&&team&&p.team!==team){ p.team=team; moved++; }
+    if((st==='ACT'||st==='DEV')&&LW&&+wk<LW&&filed.has(team)){ RSTAT[id]='NONE'; S.inactive[id]={week:'season',status:'NONE'}; season++; continue; }
     if(st==='INA'){ if(+wk===w&&!S.inactive[id]) S.inactive[id]={week:w,status:'Inactive'}; continue; }
     if(st!=='ACT'&&st!=='DEV'){ S.inactive[id]={week:'season',status:st}; season++; } }
   /* a whole-league table: a player on no roster at all is on no team's page either */
