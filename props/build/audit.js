@@ -9348,6 +9348,15 @@ setTimeout(async()=>{
       { const tbl=R||(rRoster?Object.fromEntries(Object.entries(rawRo).map(([k,r])=>[k,[r.team,r.status]])):null);
         if(tbl){ const off=Object.values(SV.players).filter(p=>tbl[p.id]&&tbl[p.id][0]&&tbl[p.id][0]!==p.team).map(p=>`${p.n} ${p.team}, roster ${tbl[p.id][0]}`);
           chk(!off.length,`players on the wrong team: ${off.slice(0,5).join('; ')}`); }
+        /* and on any week: a player who moved club and was then released (his last row at an older week, for a club that
+           has filed the latest) is on the club that released him, on no roster and on neither club's page (Jacob De Jesus,
+           30 December 2026: a KC stat line, then SEA's practice squad, then cut, left on KC) */
+        const g7=openG[0]||SV.sched[SV.sched.length-1], p7=F('playersFor')(g7.h)[0];
+        if(p7){ const was=p7.team, ina7=SV.inactive[p7.id];
+          try{ F('applyRoster')({[p7.id]:[g7.a,'DEV',p7.n,1],V7X:[g7.a,'ACT','V7X',2]});
+            chk(p7.team===g7.a&&!!SV.inactive[p7.id]&&SV.inactive[p7.id].status==='NONE'&&![g7.h,g7.a].some(t=>F('playersFor')(t).some(x=>x.id===p7.id)),
+              `a player released by the club he had moved to is not on that club and on no page: ${p7.n} ${p7.team}, last roster row ${g7.a}`); }
+          finally{ p7.team=was; if(ina7) SV.inactive[p7.id]=ina7; else delete SV.inactive[p7.id]; F('applyRoster')(PAY.roster); } }
         console.log(`V7. teams: ${tbl?'every player on his roster team':'no roster table to check against'}`); }
 
       /* V8. kickoffs in US Eastern, by the rule for any year: the page's clock against Intl's */
