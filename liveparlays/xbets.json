@@ -58,6 +58,26 @@
    "staked": 6,
    "returned": 6.78,
    "note": ""
+  },
+  "w13": {
+   "staked": 7,
+   "returned": 0,
+   "note": ""
+  },
+  "w14": {
+   "staked": 17,
+   "returned": 14.44,
+   "note": ""
+  },
+  "w15": {
+   "staked": 4,
+   "returned": 6.75,
+   "note": ""
+  },
+  "w16": {
+   "staked": 19,
+   "returned": 13.24,
+   "note": "Through the statement of 26 December"
   }
  }
 }
