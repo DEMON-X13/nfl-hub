@@ -210,7 +210,7 @@
   },
   "WAS": {
    "kick": "2027-01-02T21:30Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -263,12 +263,6 @@
     ],
     "rec": [
      {
-      "id": "00-0031588",
-      "n": "Stefon Diggs",
-      "pos": "WR",
-      "q": "questionable: illness, not practising"
-     },
-     {
       "id": "00-0041040",
       "n": "Antonio Williams",
       "pos": "WR"
@@ -277,6 +271,11 @@
       "id": "00-0037809",
       "n": "Chig Okonkwo",
       "pos": "TE"
+     },
+     {
+      "id": "00-0036415",
+      "n": "Van Jefferson",
+      "pos": "WR"
      }
     ],
     "front": [
@@ -425,7 +424,7 @@
   },
   "KC": {
    "kick": "2027-01-03T01:00Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -485,10 +484,9 @@
       "pos": "WR"
      },
      {
-      "id": "00-0039894",
-      "n": "Xavier Worthy",
-      "pos": "WR",
-      "q": "questionable: shoulder, not practising"
+      "id": "00-0038997",
+      "n": "Josh Downs",
+      "pos": "WR"
      }
     ],
     "front": [
@@ -954,7 +952,7 @@
   },
   "CAR": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -965,14 +963,15 @@
     ],
     "ol": [
      {
-      "id": "00-0037196",
-      "n": "Rasheed Walker",
-      "pos": "T"
-     },
-     {
       "id": "00-0037229",
       "n": "Ikem Ekwonu",
       "pos": "T"
+     },
+     {
+      "id": "00-0040541",
+      "n": "Torricelli Simpkins III",
+      "pos": "G",
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0037814",
@@ -1161,7 +1160,7 @@
   },
   "CLE": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -1225,7 +1224,8 @@
      {
       "id": "00-0041037",
       "n": "Denzel Boston",
-      "pos": "WR"
+      "pos": "WR",
+      "q": "questionable: hamstring"
      }
     ],
     "front": [
@@ -1483,7 +1483,7 @@
   },
   "BUF": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -1547,7 +1547,7 @@
       "id": "00-0038933",
       "n": "Dalton Kincaid",
       "pos": "TE",
-      "q": "questionable: hip"
+      "q": "questionable: hip, not practising"
      }
     ],
     "front": [
@@ -2539,7 +2539,7 @@
   },
   "DET": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -2581,7 +2581,8 @@
      {
       "id": "00-0039139",
       "n": "Jahmyr Gibbs",
-      "pos": "RB"
+      "pos": "RB",
+      "q": "not practising"
      },
      {
       "id": "00-0039364",
@@ -2645,7 +2646,7 @@
   },
   "CHI": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -2734,7 +2735,7 @@
       "id": "00-0036292",
       "n": "Jaylon Johnson",
       "pos": "CB",
-      "q": "questionable: illness, not practising"
+      "q": "not practising: illness"
      },
      {
       "id": "00-0041538",
@@ -2745,7 +2746,8 @@
      {
       "id": "00-0035357",
       "n": "Cam Lewis",
-      "pos": "FS"
+      "pos": "FS",
+      "q": "questionable: illness"
      }
     ]
    }
@@ -3071,7 +3073,7 @@
   },
   "NE": {
    "kick": "2027-01-04T01:20Z",
-   "built_at": "2026-12-31T10:36:52.587Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -3114,7 +3116,7 @@
       "id": "00-0036875",
       "n": "Rhamondre Stevenson",
       "pos": "RB",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0040556",
@@ -3178,7 +3180,7 @@
   },
   "HOU": {
    "kick": "2027-01-05T01:15Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T21:05:57.922Z",
    "units": {
     "qb": [
      {
@@ -3218,7 +3220,8 @@
      {
       "id": "00-0040583",
       "n": "Woody Marks",
-      "pos": "RB"
+      "pos": "RB",
+      "q": "questionable: ankle, not practising"
      },
      {
       "id": "00-0038705",
