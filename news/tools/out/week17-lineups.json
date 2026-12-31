@@ -210,7 +210,7 @@
   },
   "WAS": {
    "kick": "2027-01-02T21:30Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -224,7 +224,7 @@
       "id": "00-0039913",
       "n": "Brandon Coleman",
       "pos": "T",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0037092",
@@ -738,12 +738,12 @@
   },
   "ATL": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
-      "id": "00-0027973",
-      "n": "Andy Dalton",
+      "id": "00-0035710",
+      "n": "Daniel Jones",
       "pos": "QB"
      }
     ],
@@ -762,7 +762,7 @@
       "id": "00-0033793",
       "n": "Corey Levin",
       "pos": "C",
-      "q": "questionable: ankle"
+      "q": "questionable: ankle, not practising"
      },
      {
       "id": "00-0035630",
@@ -816,7 +816,7 @@
       "id": "00-0039070",
       "n": "Gervon Dexter Sr.",
       "pos": "DT",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0039859",
@@ -845,7 +845,7 @@
   },
   "SEA": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -864,7 +864,7 @@
       "id": "00-0034342",
       "n": "Quenton Nelson",
       "pos": "G",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0039926",
@@ -929,7 +929,7 @@
       "id": "00-0031411",
       "n": "DeMarcus Lawrence",
       "pos": "OLB",
-      "q": "questionable: shoulder"
+      "q": "questionable: shoulder, not practising"
      }
     ],
     "db": [
@@ -944,16 +944,17 @@
       "pos": "SS"
      },
      {
-      "id": "00-0040733",
-      "n": "Nick Emmanwori",
-      "pos": "SS"
+      "id": "00-0037137",
+      "n": "Josh Jobe",
+      "pos": "CB",
+      "q": "questionable: knee"
      }
     ]
    }
   },
   "CAR": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -964,15 +965,14 @@
     ],
     "ol": [
      {
-      "id": "00-0037229",
-      "n": "Ikem Ekwonu",
+      "id": "00-0037196",
+      "n": "Rasheed Walker",
       "pos": "T"
      },
      {
-      "id": "00-0040541",
-      "n": "Torricelli Simpkins III",
-      "pos": "G",
-      "q": "questionable: ankle"
+      "id": "00-0037229",
+      "n": "Ikem Ekwonu",
+      "pos": "T"
      },
      {
       "id": "00-0037814",
@@ -1057,7 +1057,7 @@
   },
   "IND": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1081,7 +1081,7 @@
       "id": "00-0039744",
       "n": "Tanor Bortolini",
       "pos": "C",
-      "q": "questionable: ankle"
+      "q": "questionable: ankle, not practising"
      },
      {
       "id": "00-0039736",
@@ -1161,7 +1161,7 @@
   },
   "CLE": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1233,7 +1233,7 @@
       "id": "00-0040685",
       "n": "Mason Graham",
       "pos": "DT",
-      "q": "questionable: groin"
+      "q": "questionable: groin, not practising"
      },
      {
       "id": "00-0038574",
@@ -1257,20 +1257,20 @@
       "id": "00-0036282",
       "n": "Grant Delpit",
       "pos": "SS",
-      "q": "questionable: ribs"
+      "q": "questionable: rib, not practising"
      },
      {
       "id": "00-0038715",
       "n": "Ronnie Hickman Jr.",
       "pos": "FS",
-      "q": "questionable: back"
+      "q": "questionable: back, not practising"
      }
     ]
    }
   },
   "NYG": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1286,8 +1286,8 @@
       "pos": "T"
      },
      {
-      "id": "00-0037138",
-      "n": "Josh Sills",
+      "id": "00-0036246",
+      "n": "Jon Runyan",
       "pos": "G"
      },
      {
@@ -1299,7 +1299,7 @@
       "id": "00-0041505",
       "n": "Francis Mauigoa",
       "pos": "T",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0033290",
@@ -1483,7 +1483,7 @@
   },
   "BUF": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1541,7 +1541,7 @@
       "id": "00-0034827",
       "n": "DJ Moore",
       "pos": "WR",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0038933",
@@ -1589,7 +1589,7 @@
   },
   "MIA": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1615,9 +1615,10 @@
       "pos": "C"
      },
      {
-      "id": "00-0039832",
-      "n": "Jarrett Kingston",
-      "pos": "T"
+      "id": "00-0040742",
+      "n": "Jonah Savaiinaea",
+      "pos": "G",
+      "q": "questionable: ankle"
      },
      {
       "id": "00-0036248",
@@ -1670,7 +1671,7 @@
       "id": "00-0041522",
       "n": "Jacob Rodriguez",
       "pos": "MLB",
-      "q": "questionable: quadriceps"
+      "q": "questionable: hand"
      }
     ],
     "db": [
@@ -1678,7 +1679,7 @@
       "id": "00-0041528",
       "n": "Michael Taaffe",
       "pos": "FS",
-      "q": "questionable: elbow"
+      "q": "questionable: elbow, not practising"
      },
      {
       "id": "00-0040178",
@@ -1696,7 +1697,7 @@
   },
   "MIN": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -1776,7 +1777,7 @@
       "id": "00-0038778",
       "n": "Jalen Redmond",
       "pos": "DE",
-      "q": "questionable: shoulder"
+      "q": "questionable: shoulder, not practising"
      }
     ],
     "db": [
@@ -1800,14 +1801,14 @@
   },
   "NYJ": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
       "id": "00-0030565",
       "n": "Geno Smith",
       "pos": "QB",
-      "q": "questionable: knee - mcl"
+      "q": "questionable: knee"
      }
     ],
     "ol": [
@@ -2116,7 +2117,7 @@
   },
   "PIT": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2214,14 +2215,14 @@
       "id": "00-0035699",
       "n": "Jamel Dean",
       "pos": "CB",
-      "q": "questionable: quadriceps"
+      "q": "questionable: quadricep, not practising"
      }
     ]
    }
   },
   "TEN": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-29T15:18:52.585Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2307,13 +2308,14 @@
      {
       "id": "00-0040141",
       "n": "Kevin Winston Jr.",
-      "pos": "SS"
+      "pos": "SS",
+      "q": "questionable: hamstring"
      },
      {
       "id": "00-0037758",
       "n": "Cordale Flott",
       "pos": "CB",
-      "q": "questionable: concussion"
+      "q": "questionable: concussion, not practising"
      },
      {
       "id": "00-0038043",
@@ -2325,7 +2327,7 @@
   },
   "LV": {
    "kick": "2027-01-03T21:05Z",
-   "built_at": "2026-12-30T21:14:52.762Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2416,22 +2418,22 @@
       "pos": "CB"
      },
      {
+      "id": "00-0036293",
+      "n": "Jeremy Chinn",
+      "pos": "SS",
+      "q": "questionable: back"
+     },
+     {
       "id": "00-0040868",
       "n": "Treydan Stukes",
       "pos": "FS"
-     },
-     {
-      "id": "00-0034376",
-      "n": "Taron Johnson",
-      "pos": "CB",
-      "q": "questionable: concussion"
      }
     ]
    }
   },
   "ARI": {
    "kick": "2027-01-03T21:05Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2502,7 +2504,7 @@
       "id": "00-0034381",
       "n": "Josh Sweat",
       "pos": "OLB",
-      "q": "questionable: foot"
+      "q": "questionable: foot, not practising"
      },
      {
       "id": "00-0036933",
@@ -2525,7 +2527,7 @@
       "id": "00-0040195",
       "n": "Denzel Burke",
       "pos": "CB",
-      "q": "questionable: concussion"
+      "q": "questionable: concussion, not practising"
      },
      {
       "id": "00-0038984",
@@ -2537,7 +2539,7 @@
   },
   "DET": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2569,10 +2571,10 @@
       "pos": "G"
      },
      {
-      "id": "00-0037414",
-      "n": "Devin Cochran",
+      "id": "00-0041439",
+      "n": "Blake Miller",
       "pos": "T",
-      "q": "questionable: knee - meniscus"
+      "q": "questionable: knee"
      }
     ],
     "rb": [
@@ -2643,7 +2645,7 @@
   },
   "CHI": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2732,7 +2734,7 @@
       "id": "00-0036292",
       "n": "Jaylon Johnson",
       "pos": "CB",
-      "q": "questionable: illness"
+      "q": "questionable: illness, not practising"
      },
      {
       "id": "00-0041538",
@@ -2750,7 +2752,7 @@
   },
   "PHI": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2764,7 +2766,7 @@
       "id": "00-0034429",
       "n": "Jordan Mailata",
       "pos": "T",
-      "q": "questionable: knee"
+      "q": "questionable: knee, not practising"
      },
      {
       "id": "00-0037002",
@@ -2830,13 +2832,13 @@
       "id": "00-0038386",
       "n": "Jalen Carter",
       "pos": "DT",
-      "q": "questionable: neck, not practising"
+      "q": "questionable: hand, not practising"
      },
      {
       "id": "00-0038412",
       "n": "Moro Ojomo",
       "pos": "DT",
-      "q": "questionable: groin"
+      "q": "questionable: groin, not practising"
      }
     ],
     "db": [
@@ -2849,7 +2851,7 @@
       "id": "00-0039888",
       "n": "Quinyon Mitchell",
       "pos": "CB",
-      "q": "questionable: shoulder"
+      "q": "questionable: shoulder, not practising"
      },
      {
       "id": "00-0039841",
@@ -2861,7 +2863,7 @@
   },
   "SF": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -2956,9 +2958,10 @@
       "q": "questionable: groin, not practising"
      },
      {
-      "id": "00-0040185",
-      "n": "Marques Sigle",
-      "pos": "SS"
+      "id": "00-0036563",
+      "n": "Deommodore Lenoir",
+      "pos": "CB",
+      "q": "questionable: knee"
      }
     ]
    }
@@ -3068,7 +3071,7 @@
   },
   "NE": {
    "kick": "2027-01-04T01:20Z",
-   "built_at": "2026-12-31T01:37:01.976Z",
+   "built_at": "2026-12-31T10:36:52.587Z",
    "units": {
     "qb": [
      {
@@ -3146,7 +3149,7 @@
       "id": "00-0036813",
       "n": "Christian Elliss",
       "pos": "ILB",
-      "q": "questionable: head, not practising"
+      "q": "questionable: concussion, not practising"
      },
      {
       "id": "00-0035678",
