@@ -731,7 +731,7 @@
   },
   "ATL": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -784,14 +784,12 @@
      {
       "id": "00-0037238",
       "n": "Drake London",
-      "pos": "WR",
-      "q": "questionable: concussion"
+      "pos": "WR"
      },
      {
       "id": "00-0036970",
       "n": "Kyle Pitts",
-      "pos": "TE",
-      "q": "questionable: foot"
+      "pos": "TE"
      },
      {
       "id": "00-0037741",
@@ -839,7 +837,7 @@
   },
   "SEA": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -937,10 +935,9 @@
       "pos": "SS"
      },
      {
-      "id": "00-0037137",
-      "n": "Josh Jobe",
-      "pos": "CB",
-      "q": "questionable: knee"
+      "id": "00-0040733",
+      "n": "Nick Emmanwori",
+      "pos": "SS"
      }
     ]
    }
@@ -1154,7 +1151,7 @@
   },
   "CLE": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -1218,8 +1215,7 @@
      {
       "id": "00-0041037",
       "n": "Denzel Boston",
-      "pos": "WR",
-      "q": "questionable: hamstring"
+      "pos": "WR"
      }
     ],
     "front": [
@@ -1370,7 +1366,7 @@
   },
   "DAL": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -1422,12 +1418,6 @@
     ],
     "rec": [
      {
-      "id": "00-0036358",
-      "n": "CeeDee Lamb",
-      "pos": "WR",
-      "q": "questionable: concussion, not practising"
-     },
-     {
       "id": "00-0037247",
       "n": "George Pickens",
       "pos": "WR"
@@ -1436,6 +1426,11 @@
       "id": "00-0039410",
       "n": "Ryan Flournoy",
       "pos": "WR"
+     },
+     {
+      "id": "00-0039530",
+      "n": "Brevyn Spann-Ford",
+      "pos": "TE"
      }
     ],
     "front": [
@@ -1478,7 +1473,7 @@
   },
   "BUF": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2026-12-31T21:05:57.922Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -1533,16 +1528,15 @@
       "pos": "WR"
      },
      {
-      "id": "00-0034827",
-      "n": "DJ Moore",
-      "pos": "WR",
-      "q": "questionable: knee, not practising"
-     },
-     {
       "id": "00-0038933",
       "n": "Dalton Kincaid",
       "pos": "TE",
       "q": "questionable: hip, not practising"
+     },
+     {
+      "id": "00-0039901",
+      "n": "Keon Coleman",
+      "pos": "WR"
      }
     ],
     "front": [
@@ -1584,7 +1578,7 @@
   },
   "MIA": {
    "kick": "2027-01-03T18:00Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -1668,12 +1662,6 @@
     ],
     "db": [
      {
-      "id": "00-0041528",
-      "n": "Michael Taaffe",
-      "pos": "FS",
-      "q": "questionable: elbow, not practising"
-     },
-     {
       "id": "00-0040178",
       "n": "Jason Marshall Jr.",
       "pos": "CB"
@@ -1682,6 +1670,11 @@
       "id": "00-0040182",
       "n": "Dante Trader Jr.",
       "pos": "FS"
+     },
+     {
+      "id": "00-0039156",
+      "n": "Julius Brents",
+      "pos": "CB"
      }
     ]
    }
@@ -2744,7 +2737,7 @@
   },
   "PHI": {
    "kick": "2027-01-03T21:25Z",
-   "built_at": "2027-01-01T15:13:41.571Z",
+   "built_at": "2027-01-01T19:04:36.185Z",
    "units": {
     "qb": [
      {
@@ -2796,12 +2789,6 @@
     ],
     "rec": [
      {
-      "id": "00-0036912",
-      "n": "DeVonta Smith",
-      "pos": "WR",
-      "q": "questionable: calf, not practising"
-     },
-     {
       "id": "00-0040867",
       "n": "Makai Lemon",
       "pos": "WR"
@@ -2810,6 +2797,12 @@
       "id": "00-0034351",
       "n": "Dallas Goedert",
       "pos": "TE"
+     },
+     {
+      "id": "00-0040024",
+      "n": "Darius Cooper",
+      "pos": "WR",
+      "q": "questionable: knee"
      }
     ],
     "front": [

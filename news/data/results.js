@@ -1210,7 +1210,7 @@ const LINES = {
  "wk16:NYG-DET": "DET -7, O/U 50.5",
  "wk17:BAL-CIN": "CIN -10.5, O/U 52.5",
  "wk17:WAS-JAX": "JAX -6.5, O/U 43.5",
- "wk17:KC-LAC": "KC -7.5, O/U 43.5",
+ "wk17:KC-LAC": "KC -7.5, O/U 44.5",
  "wk17:NO-ATL": "NO -2.5, O/U 45.5",
  "wk17:SEA-CAR": "SEA -3.5, O/U 45.5",
  "wk17:IND-CLE": "CLE -6.5, O/U 41.5",
@@ -1223,6 +1223,6 @@ const LINES = {
  "wk17:DET-CHI": "CHI -6, O/U 49.5",
  "wk17:PHI-SF": "SF -15.5, O/U 38.5",
  "wk17:DEN-NE": "DEN -2.5, O/U 38.5",
- "wk17:HOU-GB": "GB -3.5, O/U 40.5"
+ "wk17:HOU-GB": "GB -3.5, O/U 41.5"
 };
 const LINES_ASOF = "2027-01-01";
