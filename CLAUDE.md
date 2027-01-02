@@ -306,7 +306,7 @@ too; with neither it passes at once, and a push or a dispatch runs everything. J
 `espn_read.js` records in `props/raw/espn/`), then the page smoke and `elo/check_tab.js` (the ELO tab, the Elo matchup
 chance, the builder's Elo lean and the Mismatch tag on Suggested Parlays' cards, until app v142 the Elo picks, which the
 Elo job runs every morning and which blocks its publish) on the payload it baked (the
-published one when weekly.py refused), within 40 minutes; job B runs each case of `test_audit_phases.py` on a runner of its
+published one when weekly.py refused), within 75 minutes (40 until 2 January 2027); job B runs each case of `test_audit_phases.py` on a runner of its
 own (the smoke cases alone when only PAGE changed); job C (since 20 October 2026) runs the unit tests, `UNITS` in
 `props_gate.py`, on fixtures of their own, seconds each but for the page's two smokes: `test_apply_espn.py`,
 `test_espn_read.js`, `test_lock_runs.py`, `test_espn_ids.py`, `test_dk_links.py`, `test_unmatched.py`, `test_who_played.py`,
@@ -5293,7 +5293,12 @@ page rightly draws first (the 8 November run at 18:04 UTC, four failures on CIN'
 has a final for on the payload's score and marks the next ones (`PAY_FINALS`). And the Mismatch tag on the regular
 parlays needs four listed players, where on a Monday only that night's game is left in the week's matchups file (two
 backs on 9 November at 01:46 UTC); a rated player of the first one's group with no block of his own now takes a copy of
-his block for the check, taken out after (`mmCopyOf`). A prime-time game between its set's lock and its kickoff
+his block for the check, taken out after (`mmCopyOf`). Two more failed the Elo job on
+1 January 2027: the touchdown on the model alone stood its offered twin on Woody Marks, who had not practised and so is
+suggested nowhere (the twin is now a player `pricedLegs` takes), and the focus check read the made-up night game's Safe
+while the card's redraw was still building the tab (`cardDrawn` waits for it after a Finish). And the smoke's heap passed
+Node's default by week 16: `elo.yml` and the props gate's jobs A and C set `NODE_OPTIONS` to 6144 MB (until 2 January 2027
+job A did not, so its smoke died on the change and the base alike, a warning, and held nothing). A prime-time game between its set's lock and its kickoff
 (Sunday night's from about 22:20 UTC, when the betting job's late-afternoon finals dispatch the Elo job) is held as
 the set it locked (`holdLocked`), and the checks on made-up lines move it a day and more out, so they stand on live
 sets at any hour. Which games Suggested Parlays sets out turns on the hour too (one night at a time, from 6:00 AM

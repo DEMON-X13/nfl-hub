@@ -127,6 +127,10 @@ const PROP_SEASON = +fs.readFileSync(path.join(ROOT, 'props', 'build', 'part2.js
 const softDone = async w => { const r = w.eval('typeof SP_SOFT==="undefined"?null:SP_SOFT'); if (r && r.done && typeof r.done.then === 'function') await Promise.race([r.done, new Promise(x => setTimeout(x, 240000))]); await wait(10); };
 /* the card's read settled (its DraftKings part final), at once on a card without one */
 const cardSettled = w => w.PARLAY_CARD && typeof w.PARLAY_CARD.checking === 'function' ? w.PARLAY_CARD.checking() : Promise.resolve();
+/* the open card's read settled and the page under it drawn: its redraw, made once the read is done, builds Suggested
+   Parlays a level a step (spSoftShown), so a check that reads the tab's cards after a Finish waits for it (the Elo job of
+   1 January 2027 11:45 UTC read the made-up night game's Safe while the tab said Building the sets, on a busy runner) */
+const cardDrawn = async w => { await cardSettled(w); await wait(20); await softDone(w); };
 /* (19 October 2026) the parlay card reads DraftKings' current lines for its own games as it opens, through the page's
    Refresh odds reader: for each game of its legs still to come, that week's scoreboard (scoreboard?dates=, ESPN's own
    week numbering: the playoffs seasontype 3) and that game's player lines (an event's propBets on ESPN's core host).
@@ -4002,7 +4006,7 @@ function run(state, url = SITE, espn = null, noState = false, { seed = null, fil
         const view = d.getElementById('pcView');
         chk(!!fb && !!t && !!t.legs && !d.getElementById('pcModal').hidden && txt(view).includes(`Aggressive parlay · ${P.a} at ${P.h}`) && t.legs.every(l => txt(view).includes(l.name) && txt(view).includes(l.label))
           && txt(view.querySelector('.pc-price')) === fmt(w.eval('decToML')(t.dec)).replace('-', '−'), 'Finish on the made-up Sunday night game\'s Aggressive does not open its card with its game, legs and price: ' + txt(view).slice(0, 160));
-        w.eval('PARLAY_CARD.close()'); await wait(20); }
+        await cardDrawn(w); w.eval('PARLAY_CARD.close()'); await wait(20); }
       /* (the review of 27 October 2026) the tab drawn again keeps the reader's focus (renderSp replaces it whole): an Add on
          the live Safe, the tab drawn again as it stands, is the same Add drawn since (its leg, side and line in the same
          level); and the half-minute look at the lock (pbWatchTick, what is shown stale), with the record not read yet, where
@@ -4339,7 +4343,7 @@ function run(state, url = SITE, espn = null, noState = false, { seed = null, fil
         /* (app v145) named for the Day games where its legs span them, else for its one game */
         const kick = t ? (new Set(t.legs.map(l => l.gid)).size > 1 ? 'Day games' : (gx => gx ? `${gx.a} at ${gx.h}` : '?')(U.games.find(x => x.id === t.legs[0].gid))) : '';
         chk(!!fb && !d.getElementById('pcModal').hidden && txt(v0).includes(`${t.label} parlay · ${kick}`) && t.legs.every(l => txt(v0).includes(l.name)), `${lab}: Finish on its ${t ? t.label : 'level'} does not open the card named for ${kick}: ` + (v0 ? txt(v0).slice(0, 160) : ''));
-        w.eval('PARLAY_CARD.close()'); await wait(20);
+        await cardDrawn(w); w.eval('PARLAY_CARD.close()'); await wait(20);
         /* (app v121, the review's round) the 4:25 pm game one player short (its tight end's line taken off the fixture's
            lines, put back after): its side and four players make five legs by count, but its quarterback's passing TDs and
            his teammate's touchdown do not go together, so four on one slip, which pay at most about +1200 together. Until app
@@ -4734,7 +4738,7 @@ function run(state, url = SITE, espn = null, noState = false, { seed = null, fil
           if (ms.join() !== p.miss.map(x => x.n).join() || ss.join() !== p.ok.filter(x => x.swap).map(x => x.n).join()) bad.push(`the card does not name exactly legs ${p.miss.map(x => x.n).join(', ') || 'none'} to add by hand and legs ${p.ok.filter(x => x.swap).map(x => x.n).join(', ') || 'none'} going on at DraftKings' number: ${ms.join(', ')} / ${ss.join(', ')}`); }
         { const want = clashCardOwn(B); if (want ? !cl || txt(cl) !== want || cl.dataset.pcDkclash !== String(clashPairsOwn(B).length) : !!cl) bad.push(`the card does not say ${want ? `"${want}"` : 'nothing'} of the pairs DraftKings refuses: ${cl ? txt(cl) : 'none'}`); }
         chk(!bad.length, `the parlay card on ${what} (${B.map(l => l.gid.slice(-7) + ' ' + l.name).join(', ')}): ` + bad.slice(0, 3).join('; '));
-        w.eval('PARLAY_CARD.close()'); await wait(20); }
+        await cardDrawn(w); w.eval('PARLAY_CARD.close()'); await wait(20); }
     } finally {
       w.PARLAY_CARD = keep.card; for (const g of [C1, C2, C3]) { const i = Sx.sched.indexOf(g); if (i >= 0) Sx.sched.splice(i, 1); }
       w.__prKeep = keep; w.eval('pbGames=window.__prKeep.pb[0]; pricedLegs=window.__prKeep.pb[1]; if(window.__prKeep.on) spOn=window.__prKeep.on; if(window.__prKeep.slot) spSlotNext=window.__prKeep.slot;');
@@ -6336,7 +6340,10 @@ function run(state, url = SITE, espn = null, noState = false, { seed = null, fil
         { const LV2 = w.eval('ESPN_LIVE')[wk], b0 = LV2 && LV2[g.id], TDK = { QB: ['rushing_yards'], RB: ['rushing_yards', 'receiving_yards'] };
           const tdOf = (x, tm) => ({ gid: g.id, week: g.w, pid: x.pl.id, team: tm, opp: x.opp, stat: 'any_td', k: 1, side: 'over', main: false });
           const xs = []; for (const tm in ro) for (const x of ro[tm].players) { const o = ESR.price(tdOf(x, tm)); if (o && o.tested && !o.alone) xs.push({ x, tm, o }); }
-          const A = xs.find(c => ESR.starter(c.x.pl, c.tm) && (TDK[c.x.pl.grp] || ['receiving_yards']).some(st => (((b0 || {}).lines || {})[c.x.pl.id] || {})[st] != null)), B = xs.find(c => c !== A);
+          /* the other starter is one pricedLegs takes: three games or more and not held out by the page's rules (Out,
+             Questionable, a practice missed: the Elo job of 1 January 2027 20:29 UTC took Woody Marks, who had not practised) */
+          const offers = c => c.x.gp >= 3 && w.eval('suggestable')(c.x.pl.id);
+          const A = xs.find(c => ESR.starter(c.x.pl, c.tm) && (TDK[c.x.pl.grp] || ['receiving_yards']).some(st => (((b0 || {}).lines || {})[c.x.pl.id] || {})[st] != null)), B = xs.find(c => c !== A && offers(c));
           chk(!!b0 && !!A && !!B, `the stand-in read of ${g.id} has no charted starter whose touchdown it prices on his yards line beside another's, to take a touchdown to the model alone on (${xs.length} lined)`);
           if (b0 && A && B) {
             const isA = l => !!l && l.pid === A.x.pl.id && l.stat === 'any_td', flushT = async () => { w.eval('PB_CACHE=new Map(); GAME_TIER_CACHE={}; PB_TOP_CACHE=new Map(); SP_CACHE=new Map()'); await wait(20); };

@@ -229,6 +229,14 @@ case(no_line != yml and unit_heap(no_line) is None, "the check on job C's NODE_O
 case(unit_heap(yml.replace('NODE_OPTIONS: "--max-old-space-size=', 'NODE_OPTIONS: "--max-semi-space-size=')) is None
      and unit_heap(re.sub(r'(\n  units:\n)', r'\1    # NODE_OPTIONS: "--max-old-space-size=6144"\n', no_line)) is None,
      "the check on job C's NODE_OPTIONS reads another flag, or a comment, as the heap's")
+# (2 January 2027) job A's step the same: its page smoke died of out-of-memory on the change and on the base from the
+# season's last weeks on, a warning, so the smoke held nothing
+def bake_heap(y):
+    j = re.search(r'\n  bake:\n(.*?)(?=\n  \w+:\n|\Z)', y, re.S)
+    no = j and re.search(r'\n          NODE_OPTIONS: "?[^"\n]*--max-old-space-size=(\d+)[^\n]*\n(?:          [^\n]*\n)*        run: python3 \.github/scripts/props_gate\.py bake ', j.group(1))
+    return int(no.group(1)) if no else None
+case((bake_heap(yml) or 0) >= HEAP_MIN_MB, f"job A's step does not set NODE_OPTIONS --max-old-space-size to {HEAP_MIN_MB} MB or more ({bake_heap(yml)}): the page smoke dies of out-of-memory there and on the base, and the job passes it as a warning")
+case(bake_heap(no_line) is None, "the check on job A's NODE_OPTIONS does not fail a props-gate.yml without it")
 # clean_env hands NODE_OPTIONS on, and unit() runs every unit, here and on the base, on clean_env
 real_env, real_stream = os.environ.get('NODE_OPTIONS'), G.stream
 try:

@@ -103,12 +103,13 @@ jobs:
   bake:
     # job A: the props job on this code, today's nflverse files and today's read of ESPN (nothing bought), then the
     # page smoke and elo/check_tab.js on the payload it baked; a failure is run again on the base's code (the same
-    # downloads and ESPN answers). About 6 minutes, and up to about 20 when a failure is run on the base as well
+    # downloads and ESPN answers). About 25 minutes late in a season, the page smoke most of it, and about twice that
+    # when a failure is run on the base as well
     name: props job and page smoke (fresh bake)
     needs: paths
     if: needs.paths.outputs.audit == 'true' || needs.paths.outputs.page == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
         with:
@@ -126,6 +127,9 @@ jobs:
         env:
           ODDS_API_KEY: ""
           PYTHONUTF8: "1"
+          # the page smoke's heap by the season's last weeks passes Node's default here: on 30 December 2026 it died of
+          # out-of-memory on the change and on the base alike, which the verdict reads as a warning, so nothing held the page
+          NODE_OPTIONS: "--max-old-space-size=6144"
         run: python3 .github/scripts/props_gate.py bake --base "${{ needs.paths.outputs.base }}" --audit "${{ needs.paths.outputs.audit }}" --page "${{ needs.paths.outputs.page }}"
 
   phase:
